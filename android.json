@@ -1,6 +1,6 @@
 {
-    "version":  "0.35.0",
-    "notes":  "New: Cable plays YouTube and Internet Archive titles inside the Hub, with full screen, keyboard play and pause, and a button to open them on the website.; Cable can collect the whole catalogue of the licensed free services (YouTube, Internet Archive, Tubi, Pluto TV, Plex, BBC iPlayer, ITVX, Channel 4), with rows by newest, genre and A to Z. Whole YouTube channels need your free key (Cable \u003e Settings).. Improved: Universal Cable: the six looks are now six real layouts, each with its own menu, banner, rows, hover, fonts and title page, light or dark with the Hub.; Sharper pictures: Cable takes the largest one a website offers and no longer stretches small ones.. Fixed: Cable\u0027s separate window on the PC could freeze before loading, and playing a second title could fail.; Cable no longer presses Accept on cookie boxes.",
-    "pub_date":  "2026-11-30T13:12:51Z",
-    "url":  "files/Hub-0.35.0.apk"
+    "version":  "0.35.1",
+    "notes":  "Fixed: Some Coliseum videos in the fire arena stopped with an error instead of drawing.; Cable: titles in other alphabets, numbered parts and titles that are a year are no longer treated as the same title.; Cable no longer says your PC is away when it has only asked you to wait, and a title page or player closes when you change page.; Cable: videos you watched or saved show as wide pictures, and catalogue checks cope with a missing playlist or a website that moves to www.; The Hub server answers an empty or broken request politely instead of hitting an error.",
+    "pub_date":  "2026-11-30T14:39:35Z",
+    "url":  "files/Hub-0.35.1.apk"
 }
