@@ -1,6 +1,6 @@
 {
-    "version":  "0.35.2",
-    "notes":  "Fixed: Ring Escape says when your chosen song isn\u0027t on this device, instead of quietly making the video with the plain beat.; Ring Escape: pressing Stop is no longer shown as a failure, and Back to the usual settings keeps your arrow, colours, song and length.; The message about a song that couldn\u0027t be read goes away when you choose another.; Publish: the Arrow Arena button is no longer cut off, and Ring Escape posts no longer offer a tournament button.",
-    "pub_date":  "2026-11-30T21:29:37Z",
-    "url":  "files/Hub-0.35.2.apk"
+    "version":  "0.36.0",
+    "notes":  "New: Simulator \u003e Race: your arrows race with their powers down a long track to a finish line, 25 to 30 seconds of racing, made into quick or full videos for phone or PC.; Power orbs to grab, solid walls, boost pads and bumpers, speed and impact effects, a fly-in line-up, photo finish, replay and a season table.; Put your own song under a race, choosing the part that plays.; Race posts to your Arrow Arena accounts with race titles, captions and hashtags you can change in Publish.",
+    "pub_date":  "2026-11-30T23:35:14Z",
+    "url":  "files/Hub-0.36.0.apk"
 }
