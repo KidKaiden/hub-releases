@@ -1,11 +1,11 @@
 {
-    "version":  "0.34.0",
-    "notes":  "New: Hub \u003e AI can use a private AI on your own PC (Ollama), which searches your notes and checks its answers. Switch it on and set it up under Hub \u003e AI; nothing leaves the PC.. Improved: Simulator videos use the new arrows on every screen: title, rules, introductions, winner, standings, champion, leaderboard and the side lists in fights.; The Coliseum clash moves as before on a new split stage, each arrow in its own colour with gold lightning between them.; The bracket and round screens are redrawn: every pairing is a face-off card, winners lit, leading to the final in the middle.. Fixed: The bracket no longer shows who reaches a later round before the fights have happened.",
-    "pub_date":  "2026-11-30T11:32:03Z",
+    "version":  "0.35.0",
+    "notes":  "New: Cable plays YouTube and Internet Archive titles inside the Hub, with full screen, keyboard play and pause, and a button to open them on the website.; Cable can collect the whole catalogue of the licensed free services (YouTube, Internet Archive, Tubi, Pluto TV, Plex, BBC iPlayer, ITVX, Channel 4), with rows by newest, genre and A to Z. Whole YouTube channels need your free key (Cable \u003e Settings).. Improved: Universal Cable: the six looks are now six real layouts, each with its own menu, banner, rows, hover, fonts and title page, light or dark with the Hub.; Sharper pictures: Cable takes the largest one a website offers and no longer stretches small ones.. Fixed: Cable\u0027s separate window on the PC could freeze before loading, and playing a second title could fail.; Cable no longer presses Accept on cookie boxes.",
+    "pub_date":  "2026-11-30T13:12:51Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkU3aFk0NlpRdFdyZVVTS0lweHNTbC8vT2lSbTFHd1RJMXVHcVFDYndCb3pCOUlaQklwSWpPS1NGa1phc2VEaWROTCtCVkozRmFtQ25hWDFZMUlZdndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDM4NDI2CWZpbGU6SHViXzAuMzQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zNC4wCkRiTWZ3bjdveUExSEE4eHViZkxoblRPamZLQ3ZoLyt2cGZ4TytPYlBxN1pkaDdHcGJXRkhvamNFMFY5ZkI4a01zNEtMbzlPM0VYWU1NZmwxWkZvc0J3PT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.34.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkZQWWpUMWNPSXJSazNjelNQM1JIK1VqMitaRVRDUldncmpzZjRYRVM2bys4clNZbkpDeDRVbEdsM2d3Q2pHckp5RUVKbEo0UkJRa0YrUlZReVF3S2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ0NTIzCWZpbGU6SHViXzAuMzUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zNS4wCjNwbEpMTXpDa0Z4dC9wVUlkRmRBUGhvZWVPcTAwYnFUVjdJRmw1a2d4OTdQR3RhUlpJUmdhS0UzTFpNYk14Z2NTbTh1SlNMR0lxSVl1cjJ1RlI0QkFnPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.35.0_x64-setup.exe"
                                          }
                   }
 }
