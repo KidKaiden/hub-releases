@@ -1,6 +1,6 @@
 {
-    "version":  "0.31.0",
-    "notes":  "Full-screen trading screen behind the arrow on the home page: Overview, Agent lab and Quant, with a Demo switch.",
-    "pub_date":  "2026-11-27T16:45:46Z",
-    "url":  "files/Hub-0.31.0.apk"
+    "version":  "0.32.0",
+    "notes":  "New: Simulator videos open with title cards of both arrows in their own colours, close-ups, a long announcer Readyyy, a crowd build and a bigger FIGHT! with a camera pull-out. Each part has its own switch under Sound \u003e Opening.; Simulator thumbnails: a picture of the matchup is saved with each fight video, tall for Shorts and Reels or wide for PC, with a switch to turn it off. When you post to YouTube (Shorts or videos) it is uploaded with the video; if YouTube refuses it, the video still posts.; The Avatar and Chosen One moves are named on screen, with what each one does and what it did, and have upgraded effects.. Improved: Simulator videos have a clear pixel look: sharper arrows lit and shaded off a lighter background, and lively health bars, damage numbers, combos and stats. The classic look is still there under Sound \u003e Look.. Fixed: Simulator Sound screen: every switch has words beside it and the wide PC layout uses the full width.",
+    "pub_date":  "2026-11-30T04:53:49Z",
+    "url":  "files/Hub-0.32.0.apk"
 }

@@ -1,11 +1,11 @@
 {
-    "version":  "0.31.0",
-    "notes":  "Full-screen trading screen behind the arrow on the home page: Overview, Agent lab and Quant, with a Demo switch.",
-    "pub_date":  "2026-11-27T16:45:46Z",
+    "version":  "0.32.0",
+    "notes":  "New: Simulator videos open with title cards of both arrows in their own colours, close-ups, a long announcer Readyyy, a crowd build and a bigger FIGHT! with a camera pull-out. Each part has its own switch under Sound \u003e Opening.; Simulator thumbnails: a picture of the matchup is saved with each fight video, tall for Shorts and Reels or wide for PC, with a switch to turn it off. When you post to YouTube (Shorts or videos) it is uploaded with the video; if YouTube refuses it, the video still posts.; The Avatar and Chosen One moves are named on screen, with what each one does and what it did, and have upgraded effects.. Improved: Simulator videos have a clear pixel look: sharper arrows lit and shaded off a lighter background, and lively health bars, damage numbers, combos and stats. The classic look is still there under Sound \u003e Look.. Fixed: Simulator Sound screen: every switch has words beside it and the wide PC layout uses the full width.",
+    "pub_date":  "2026-11-30T04:53:49Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkNlWWtrRjV6c0RXQ1RSVFo5RHBSRDdSZkZDNWF1NTduSlF5RC9hdWZuRDdVSUtieU9PWnhvTGJyWlhkVDQxVEorNHNPWWV5Y0hlY2Z2dnJxL2xzdndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzk4MDU0CWZpbGU6SHViXzAuMzEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zMS4wCk85TUtIN2xhN0ZVTi9wL0xnMkc1TUJQeldHSHB4Mkd4L3oxdmZ2MkVGRXdwUGhyRGxzc3dvUmtyNkJVejVsL2lKQWdGL2ZldHpZUW1CRVlrMVN4VkRRPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.31.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WlA1QTZpeGx1djlLR1FPN0p3RVlCVGRjK1ZYNHNGL1p1RDFSUkoxdFlNZDRKd2xBZ0JOcng0THFCNlRvWitBMFl5N29sS2hMRXUyb2JKdG9icUpuM2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDE0NTYwCWZpbGU6SHViXzAuMzIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zMi4wCkNJYU1Gbm0vMkp6UUxzNzhUUUVzbDVFMW5PR252RCtmcjFHWGo5eUtaWXE3L1JIUWQ4SkF1SjdteUFvbVZ4YVdVZS9iK0pSbHUwVTF4TjdTS3I0cENRPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.32.0_x64-setup.exe"
                                          }
                   }
 }
