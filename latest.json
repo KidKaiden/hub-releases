@@ -1,11 +1,11 @@
 {
-    "version":  "0.36.0",
-    "notes":  "New: Simulator \u003e Race: your arrows race with their powers down a long track to a finish line, 25 to 30 seconds of racing, made into quick or full videos for phone or PC.; Power orbs to grab, solid walls, boost pads and bumpers, speed and impact effects, a fly-in line-up, photo finish, replay and a season table.; Put your own song under a race, choosing the part that plays.; Race posts to your Arrow Arena accounts with race titles, captions and hashtags you can change in Publish.",
-    "pub_date":  "2026-11-30T23:35:14Z",
+    "version":  "0.37.0",
+    "notes":  "New: Talk to JARVIS: press the microphone, say \"Jarvis\" and what you want. It answers out loud, asks before changing anything, takes \"no, make it 11\", and stops when you say stop.; It opens any app or page, sets up and starts tournaments, adds reminders read back with the full date, and shows itself doing it.; Classic home: a chat bubble on every page that you can drag, switched on or off on the AI chat page.; Settings \u003e AI and tools \u003e Talking to JARVIS, and a guide in Setup to give it its ears and voice on your PC (one file to double-click).. Improved: AI is now AI chat: plainly a chat on PC and phone, with things to try, what it can use, and a Stop button.; JARVIS orb shows each app as its icon, with the name when you point at it.. Fixed: Notes, World Link, Cable and Clipper could get stuck in an endless update after being opened twice.; The private AI can save after a correction, looks things up before answering about your own things, and no longer calls its own actions a guess.",
+    "pub_date":  "2026-12-01T10:44:42Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WlB6WGlLTXM4YVRvYTJGUVZyYjRxM0pxeWw1bWRsQURTaXpEMGhCR2U1bC9pa3MxaHJtLzNyV3pHaUE3dk9mc2Y4NHZ4WkxLbmk1Z21XWGZKR1RTUndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDgxODI0CWZpbGU6SHViXzAuMzYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zNi4wClIybTZSNENUVUtkVW5LS2lUTzVzWEdyMXMvSXVuamlGcXlpa0ZDdjJCaDA0aGNUV2FDL2FpV2xZdFhOSWxZL1g2T1NWaldWSm16QmRmZjJCNUlWOERBPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.36.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk0wWVVLd1U1aUFwRUZzUlc5ZWxrbVdtalRHZmVRVW9IZHVIVVk3M3pEUzBKWEEwV1NHSzZXNkVoQXNYMmppbGhJeDlFUHNUR0dlUHNidzBMOEtmTWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTIyMDQ2CWZpbGU6SHViXzAuMzcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zNy4wClNQaUVnaVRtdU5qdGtiU3NaWmkvd2E1d1V4dXFyMzV3dHFTOEhrVDJTTTRvUEVmVGt0UWRkTkVIaURZS1RUQmFTRm5XdTVXZ3dFazRxVjdVb09mMEN3PT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.37.0_x64-setup.exe"
                                          }
                   }
 }
