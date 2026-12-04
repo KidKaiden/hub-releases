@@ -1,11 +1,11 @@
 {
-    "version":  "0.37.1",
-    "notes":  "Improved: It says so when no sound at all is coming from the microphone, or the one you chose is unplugged.; Just after it answers, the next thing needs no \"Jarvis\". The name also works at the end, and JARVIS says when it heard you but the name was missing.. Fixed: Voice: choose which microphone JARVIS listens with, watch a bar move as you talk, and see what it last heard (Settings \u003e AI and tools \u003e Talking to JARVIS).; Two-input audio interfaces are heard whichever socket the microphone is in, and quieter microphones are picked up.; The PC app speaks its answers without needing a click first, and the AI knows it can be heard.",
-    "pub_date":  "2026-12-01T12:51:29Z",
+    "version":  "0.38.0",
+    "notes":  "Business: predicted profit from stock (if it all sells, and the next 30 days), per item on each card; Business: What to do now cards, next steps everywhere, wide-screen layouts, demo stock orders, clean-up; Business: cash-flow ahead, budgets, price lists, selling settings, the same list tools everywhere; Business: job costing, job timer, catalogue lines on jobs and invoices, deposits, reminders; Business: stock orders, real item costs, lowest prices, catalogue, stock on hand; Notes: 0.37.1 released",
+    "pub_date":  "2026-12-04T09:35:28Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WlBuK2RwbVpFOUt6ZWhZb1BYWFlUdDNWeW15RGpFTURXT3Z5NWZ1MVNhUzZOdGJaOEN4NkpCWXZzT3pHUHpKUFAzcU5GRTZtM0dlaEpoR1d0ZmxwaWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI5NjA0CWZpbGU6SHViXzAuMzcuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zNy4xCnViL3VJeFg4cVgycW1XcUpyTGdBTE5DdDl5dm5MS0hYNGhpUk92WktLS2Z0YmdVTi8yZWhYYkpkSjl3WG9RUUV5aEx4b05ia250bUtNZmNQWlpRMUF3PT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.37.1_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WklqRFd5dkVVN0lxYW9xMWVCUzgzUktZTlBrUjBIc3dGWThoODBnZzZic2JNRXNReTc3RTlQdXllWS9iVDRrc1ZYU3FLaFY3NktBODdXK1prY2hJWWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc3MDk2CWZpbGU6SHViXzAuMzguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zOC4wCmNRUG9Pa1VOb3ZzTXpYdXF0MkhyU3ZUVkRRV0NQaGo1WVBKVmYvZklucVhoV1lZVzU3YlNwMVVpNTFUVUFna0s2eDIwek5qd2ltMGRQbEdjZGo5c0NnPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.38.0_x64-setup.exe"
                                          }
                   }
 }

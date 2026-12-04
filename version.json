@@ -1,5 +1,5 @@
 {
- "version": "0.37.1",
- "built": "2026-12-01T12:53:25.596Z",
- "notes": "Improved: It says so when no sound at all is coming from the microphone, or the one you chose is unplugged.; Just after it answers, the next thing needs no \"Jarvis\". The name also works at the end, and JARVIS says when it heard you but the name was missing.. Fixed: Voice: choose which microphone JARVIS listens with, watch a bar move as you talk, and see what it last heard (Settings > AI and tools > Talking to JARVIS).; Two-input audio interfaces are heard whichever socket the microphone is in, and quieter microphones are picked up.; The PC app speaks its answers without needing a click first, and the AI knows it can be heard."
+ "version": "0.38.0",
+ "built": "2026-12-04T09:38:17.803Z",
+ "notes": "Business: predicted profit from stock (if it all sells, and the next 30 days), per item on each card; Business: What to do now cards, next steps everywhere, wide-screen layouts, demo stock orders, clean-up; Business: cash-flow ahead, budgets, price lists, selling settings, the same list tools everywhere; Business: job costing, job timer, catalogue lines on jobs and invoices, deposits, reminders; Business: stock orders, real item costs, lowest prices, catalogue, stock on hand; Notes: 0.37.1 released"
 }
