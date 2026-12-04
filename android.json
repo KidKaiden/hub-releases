@@ -1,6 +1,6 @@
 {
-    "version":  "0.39.0",
-    "notes":  "Business: items inside items, one-total stock orders, calmer screens",
-    "pub_date":  "2026-12-04T16:30:57Z",
-    "url":  "files/Hub-0.39.0.apk"
+    "version":  "0.39.1",
+    "notes":  "Stock orders fill the PC screen; categories kept out of stock counts",
+    "pub_date":  "2026-12-04T18:25:22Z",
+    "url":  "files/Hub-0.39.1.apk"
 }
