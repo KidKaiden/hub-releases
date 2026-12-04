@@ -1,6 +1,6 @@
 {
-    "version":  "0.38.0",
-    "notes":  "Business: predicted profit from stock (if it all sells, and the next 30 days), per item on each card; Business: What to do now cards, next steps everywhere, wide-screen layouts, demo stock orders, clean-up; Business: cash-flow ahead, budgets, price lists, selling settings, the same list tools everywhere; Business: job costing, job timer, catalogue lines on jobs and invoices, deposits, reminders; Business: stock orders, real item costs, lowest prices, catalogue, stock on hand; Notes: 0.37.1 released",
-    "pub_date":  "2026-12-04T09:35:28Z",
-    "url":  "files/Hub-0.38.0.apk"
+    "version":  "0.39.0",
+    "notes":  "Business: items inside items, one-total stock orders, calmer screens",
+    "pub_date":  "2026-12-04T16:30:57Z",
+    "url":  "files/Hub-0.39.0.apk"
 }

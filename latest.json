@@ -1,11 +1,11 @@
 {
-    "version":  "0.38.0",
-    "notes":  "Business: predicted profit from stock (if it all sells, and the next 30 days), per item on each card; Business: What to do now cards, next steps everywhere, wide-screen layouts, demo stock orders, clean-up; Business: cash-flow ahead, budgets, price lists, selling settings, the same list tools everywhere; Business: job costing, job timer, catalogue lines on jobs and invoices, deposits, reminders; Business: stock orders, real item costs, lowest prices, catalogue, stock on hand; Notes: 0.37.1 released",
-    "pub_date":  "2026-12-04T09:35:28Z",
+    "version":  "0.39.0",
+    "notes":  "Business: items inside items, one-total stock orders, calmer screens",
+    "pub_date":  "2026-12-04T16:30:57Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WklqRFd5dkVVN0lxYW9xMWVCUzgzUktZTlBrUjBIc3dGWThoODBnZzZic2JNRXNReTc3RTlQdXllWS9iVDRrc1ZYU3FLaFY3NktBODdXK1prY2hJWWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc3MDk2CWZpbGU6SHViXzAuMzguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zOC4wCmNRUG9Pa1VOb3ZzTXpYdXF0MkhyU3ZUVkRRV0NQaGo1WVBKVmYvZklucVhoV1lZVzU3YlNwMVVpNTFUVUFna0s2eDIwek5qd2ltMGRQbEdjZGo5c0NnPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.38.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WklSREtBTWZaZ09Sc2theVdxZ05MYnJQNFlPTGtpdlJNOHB2RkZKQjI2WGVUQjhWcytaUG11UFM2OTA5UGVWYS9sR1RXL3A2eHVPT3ZkTUJCcHRhR3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDAyMDE1CWZpbGU6SHViXzAuMzkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zOS4wCjkyTnJ1aUhMTnN5bVdhaStHUHR6a0RMZWE0MFpFdkZ5VVB2cG5hRklkclQxZWJ5VzhLaTRIUTlFdkY0Q0xLSTJueThqWVdOWWJmeFk0YzRjM2xXUENnPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.39.0_x64-setup.exe"
                                          }
                   }
 }
