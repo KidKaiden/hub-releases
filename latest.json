@@ -1,11 +1,11 @@
 {
-    "version":  "0.39.1",
-    "notes":  "Stock orders fill the PC screen; categories kept out of stock counts",
-    "pub_date":  "2026-12-04T18:25:22Z",
+    "version":  "0.40.0",
+    "notes":  "Panel: lift shadow only while open; Pop-up panel matches the rest of the Hub; Business: group and ungroup items, each order\u0027s own profit, quick Sold, item pages",
+    "pub_date":  "2026-12-05T00:58:37Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkxlcXBxMUpmbEJOQTkyVGpRVU9Dall4VGY1S2RqbnZuYWxxNG5ydnVLTUJ5amRxTk5NV2o2ZzFzTzlZaTFCY3JSM2NoSjZ4d3BJcWFTMnkzNjZwc2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA4ODQ0CWZpbGU6SHViXzAuMzkuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zOS4xCkVoa2tVTm9oUTJ4Q3VMVHRUYWhqTzk3bTZiTG4xM1lQVTVsb3lXRlhPTks0MTNtL3huSkRKdmVjOVlid3lBbzUwZzZvT0VBa25IY2tYZ2RWaTM5MUNBPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.39.1_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkNkcDNncHZWV0d0bE5ZQ21IU3lPbUplMTlLKy8vK3AyRko3NDkxWHdDNnpmeVZSQXpoVkI3WVZLNDdCY0Y4SDg0cTJsNkJxcGRSY3NuWDAzeWJaUlFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDMyNDI5CWZpbGU6SHViXzAuNDAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40MC4wCnB4RDRxUHRmMFVEVVcrVHR4dDFLZlRqYjVnWnA1R1VsR0ppMXdwVDFEaVNuYUlIbFNkc2tJVEp4Y2gzUXVPYzI4V0tlSU43Qm5BVDI2Q2NrRkU2NkNBPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.40.0_x64-setup.exe"
                                          }
                   }
 }

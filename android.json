@@ -1,6 +1,6 @@
 {
-    "version":  "0.39.1",
-    "notes":  "Stock orders fill the PC screen; categories kept out of stock counts",
-    "pub_date":  "2026-12-04T18:25:22Z",
-    "url":  "files/Hub-0.39.1.apk"
+    "version":  "0.40.0",
+    "notes":  "Panel: lift shadow only while open; Pop-up panel matches the rest of the Hub; Business: group and ungroup items, each order\u0027s own profit, quick Sold, item pages",
+    "pub_date":  "2026-12-05T00:58:37Z",
+    "url":  "files/Hub-0.40.0.apk"
 }

@@ -1,5 +1,5 @@
 {
- "version": "0.39.1",
- "built": "2026-12-04T18:27:26.264Z",
- "notes": "Stock orders fill the PC screen; categories kept out of stock counts"
+ "version": "0.40.0",
+ "built": "2026-12-05T01:00:30.777Z",
+ "notes": "Panel: lift shadow only while open; Pop-up panel matches the rest of the Hub; Business: group and ungroup items, each order's own profit, quick Sold, item pages"
 }
