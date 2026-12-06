@@ -1,5 +1,5 @@
 {
- "version": "0.41.0",
- "built": "2026-12-06T12:45:47.841Z",
- "notes": "New: Simulator music: pick the part of any song. See the song drawn as its sound, tap or drag to set the start, play it from there, or press Best part.; Four new built-in tracks made to grab attention from the first second: Arena Drop, Steel Rush, Final Round and Overclock.; Tournaments: one song, random, or each piece, where every fight can have its own song and its own part.; Banking: connect your bank automatically through TrueLayer (free, read-only, approved in your bank's own app). Payments and balances come in by themselves.; No connection needed: bring in the file your bank lets you download. NatWest, Nationwide, Revolut and Monzo files are recognised; any other layout is set up once, column by column.. Improved: The built-in tracks open on a hit, have a beat from the first second, and build into a drop every 8 bars.; Admin > Banking sets up the bank connection in six short steps with pictures, and checks it works.. Fixed: The Music section fits on PC and phone: no cut-off names, no empty space, and the part picker works on Race and Ring Escape too."
+ "version": "0.41.1",
+ "built": "2026-12-06T15:32:18.914Z",
+ "notes": "Fixed: Bank connections and Admin > Banking fill the whole width on PC: no empty strip on the right, matching card heights and tidier step pictures."
 }
