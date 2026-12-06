@@ -1,5 +1,5 @@
 {
- "version": "0.41.1",
- "built": "2026-12-06T15:32:18.914Z",
- "notes": "Fixed: Bank connections and Admin > Banking fill the whole width on PC: no empty strip on the right, matching card heights and tidier step pictures."
+ "version": "0.42.0",
+ "built": "2026-12-06T20:44:36.094Z",
+ "notes": "New: Publish: more than one account on each platform. Add a second YouTube channel, Instagram page, TikTok or Facebook, each signed in on its own, and give each a name.; Pick the account where you make the videos: Tournament, Race, Factory and Ring Escape each remember their own, and Publish uses the same choice.. Improved: A video only ever goes to the account picked for it. If that account is signed out it waits in the Ready to post folder, and each account has its own daily limit.; Ring Escape is laid out like Race and Tournament: make it on the left, preview in the middle, download or post on the right, and Set up and Watch steps on a phone."
 }

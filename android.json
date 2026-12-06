@@ -1,6 +1,6 @@
 {
-    "version":  "0.41.1",
-    "notes":  "Fixed: Bank connections and Admin \u003e Banking fill the whole width on PC: no empty strip on the right, matching card heights and tidier step pictures.",
-    "pub_date":  "2026-12-06T15:30:02Z",
-    "url":  "files/Hub-0.41.1.apk"
+    "version":  "0.42.0",
+    "notes":  "New: Publish: more than one account on each platform. Add a second YouTube channel, Instagram page, TikTok or Facebook, each signed in on its own, and give each a name.; Pick the account where you make the videos: Tournament, Race, Factory and Ring Escape each remember their own, and Publish uses the same choice.. Improved: A video only ever goes to the account picked for it. If that account is signed out it waits in the Ready to post folder, and each account has its own daily limit.; Ring Escape is laid out like Race and Tournament: make it on the left, preview in the middle, download or post on the right, and Set up and Watch steps on a phone.",
+    "pub_date":  "2026-12-06T20:42:02Z",
+    "url":  "files/Hub-0.42.0.apk"
 }

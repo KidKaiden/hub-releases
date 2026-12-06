@@ -1,11 +1,11 @@
 {
-    "version":  "0.41.1",
-    "notes":  "Fixed: Bank connections and Admin \u003e Banking fill the whole width on PC: no empty strip on the right, matching card heights and tidier step pictures.",
-    "pub_date":  "2026-12-06T15:30:02Z",
+    "version":  "0.42.0",
+    "notes":  "New: Publish: more than one account on each platform. Add a second YouTube channel, Instagram page, TikTok or Facebook, each signed in on its own, and give each a name.; Pick the account where you make the videos: Tournament, Race, Factory and Ring Escape each remember their own, and Publish uses the same choice.. Improved: A video only ever goes to the account picked for it. If that account is signed out it waits in the Ready to post folder, and each account has its own daily limit.; Ring Escape is laid out like Race and Tournament: make it on the left, preview in the middle, download or post on the right, and Set up and Watch steps on a phone.",
+    "pub_date":  "2026-12-06T20:42:02Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkhoL3A4Y3FjcTZRMysrNDk0WE0yLy9sekVKOXpYbWhoMm5wNmVhL1BHQi9xOWhnOTEzSzNCRmozeXZqeXdOMzFkS0NZKzdqWXFGbEFOMEZGcTBvSlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTcxMTM1CWZpbGU6SHViXzAuNDEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40MS4xCmVzODFIZ0l5aks5TnBYVUk5TEpNN2h4ZTB1K01ac3piWVRvTnNQM2ZlcG95QVA0OERBS2RrZmwyS3NRMlFuQXR6VHBZUmhFU0sweXd2cmdLZmFwSEFnPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.41.1_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk9LNTdEU1pNZmJWODlONnZ0bEFtY3ljdEdqdFBXQTMwOVpzQ2JEQkpzWGEvSkE1VVBJQUNPczQ4UXgvVFNVQU5VRlFETVkySHdTUFl6WjMvU291Y2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg5ODc0CWZpbGU6SHViXzAuNDIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Mi4wCjNzVjYyaEFuNG1YSVRRNElZUndFcTFTUCtMaGhWYXl3REQ1QTk0c1l6NnM1ZHJSSlNZR3V5dHZhMVJ4NEVTamY5dnFlR0FvcVVhbzlQN1lrdW5VSERRPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.42.0_x64-setup.exe"
                                          }
                   }
 }
