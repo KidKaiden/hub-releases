@@ -1,6 +1,6 @@
 {
-    "version":  "0.42.0",
-    "notes":  "New: Publish: more than one account on each platform. Add a second YouTube channel, Instagram page, TikTok or Facebook, each signed in on its own, and give each a name.; Pick the account where you make the videos: Tournament, Race, Factory and Ring Escape each remember their own, and Publish uses the same choice.. Improved: A video only ever goes to the account picked for it. If that account is signed out it waits in the Ready to post folder, and each account has its own daily limit.; Ring Escape is laid out like Race and Tournament: make it on the left, preview in the middle, download or post on the right, and Set up and Watch steps on a phone.",
-    "pub_date":  "2026-12-06T20:42:02Z",
-    "url":  "files/Hub-0.42.0.apk"
+    "version":  "0.42.1",
+    "notes":  "Improved: Music, Each piece: every piece is a small card with its name on one line and its song underneath, side by side on a wide screen, with no empty column on the left.. Fixed: A video you have just made plays with its sound straight away. Before, it could start silent until you pressed pause and play.; Long names in drop-down lists stay on one line inside the box instead of spilling over; the full name shows in the list.",
+    "pub_date":  "2026-12-06T22:05:37Z",
+    "url":  "files/Hub-0.42.1.apk"
 }

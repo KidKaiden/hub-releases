@@ -1,11 +1,11 @@
 {
-    "version":  "0.42.0",
-    "notes":  "New: Publish: more than one account on each platform. Add a second YouTube channel, Instagram page, TikTok or Facebook, each signed in on its own, and give each a name.; Pick the account where you make the videos: Tournament, Race, Factory and Ring Escape each remember their own, and Publish uses the same choice.. Improved: A video only ever goes to the account picked for it. If that account is signed out it waits in the Ready to post folder, and each account has its own daily limit.; Ring Escape is laid out like Race and Tournament: make it on the left, preview in the middle, download or post on the right, and Set up and Watch steps on a phone.",
-    "pub_date":  "2026-12-06T20:42:02Z",
+    "version":  "0.42.1",
+    "notes":  "Improved: Music, Each piece: every piece is a small card with its name on one line and its song underneath, side by side on a wide screen, with no empty column on the left.. Fixed: A video you have just made plays with its sound straight away. Before, it could start silent until you pressed pause and play.; Long names in drop-down lists stay on one line inside the box instead of spilling over; the full name shows in the list.",
+    "pub_date":  "2026-12-06T22:05:37Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk9LNTdEU1pNZmJWODlONnZ0bEFtY3ljdEdqdFBXQTMwOVpzQ2JEQkpzWGEvSkE1VVBJQUNPczQ4UXgvVFNVQU5VRlFETVkySHdTUFl6WjMvU291Y2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg5ODc0CWZpbGU6SHViXzAuNDIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Mi4wCjNzVjYyaEFuNG1YSVRRNElZUndFcTFTUCtMaGhWYXl3REQ1QTk0c1l6NnM1ZHJSSlNZR3V5dHZhMVJ4NEVTamY5dnFlR0FvcVVhbzlQN1lrdW5VSERRPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.42.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkNsekRZTjdqdjI0T1EzNis5RzNxR3pHcWFIdS84czhCeWw2Yndjb2txSSt3cjhic3RZWStaVmxiY3BncTFKWSttclpnVlA3M2Y2bUJvOUJoT3BiNlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk0OTY0CWZpbGU6SHViXzAuNDIuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Mi4xCldYb0J0REx1TjlEOUgzb3kyVjNyMTZJdW1aMDFodWlSaGFMS1lybTg3bHBTMGtmUnhWWkFXdWx5ZDdSemh0emtCTWNhRXVuanhLcGFlbFRZeXFncUNnPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.42.1_x64-setup.exe"
                                          }
                   }
 }
