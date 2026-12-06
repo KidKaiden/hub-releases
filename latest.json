@@ -1,11 +1,11 @@
 {
-    "version":  "0.40.0",
-    "notes":  "Panel: lift shadow only while open; Pop-up panel matches the rest of the Hub; Business: group and ungroup items, each order\u0027s own profit, quick Sold, item pages",
-    "pub_date":  "2026-12-05T00:58:37Z",
+    "version":  "0.41.0",
+    "notes":  "New: Simulator music: pick the part of any song. See the song drawn as its sound, tap or drag to set the start, play it from there, or press Best part.; Four new built-in tracks made to grab attention from the first second: Arena Drop, Steel Rush, Final Round and Overclock.; Tournaments: one song, random, or each piece, where every fight can have its own song and its own part.; Banking: connect your bank automatically through TrueLayer (free, read-only, approved in your bank\u0027s own app). Payments and balances come in by themselves.; No connection needed: bring in the file your bank lets you download. NatWest, Nationwide, Revolut and Monzo files are recognised; any other layout is set up once, column by column.. Improved: The built-in tracks open on a hit, have a beat from the first second, and build into a drop every 8 bars.; Admin \u003e Banking sets up the bank connection in six short steps with pictures, and checks it works.. Fixed: The Music section fits on PC and phone: no cut-off names, no empty space, and the part picker works on Race and Ring Escape too.",
+    "pub_date":  "2026-12-06T12:43:30Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkNkcDNncHZWV0d0bE5ZQ21IU3lPbUplMTlLKy8vK3AyRko3NDkxWHdDNnpmeVZSQXpoVkI3WVZLNDdCY0Y4SDg0cTJsNkJxcGRSY3NuWDAzeWJaUlFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDMyNDI5CWZpbGU6SHViXzAuNDAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40MC4wCnB4RDRxUHRmMFVEVVcrVHR4dDFLZlRqYjVnWnA1R1VsR0ppMXdwVDFEaVNuYUlIbFNkc2tJVEp4Y2gzUXVPYzI4V0tlSU43Qm5BVDI2Q2NrRkU2NkNBPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.40.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkN5dDZodzlBUlliK2xNMWdTQ3NJSFk1c1hKQUp5SUx5Ujk0NU9sVXpva3hBMnNYTWF5elRUYjVSTmp4Y2h1WWJtRHdGSzlqQng4OStNMVJzMVpzQVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTYxMTQ2CWZpbGU6SHViXzAuNDEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40MS4wCk1memFJMTYwY1VkUlBmOXJaTEVuYVliR2pBR3BielArM1pyZGRmWjQyNjZ4UE9IdmZIZjJCTW5NK1hjb0ZSWEFsckhIUEtVeUpKYUYxQXNXWUNvbkNBPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.41.0_x64-setup.exe"
                                          }
                   }
 }
