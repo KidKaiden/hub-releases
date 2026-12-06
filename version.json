@@ -1,5 +1,5 @@
 {
- "version": "0.42.1",
- "built": "2026-12-06T22:09:27.136Z",
- "notes": "Improved: Music, Each piece: every piece is a small card with its name on one line and its song underneath, side by side on a wide screen, with no empty column on the left.. Fixed: A video you have just made plays with its sound straight away. Before, it could start silent until you pressed pause and play.; Long names in drop-down lists stay on one line inside the box instead of spilling over; the full name shows in the list."
+ "version": "0.43.0",
+ "built": "2026-12-06T23:14:28.032Z",
+ "notes": "New: Five new arrows. Ricochet: every wall it bounces off makes its next hit harder, and its Multiball fires six bouncing balls. Forge: heats up as it fights, burns when red hot, then quenches in a blast of steam, and drops an Anvil.; Octo: ink that blinds and leaves slippery puddles, and an Ink Tide with tentacles. Gong: every third hit rings a shockwave, and its Great Bell traps you and rings three times. Puppeteer: strings that yank you into the walls, and a Marionette that throws you wall to wall.. Improved: The first ten arrows have new spell effects: Lumen wears a turning sun, Singularity pebbles in orbit, Voltaic crackles, Gale ribbons of wind, Venom bubbles, Mirage mirror shards, Magma flames, Glacier ice crystals, Verdant a ring of leaves and Bastion hex plates that fill as it stores damage.; Their shots have their own shapes (a lance of light, a jagged bolt, a wind crescent, a fireball, an ice shard), their hits leave their own element, and every one of their ultimates opens bigger.; The whole roster was rebalanced for the five newcomers: every arrow now wins between 44% and 54% of its fights, and in Race the new arrows win about as often as the rest."
 }

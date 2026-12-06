@@ -1,11 +1,11 @@
 {
-    "version":  "0.42.1",
-    "notes":  "Improved: Music, Each piece: every piece is a small card with its name on one line and its song underneath, side by side on a wide screen, with no empty column on the left.. Fixed: A video you have just made plays with its sound straight away. Before, it could start silent until you pressed pause and play.; Long names in drop-down lists stay on one line inside the box instead of spilling over; the full name shows in the list.",
-    "pub_date":  "2026-12-06T22:05:37Z",
+    "version":  "0.43.0",
+    "notes":  "New: Five new arrows. Ricochet: every wall it bounces off makes its next hit harder, and its Multiball fires six bouncing balls. Forge: heats up as it fights, burns when red hot, then quenches in a blast of steam, and drops an Anvil.; Octo: ink that blinds and leaves slippery puddles, and an Ink Tide with tentacles. Gong: every third hit rings a shockwave, and its Great Bell traps you and rings three times. Puppeteer: strings that yank you into the walls, and a Marionette that throws you wall to wall.. Improved: The first ten arrows have new spell effects: Lumen wears a turning sun, Singularity pebbles in orbit, Voltaic crackles, Gale ribbons of wind, Venom bubbles, Mirage mirror shards, Magma flames, Glacier ice crystals, Verdant a ring of leaves and Bastion hex plates that fill as it stores damage.; Their shots have their own shapes (a lance of light, a jagged bolt, a wind crescent, a fireball, an ice shard), their hits leave their own element, and every one of their ultimates opens bigger.; The whole roster was rebalanced for the five newcomers: every arrow now wins between 44% and 54% of its fights, and in Race the new arrows win about as often as the rest.",
+    "pub_date":  "2026-12-06T23:12:38Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkNsekRZTjdqdjI0T1EzNis5RzNxR3pHcWFIdS84czhCeWw2Yndjb2txSSt3cjhic3RZWStaVmxiY3BncTFKWSttclpnVlA3M2Y2bUJvOUJoT3BiNlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk0OTY0CWZpbGU6SHViXzAuNDIuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Mi4xCldYb0J0REx1TjlEOUgzb3kyVjNyMTZJdW1aMDFodWlSaGFMS1lybTg3bHBTMGtmUnhWWkFXdWx5ZDdSemh0emtCTWNhRXVuanhLcGFlbFRZeXFncUNnPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.42.1_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkcyMFFNczNuQS93cWJHM0JEbFRhajVlRzh4NkdYVHZmT2VzNitvUlpET1pWSExSK0x5MEpwcHRoT1g1cmgvbW1jNTRqRm1BM1N5Y3ZaL0k2Vi9Wc3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk4ODY2CWZpbGU6SHViXzAuNDMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40My4wCm9SWEJHNW9TT2UxckZvUXVYbmxmV1ZpZ2pzaE5SaHNGNXo0WlVPRVpMNDJaN3FxOVN5UGhKZERLZWhjdElnb1FkZllSeFo5MzNqTzlaMHJiL0Z5K0NRPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.43.0_x64-setup.exe"
                                          }
                   }
 }
