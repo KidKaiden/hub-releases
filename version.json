@@ -1,5 +1,5 @@
 {
- "version": "0.45.1",
- "built": "2026-12-07T04:00:27.222Z",
- "notes": "New: The local AI's answers appear word by word as it writes them: the first words show in about a fifth of a second. Answers about your own money, tasks and notes still appear whole, once checked.. Fixed: Answers from your apps (bills, tasks, money, trading) no longer come with \"Guess:\" on every line: Â£64.20 now matches the 64.2 your app holds. Wrong numbers are still caught.; Honest timing, measured on the PC: chat about 1 to 2 seconds, questions about your own things about 3 to 4 seconds (it reads the app, then answers). 0.45.0 said 1 to 2 for all of them."
+ "version": "0.46.0",
+ "built": "2026-12-07T05:06:07.987Z",
+ "notes": "Finance round: new screens in the checks, notes for Notion; Finance: debts and bills in step, everything editable, data version 3"
 }

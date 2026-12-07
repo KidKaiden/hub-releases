@@ -1,6 +1,6 @@
 {
-    "version":  "0.45.1",
-    "notes":  "New: The local AI\u0027s answers appear word by word as it writes them: the first words show in about a fifth of a second. Answers about your own money, tasks and notes still appear whole, once checked.. Fixed: Answers from your apps (bills, tasks, money, trading) no longer come with \"Guess:\" on every line: Â£64.20 now matches the 64.2 your app holds. Wrong numbers are still caught.; Honest timing, measured on the PC: chat about 1 to 2 seconds, questions about your own things about 3 to 4 seconds (it reads the app, then answers). 0.45.0 said 1 to 2 for all of them.",
-    "pub_date":  "2026-12-07T03:58:38Z",
-    "url":  "files/Hub-0.45.1.apk"
+    "version":  "0.46.0",
+    "notes":  "Finance round: new screens in the checks, notes for Notion; Finance: debts and bills in step, everything editable, data version 3",
+    "pub_date":  "2026-12-07T05:03:30Z",
+    "url":  "files/Hub-0.46.0.apk"
 }
