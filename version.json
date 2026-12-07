@@ -1,5 +1,5 @@
 {
- "version": "0.46.1",
- "built": "2026-12-07T06:40:52.816Z",
- "notes": "New: A natural voice: Emma, a British voice made on your PC (Kokoro), a little livelier than before. Seven more British voices to pick from in the voice settings. The old robotic one is only used if the new one is missing.; The AI chat is laid out for talking: no box inside the page, a living orb that shows when it's listening, thinking or speaking, a listening bar with your voice level, a big microphone button and a Play button on every answer. On the phone everything else sits behind the â‹¯ button.. Improved: Better listening: your PC now writes down what you say with Parakeet, which is more accurate than before and doesn't make up words in silence. It waits longer before deciding you've finished, so it no longer stops while you're thinking.; The AI talks more warmly and with a bit more energy."
+ "version": "0.46.2",
+ "built": "2026-12-07T18:13:20.666Z",
+ "notes": "Improved: Finance on a PC: the Goal page is two columns, and the Archive and General settings use the full width.. Fixed: Finance: payments on debts, goals and pots show their amounts again, and old payments say Payment instead of Extra payment.; Finance: the back arrow names the page it goes back to, such as Holiday pot, instead of just Back."
 }

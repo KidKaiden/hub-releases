@@ -1,11 +1,11 @@
 {
-    "version":  "0.46.1",
-    "notes":  "New: A natural voice: Emma, a British voice made on your PC (Kokoro), a little livelier than before. Seven more British voices to pick from in the voice settings. The old robotic one is only used if the new one is missing.; The AI chat is laid out for talking: no box inside the page, a living orb that shows when it\u0027s listening, thinking or speaking, a listening bar with your voice level, a big microphone button and a Play button on every answer. On the phone everything else sits behind the â‹¯ button.. Improved: Better listening: your PC now writes down what you say with Parakeet, which is more accurate than before and doesn\u0027t make up words in silence. It waits longer before deciding you\u0027ve finished, so it no longer stops while you\u0027re thinking.; The AI talks more warmly and with a bit more energy.",
-    "pub_date":  "2026-12-07T06:39:03Z",
+    "version":  "0.46.2",
+    "notes":  "Improved: Finance on a PC: the Goal page is two columns, and the Archive and General settings use the full width.. Fixed: Finance: payments on debts, goals and pots show their amounts again, and old payments say Payment instead of Extra payment.; Finance: the back arrow names the page it goes back to, such as Holiday pot, instead of just Back.",
+    "pub_date":  "2026-12-07T18:10:48Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk1DZkY4TjVkTng3Z2FzK1c0NGwvT1JvRUpXcHNmdW5yWHA1TVFnS0ZLVFZJdTRXTEpPYkFXZm9KcU02VkxSK2d4ZEtMQzlZa1lNWUdOdk5iUS96ZVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI1NjUxCWZpbGU6SHViXzAuNDYuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ni4xClB5YmExOUtUTmNiK3hveDJ0WXM0b0ZQWmViNGVTNXZIK2tWd1ZmUVUwUkJlQlRHSzFuWXAvMHhadmxseHZaVVYwMVU4dHJTRFhjOURrNWFLOHhDekRRPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.46.1_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wkxna1BBR1ZEa0VuZE8vb0xPdHF2OWhCamF5dkozYWVlaUNXMVZLVFAzN2FRajNNZmJSWW1FblRjZTdGOFh4dkdxVHl2Y2ppTXVsWmhWZ1ZZKzAxdmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjY3MTk5CWZpbGU6SHViXzAuNDYuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ni4yCkxzc1pNOTQ1cGEra1Z5ZC82Y0VGK3FIMHNEendzV29JVVhDQmowRTJKZ0tHeUxIOVVYOVJoQkZCd1BHb2V3ZVpGQjVSZ0dIWVZHNFhuZFFSLzd0OUNnPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.46.2_x64-setup.exe"
                                          }
                   }
 }
