@@ -1,11 +1,11 @@
 {
-    "version":  "0.46.0",
-    "notes":  "Finance round: new screens in the checks, notes for Notion; Finance: debts and bills in step, everything editable, data version 3",
-    "pub_date":  "2026-12-07T05:03:30Z",
+    "version":  "0.46.1",
+    "notes":  "New: A natural voice: Emma, a British voice made on your PC (Kokoro), a little livelier than before. Seven more British voices to pick from in the voice settings. The old robotic one is only used if the new one is missing.; The AI chat is laid out for talking: no box inside the page, a living orb that shows when it\u0027s listening, thinking or speaking, a listening bar with your voice level, a big microphone button and a Play button on every answer. On the phone everything else sits behind the â‹¯ button.. Improved: Better listening: your PC now writes down what you say with Parakeet, which is more accurate than before and doesn\u0027t make up words in silence. It waits longer before deciding you\u0027ve finished, so it no longer stops while you\u0027re thinking.; The AI talks more warmly and with a bit more energy.",
+    "pub_date":  "2026-12-07T06:39:03Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WlBnNEYwa3M4Y21zRVJqU253Nm9WYlVNWmdGSDh0Vzc5UUJGQWVFOTMzTGdsMUN4d2duZXNDc0w1R2Z0aDA2dWxCajRIZUFtdjdUeXdVWFEwM2tNVmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjE5OTY2CWZpbGU6SHViXzAuNDYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ni4wCmUwRWVqbzlEaXR2a0RiWVNBcklRMnJGRDZrL2VIM3k0aXl4VVRMa28xT3FqV3M2R0tJVmhBMVVNbWh6RlRpalZGSWYrR3FEQkRWTHhqRlowaC8reENnPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.46.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk1DZkY4TjVkTng3Z2FzK1c0NGwvT1JvRUpXcHNmdW5yWHA1TVFnS0ZLVFZJdTRXTEpPYkFXZm9KcU02VkxSK2d4ZEtMQzlZa1lNWUdOdk5iUS96ZVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI1NjUxCWZpbGU6SHViXzAuNDYuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40Ni4xClB5YmExOUtUTmNiK3hveDJ0WXM0b0ZQWmViNGVTNXZIK2tWd1ZmUVUwUkJlQlRHSzFuWXAvMHhadmxseHZaVVYwMVU4dHJTRFhjOURrNWFLOHhDekRRPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.46.1_x64-setup.exe"
                                          }
                   }
 }

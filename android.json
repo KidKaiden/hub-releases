@@ -1,6 +1,6 @@
 {
-    "version":  "0.46.0",
-    "notes":  "Finance round: new screens in the checks, notes for Notion; Finance: debts and bills in step, everything editable, data version 3",
-    "pub_date":  "2026-12-07T05:03:30Z",
-    "url":  "files/Hub-0.46.0.apk"
+    "version":  "0.46.1",
+    "notes":  "New: A natural voice: Emma, a British voice made on your PC (Kokoro), a little livelier than before. Seven more British voices to pick from in the voice settings. The old robotic one is only used if the new one is missing.; The AI chat is laid out for talking: no box inside the page, a living orb that shows when it\u0027s listening, thinking or speaking, a listening bar with your voice level, a big microphone button and a Play button on every answer. On the phone everything else sits behind the â‹¯ button.. Improved: Better listening: your PC now writes down what you say with Parakeet, which is more accurate than before and doesn\u0027t make up words in silence. It waits longer before deciding you\u0027ve finished, so it no longer stops while you\u0027re thinking.; The AI talks more warmly and with a bit more energy.",
+    "pub_date":  "2026-12-07T06:39:03Z",
+    "url":  "files/Hub-0.46.1.apk"
 }
