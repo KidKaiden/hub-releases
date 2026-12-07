@@ -1,11 +1,11 @@
 {
-    "version":  "0.44.1",
-    "notes":  "Fixed: Admin \u003e Server \u003e Update now did nothing: the update was started in a way that closed straight away. It now runs, from the PC or the phone.; World Link no longer spins on Connecting for ever: if the screen can\u0027t start it says why, and gives up after 20 seconds with no picture.",
-    "pub_date":  "2026-12-07T01:39:27Z",
+    "version":  "0.44.2",
+    "notes":  "New: The server updates itself a few minutes after each release: a backup first, and it goes back by itself if anything fails. Admin \u003e Server \u003e Update by itself turns it off.. Fixed: 0.44.1\u0027s update could lock you out for a few minutes: the new server waited for the update to finish while the update waited for the new server. Updates now restart the server in about 10 seconds.",
+    "pub_date":  "2026-12-07T02:07:13Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wkg2NjJqMStjVVJGc21relhjQ2VvakF3SWxWQkVCdGhkbld1aDgxckdtQXY2VmRpbU03MXl0YWtuOUpFWlpCSDkzNzQrOWpOM3VLUkxFcnhtRVRFdWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjA3NjczCWZpbGU6SHViXzAuNDQuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40NC4xClBIcGhlMzdiL0UrZGpyby95T1NJSTZiZXVMT1loL0tHR0lFWnFyUnB4dnUxM1RybzYxQ29mR0VjMHJ5ZjV6aEV2K2NWeElGc2NzTE1xZmFVaWxMcUFnPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.44.1_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk9hUDVLZ1gwKzg4ODZvWnpYekIrSjRGOEJGdlpST3c4NW41ekZqUVhFb1U5U29EcExqYjVqTmNoWnBiK3R0aTFPTmV0b2lHd2lyOE9hY0RzL21YM3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjA5MzQxCWZpbGU6SHViXzAuNDQuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40NC4yCjJuRk9QWmxOb3ZmL3V5MmlvVStZRmNkQmNlWitIK2sxZkJJaUpxWGNBcGZqN2JWeXBCSlRzUFlGNitsNFNFaUZvYUxPbWQ4Y2VPbDVnWU04QS8zU0R3PT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.44.2_x64-setup.exe"
                                          }
                   }
 }

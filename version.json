@@ -1,5 +1,5 @@
 {
- "version": "0.44.1",
- "built": "2026-12-07T01:41:14.616Z",
- "notes": "Fixed: Admin > Server > Update now did nothing: the update was started in a way that closed straight away. It now runs, from the PC or the phone.; World Link no longer spins on Connecting for ever: if the screen can't start it says why, and gives up after 20 seconds with no picture."
+ "version": "0.44.2",
+ "built": "2026-12-07T02:09:03.048Z",
+ "notes": "New: The server updates itself a few minutes after each release: a backup first, and it goes back by itself if anything fails. Admin > Server > Update by itself turns it off.. Fixed: 0.44.1's update could lock you out for a few minutes: the new server waited for the update to finish while the update waited for the new server. Updates now restart the server in about 10 seconds."
 }
