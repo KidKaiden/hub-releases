@@ -1,6 +1,6 @@
 {
-    "version":  "0.46.3",
-    "notes":  "Business rebuild: phone check can run on one app\u0027s pages; report updated; Business: forms fit small phones, Reports one row, PC overview without empty space; Business rebuild report: old data, accessibility and motion checks, open points; Business: old data check, Business screens in the accessibility and motion checks, tap targets, PC overview fits; Business: phone polish, contrast fixes, checks cover the Business screens, report; Business: one Needs-you list, Money and Stock for the phone, bug and dead-code pass; Business: overview rebuilt summary-first, phone bottom bar, one Add button, Add stock; Business rebuild: findings before building",
-    "pub_date":  "2026-12-07T20:51:42Z",
-    "url":  "files/Hub-0.46.3.apk"
+    "version":  "0.46.4",
+    "notes":  "Business: tap the business name on the overview to switch business (or All businesses, or a new one)",
+    "pub_date":  "2026-12-07T21:17:44Z",
+    "url":  "files/Hub-0.46.4.apk"
 }
