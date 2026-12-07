@@ -1,6 +1,6 @@
 {
-    "version":  "0.44.2",
-    "notes":  "New: The server updates itself a few minutes after each release: a backup first, and it goes back by itself if anything fails. Admin \u003e Server \u003e Update by itself turns it off.. Fixed: 0.44.1\u0027s update could lock you out for a few minutes: the new server waited for the update to finish while the update waited for the new server. Updates now restart the server in about 10 seconds.",
-    "pub_date":  "2026-12-07T02:07:13Z",
-    "url":  "files/Hub-0.44.2.apk"
+    "version":  "0.45.0",
+    "notes":  "New: The local AI finds what you mean in the whole Hub: it is handed only the few actions, pages and settings your message is about, and can look through the rest itself. It can open settings too.. Improved: The local AI talks normally: chat, ideas and general knowledge get full answers, and it says plainly when it is not sure. Your own money, tasks and notes still come only from your apps.; Local AI replies in about 1 to 2 seconds: the model now fits fully on the graphics card, stays loaded for an hour, and wakes when you open AI chat.",
+    "pub_date":  "2026-12-07T03:32:07Z",
+    "url":  "files/Hub-0.45.0.apk"
 }
