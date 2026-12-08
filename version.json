@@ -1,5 +1,5 @@
 {
- "version": "0.46.4",
- "built": "2026-12-07T21:19:40.097Z",
- "notes": "Business: tap the business name on the overview to switch business (or All businesses, or a new one)"
+ "version": "0.47.0",
+ "built": "2026-12-08T00:56:36.033Z",
+ "notes": "New: Business: switch parts on or off in Business settings (stock, sales channels, jobs, rentals, things held for customers, charges over time). Only the parts you use show.; Business: rentals and things you keep for customers. Lend out or take in, see what is late or due back, charge by the day, week or month and invoice what is not charged yet. Each one has its own page with the next step.; Business: a To send list for online orders, with tracking and undo. Returns can be marked broken, so they stay a cost and don't go back in stock.. Improved: Business: a new business starts from Sell products, Services, Rent things out or Mixed. Stock orders take a sell price for each line and show the profit on each.; Business on a PC: Customers show their history beside the list, and Settings, Reports and the rental pages use the whole screen.. Fixed: Business: \"1 day late\" instead of \"1 days late\", easier-to-tap tax links on the phone, and clearer text on the rental steps."
 }
