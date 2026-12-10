@@ -1,6 +1,6 @@
 {
-    "version":  "0.50.0",
-    "notes":  "New: Simulator, Publish: all three are there now: Tournament, Race and Ring Escape. You can also choose the times while you make the videos.; Simulator, Sound: choose whether new videos start with sound. Ring Escape\u0027s preview has a speaker button.. Improved: Simulator, Publish: a new, cleaner page. Your queue is a list with a picture of each video, grouped by day. Tap one to change its words or time. New post is its own screen, with the Hub calendar for picking when.; Simulator: less wasted space. Sandbox sits in two columns on the PC; on the phone the song list is two across and the video choices take less room.. Fixed: Simulator: a new video no longer plays silently until you touch it.",
-    "pub_date":  "2026-12-10T13:22:08Z",
-    "url":  "files/Hub-0.50.0.apk"
+    "version":  "0.51.0",
+    "notes":  "New: Simulator: make the videos and add them to the queue from the third column, with where they go and when.; Simulator: switch the preview between Phone and PC. Wide tournament videos are laid out in a grid under the player.. Improved: Simulator: Tournament, Race and Ring Escape are now one page, Simulations, with a tab for each. Same steps, cleaner look. On the phone: Set up, Preview and Make.; Simulator, Publish: just the queue now. New post takes you to the simulator that makes it.; Simulator: far fewer words on screen.",
+    "pub_date":  "2026-12-10T17:59:48Z",
+    "url":  "files/Hub-0.51.0.apk"
 }
