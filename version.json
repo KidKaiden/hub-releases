@@ -1,5 +1,5 @@
 {
- "version": "0.52.0",
- "built": "2026-12-10T20:19:32.385Z",
- "notes": "New: Simulator, Race: every map is its own track, with that map's scenery and colours.; Simulator, Ring Escape: bright colour sets (Neon, Rainbow, Candy, Sunset, Ocean). One colour is still there.. Fixed: Simulator: a tournament now opens on the map you picked, not on the final's Olympus.; Simulator, Race: the preview starts on the track instead of a blank grey screen.; Simulator, Race: after a power-up close-up the camera now glides back to the front. Camera return sets how fast."
+ "version": "0.53.0",
+ "built": "2026-12-10T23:06:22.843Z",
+ "notes": "New: Simulator: thumbnails keep their look, with a hint of the map the video opens on.. Improved: Simulator: much less glare, so you can always see the arrows, even in a crowded clash.. Fixed: Simulator, Coliseum: the map shows once, inside the battle and round it, instead of repeating like a mirror.; Simulator: maps are no longer stretched in the Coliseum or beside a race track.; Simulator: the Coliseum and the arrow previews now use the new arrow look."
 }
