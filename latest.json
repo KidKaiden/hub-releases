@@ -1,11 +1,11 @@
 {
-    "version":  "0.51.0",
-    "notes":  "New: Simulator: make the videos and add them to the queue from the third column, with where they go and when.; Simulator: switch the preview between Phone and PC. Wide tournament videos are laid out in a grid under the player.. Improved: Simulator: Tournament, Race and Ring Escape are now one page, Simulations, with a tab for each. Same steps, cleaner look. On the phone: Set up, Preview and Make.; Simulator, Publish: just the queue now. New post takes you to the simulator that makes it.; Simulator: far fewer words on screen.",
-    "pub_date":  "2026-12-10T17:59:48Z",
+    "version":  "0.52.0",
+    "notes":  "New: Simulator, Race: every map is its own track, with that map\u0027s scenery and colours.; Simulator, Ring Escape: bright colour sets (Neon, Rainbow, Candy, Sunset, Ocean). One colour is still there.. Fixed: Simulator: a tournament now opens on the map you picked, not on the final\u0027s Olympus.; Simulator, Race: the preview starts on the track instead of a blank grey screen.; Simulator, Race: after a power-up close-up the camera now glides back to the front. Camera return sets how fast.",
+    "pub_date":  "2026-12-10T20:17:15Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkpwSXhsYVBRSmVLWTRXTklua0R2R3FUNTBUbHdwR3l0aTk2cUhhczN2UWJYelFNZGozYjRBZlZ0UU9tYjhjeHdzOWp4SnlDT2tXYlphUWVra3JuNGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTI1Njk2CWZpbGU6SHViXzAuNTEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41MS4wCitncGhscUNjUmcyMWN1Rnc0dzlueHRTT2drdXo1anROaFZmWkgvZHVCc2o1bzZSZ1FmR2xpTmpCckhIUTU5UnY3QmVrWk9uVlY1VHlNWEJNTzNISUNRPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.51.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk11TW5TV2ZNcmVQZm84dEEwQzJDallrNlExZXlrQWtqazEvWWRlZWxPdU9TWXlVdzBaSDdrbnA0aWhjdHh0NGw5QkZtVW9zZmY4Yyt6VXhGRGtLdXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTMzOTcwCWZpbGU6SHViXzAuNTIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41Mi4wClFLUGlVZVdkWTI0c2t4MWcwVFRIZHc3MU1pd0cwdTgralRJSU9oUE1LSUlzR3hiZzYvd2JMY0dhYyt0aWlEbmwyOFZoMUVvcVQ4c0RxanJUakpRbUR3PT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.52.0_x64-setup.exe"
                                          }
                   }
 }
