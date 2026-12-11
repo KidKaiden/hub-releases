@@ -1,11 +1,11 @@
 {
-    "version":  "0.53.0",
-    "notes":  "New: Simulator: thumbnails keep their look, with a hint of the map the video opens on.. Improved: Simulator: much less glare, so you can always see the arrows, even in a crowded clash.. Fixed: Simulator, Coliseum: the map shows once, inside the battle and round it, instead of repeating like a mirror.; Simulator: maps are no longer stretched in the Coliseum or beside a race track.; Simulator: the Coliseum and the arrow previews now use the new arrow look.",
-    "pub_date":  "2026-12-10T23:04:25Z",
+    "version":  "0.54.0",
+    "notes":  "New: Simulator: one Simulations page with a card for each simulator: Tournament, Ring Escape, Sprint Race and Full Race.; Simulator, Full Race: laps with a course map, six heats, semi-finals, a final and a podium. Make every race, just one, or a short clip of each.; Simulator, Race rules: switch each race rule on or off and set its numbers, including how comebacks and camera moves work.. Improved: Simulator, Race: only the big moments get a close-up, with different camera moves and speed effects, so the race keeps flowing.; Simulator, Race: the arrows are evened out, so any of them can win.",
+    "pub_date":  "2026-12-11T00:49:03Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk1FWnRkQUJTcU42MWJIYno4WXNVNEhvSXBmdFlBWVFnQVNBeVZreDZkcmFNcjBaRjBvOWs3SFROaWRYcVR2L1Q4ZUs1aEFvTXpiQ1MxRllsa01SOUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQzOTgwCWZpbGU6SHViXzAuNTMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41My4wCkNUQnlMYmxlM1RPQkxoQjY4amRiL0hMajcxYWZOQVZvQkZMb3NCdXZ3N1AzaVNBd2V6VDJ5NEw3TkdCend3S0hsM2s3cFlkdnJXWWp3cUdHV1VVd0JnPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.53.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkVYNlZLem1DU0VvVWVWdzVOU01hcW5uemp2YkNnQy9jdFY1ZXJieHVZZlJDdmFxajFrODBmVzgrMkRpYytlYVlRRVNQdksreEpNb2h1OG1tdlpiZ2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTUwMjU2CWZpbGU6SHViXzAuNTQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41NC4wCmVIdjl4akp0UWJuaHk4eGMwejhZdlE5SThZekpGT0x2YWs5a0FoTTBCQThaSHVjdGVibWVmUnMyMmJVekI5QWlaSnU5elFvcjBBa1BiaTVFUS9ZOUNBPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.54.0_x64-setup.exe"
                                          }
                   }
 }
