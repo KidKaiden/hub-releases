@@ -1,5 +1,5 @@
 {
- "version": "0.60.0",
- "built": "2026-12-11T09:45:24.849Z",
- "notes": "New: Simulator, Race: the five stopping arrows each play their own way. Doom counts 3, 2, 1 over its target, Aeon lays rings you have to steer round, Lumen flashes from far away, Ronin cuts and cannot be stopped for a moment, and Siren drags its target over.; Simulator, Race: each of those five has its own look and sound.. Improved: Simulator, Race: the arrows are evened out again, and Glacier's freeze is a little lighter."
+ "version": "0.61.0",
+ "built": "2026-12-11T10:44:11.245Z",
+ "notes": "New: Simulator, Race: the five dragging arrows each play their own way. Singularity pulls hardest then lets go, Luna pulls two and speeds through its own moonlight, Puppeteer yanks you into the wall, Serpent leaves a body that catches whoever follows, and Visitor lifts you off the track.; Simulator, Race: each of those five has its own look and sound.. Improved: Simulator, Race: the arrows are evened out again with the new pulls in."
 }
