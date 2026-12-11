@@ -1,5 +1,5 @@
 {
- "version": "0.56.0",
- "built": "2026-12-11T06:25:10.068Z",
- "notes": "New: Simulator, Race: the eight trap arrows each play their own way. Bomber's mine blows arrows sideways, Magma sets them alight, Octo inks them, Venom's poison stacks up, Ranger's snares come back round, Slime sticks, Trooper's smoke hides whoever is in it and Weaver's web holds them fast.; Simulator, Race: each of those eight has its own look and sound.. Improved: Simulator, Race: the arrows are evened out again with the new traps in."
+ "version": "0.57.0",
+ "built": "2026-12-11T07:17:35.425Z",
+ "notes": "New: Simulator, Race: the eight shooting arrows each play their own way. Mirage fires from copies of itself, Godfire shoots red then blue, Hydra's three heads bite, Jester rolls a die on every hit, Nova's stars burst, Outlaw fires once and has to reload, Prism's three colours each do something different and Sniper picks off whoever is in front.; Simulator, Race: each of those eight has its own look and sound.. Improved: Simulator, Race: the arrows are evened out again with the new shots in."
 }
