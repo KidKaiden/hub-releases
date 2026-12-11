@@ -1,11 +1,11 @@
 {
-    "version":  "0.55.0",
-    "notes":  "New: Simulator, Race: the ten dash arrows each play their own way. Blitz goes Super on its third go, Chosen One has three tricks, Comet jumps through the sky, Duelist lunges, Echo dashes twice, Voltaic leaves lightning, Phantom can\u0027t be touched, Ricochet bounces off the walls, Shark bites from below and Umbra slips through the shadows.; Simulator, Race: each of those ten has its own wind-up, effect and sound.. Improved: Simulator, Race: the arrows are evened out again with the new tricks in.",
-    "pub_date":  "2026-12-11T03:13:03Z",
+    "version":  "0.56.0",
+    "notes":  "New: Simulator, Race: the eight trap arrows each play their own way. Bomber\u0027s mine blows arrows sideways, Magma sets them alight, Octo inks them, Venom\u0027s poison stacks up, Ranger\u0027s snares come back round, Slime sticks, Trooper\u0027s smoke hides whoever is in it and Weaver\u0027s web holds them fast.; Simulator, Race: each of those eight has its own look and sound.. Improved: Simulator, Race: the arrows are evened out again with the new traps in.",
+    "pub_date":  "2026-12-11T06:22:27Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkR1amp6SDhJZFVhV3lqSXlkeFVDVnc0ck4rV2NMdFc4RzRZdmdGRXBUN3hibEsyTDAvL3hHWWFuTFFVazdpT1IzSkxDQkVNcHlOOVc1NnFGSG4wUGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTU4ODk0CWZpbGU6SHViXzAuNTUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41NS4wCmRlblo4MUFYV3NvZnNwNVNTUTNHRVNvZXIxa2xxRDJYVVFKeXZ5V1lKWDRncHhrUDBNUVN1RE1ZWXdMK3ZjSXptT1FscSt4ZllWMFZjRnIvTlNjMkFnPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.55.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk5CSEQzcTdOdytrS05USWx0aHpPZmw1SmNjMmVhRFZjYVp3eGYyU3FVUk5uVi9CTW8vL3YxdzJMb21MNVRGTncwTk4wekxOT3d1VHJlcVJpS1dQQVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTcwMzA4CWZpbGU6SHViXzAuNTYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41Ni4wCkl0ZnVpM1k0TjYxV3kwa1ZDdy9WbnhEcERJbjVmUHRXKzk1UGtqYm55ZzFUZGVDVFJzckxDaWxFNXNuQUJZSWhpR1FjaE0zRVVmYTRXNVlDeFR0S0J3PT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.56.0_x64-setup.exe"
                                          }
                   }
 }
