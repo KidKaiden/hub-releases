@@ -1,5 +1,5 @@
 {
- "version": "0.61.0",
- "built": "2026-12-11T10:44:11.245Z",
- "notes": "New: Simulator, Race: the five dragging arrows each play their own way. Singularity pulls hardest then lets go, Luna pulls two and speeds through its own moonlight, Puppeteer yanks you into the wall, Serpent leaves a body that catches whoever follows, and Visitor lifts you off the track.; Simulator, Race: each of those five has its own look and sound.. Improved: Simulator, Race: the arrows are evened out again with the new pulls in."
+ "version": "0.62.0",
+ "built": "2026-12-11T12:59:13.637Z",
+ "notes": "New: Simulator, Race: the five arrows that get faster each play their own way. Ascendant changes form with every use, Engineer builds guns on the road, Forge heats up until it burns the road behind it, Maestro kicks harder when it lands on the beat, and Automaton bolts on a plate that takes a hit for it.; Simulator, Race: each of those five has its own look and sound.. Improved: Simulator, Race: the arrows are evened out again with the new tricks in.. Fixed: Simulator, Race: on races of two or three laps, the arrows that get faster no longer win far more than the rest."
 }
