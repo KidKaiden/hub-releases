@@ -1,6 +1,6 @@
 {
-    "version":  "0.63.0",
-    "notes":  "New: Simulator, Race: the four jumping arrows each play their own way. Glitch skips forward in jerks, Kitsune leaves a line of blue fire behind its jump, Looper goes out through one wall and in through the other, and Rift opens two portals that can pull a rival through with it.; Simulator, Race: each of those four has its own look and sound.. Improved: Simulator, Race: the arrows are evened out again with the new jumps in.. Fixed: Simulator, Race: the camera glides after an arrow that jumps instead of snapping to it.",
-    "pub_date":  "2026-12-11T14:03:44Z",
-    "url":  "files/Hub-0.63.0.apk"
+    "version":  "0.64.0",
+    "notes":  "New: Simulator, Race: the four shield arrows each play their own way. Angel\u0027s halo takes a hit and breaks into feathers, Instinct slides out of the way and gets better at it, Phoenix rises again the first time something would stop it, and Verdant leaves vines and keeps growing speed back.; Simulator, Race: each of those four has its own look and sound.. Improved: Simulator, Race: the arrows are evened out again with the new shields in.",
+    "pub_date":  "2026-12-11T14:50:20Z",
+    "url":  "files/Hub-0.64.0.apk"
 }

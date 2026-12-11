@@ -1,11 +1,11 @@
 {
-    "version":  "0.63.0",
-    "notes":  "New: Simulator, Race: the four jumping arrows each play their own way. Glitch skips forward in jerks, Kitsune leaves a line of blue fire behind its jump, Looper goes out through one wall and in through the other, and Rift opens two portals that can pull a rival through with it.; Simulator, Race: each of those four has its own look and sound.. Improved: Simulator, Race: the arrows are evened out again with the new jumps in.. Fixed: Simulator, Race: the camera glides after an arrow that jumps instead of snapping to it.",
-    "pub_date":  "2026-12-11T14:03:44Z",
+    "version":  "0.64.0",
+    "notes":  "New: Simulator, Race: the four shield arrows each play their own way. Angel\u0027s halo takes a hit and breaks into feathers, Instinct slides out of the way and gets better at it, Phoenix rises again the first time something would stop it, and Verdant leaves vines and keeps growing speed back.; Simulator, Race: each of those four has its own look and sound.. Improved: Simulator, Race: the arrows are evened out again with the new shields in.",
+    "pub_date":  "2026-12-11T14:50:20Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WktpZVRlZ2pwVG5lY2dMWjBlYXEwZGJzUTBkTzRXaldRR0RXU21yUHJxN0c4NnVEK3orRHJISlptblRQazEvUFp4YlNKNVJWTUtPN21wcmNwV3BuQndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk3OTM1CWZpbGU6SHViXzAuNjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42My4wClFMd3Q4NmpUUzk0bWVhVXRDanJ4WUU3VGRmTEJrck1LOGQ2cERIR1gzNHRvZnJGTkJWdWRwVm9MVC9XdktGYkVBcVRnakxKMGhzOEpaL2xQbDZQdENRPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.63.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wkp5dXplYlVMU1JtekV1UzRDME9zZms5aWNKYTdZOEhKWS95anZONzBhMHVrY0E4YkF1anpjNU5qNGNtenJrcFZKNkNtUEZ6UkJ1YmlodXF6N2laUUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDAwNzY1CWZpbGU6SHViXzAuNjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42NC4wCmUzUVdRZkp6Y2ZLZjJvUEcwSnpGWHdSOTNGK3pvdEl0Q01reWhyNXJZVCswNHJpVnNjREl6TnVvUjJBS1BKZ2dyUkFzd2pEY0JTZVBxZHdJbWxtV0JBPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.64.0_x64-setup.exe"
                                          }
                   }
 }
