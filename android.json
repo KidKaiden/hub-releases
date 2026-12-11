@@ -1,6 +1,6 @@
 {
-    "version":  "0.57.0",
-    "notes":  "New: Simulator, Race: the eight shooting arrows each play their own way. Mirage fires from copies of itself, Godfire shoots red then blue, Hydra\u0027s three heads bite, Jester rolls a die on every hit, Nova\u0027s stars burst, Outlaw fires once and has to reload, Prism\u0027s three colours each do something different and Sniper picks off whoever is in front.; Simulator, Race: each of those eight has its own look and sound.. Improved: Simulator, Race: the arrows are evened out again with the new shots in.",
-    "pub_date":  "2026-12-11T07:15:49Z",
-    "url":  "files/Hub-0.57.0.apk"
+    "version":  "0.58.0",
+    "notes":  "New: Simulator, Race: the seven slowing arrows each play their own way. Chrono\u0027s clock gives a burst back when it runs out, Drake breathes fire up close, Dune leaves sand drifts, Glacier freezes one arrow solid, Lich sends little skulls that feed it speed, Painter goes faster on its own paint and Swarm\u0027s drones fly out and sting.; Simulator, Race: each of those seven has its own look and sound.. Improved: Simulator, Race: the arrows are evened out again, and Comet takes a shorter leap.",
+    "pub_date":  "2026-12-11T08:09:07Z",
+    "url":  "files/Hub-0.58.0.apk"
 }
