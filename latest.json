@@ -1,11 +1,11 @@
 {
-    "version":  "0.58.0",
-    "notes":  "New: Simulator, Race: the seven slowing arrows each play their own way. Chrono\u0027s clock gives a burst back when it runs out, Drake breathes fire up close, Dune leaves sand drifts, Glacier freezes one arrow solid, Lich sends little skulls that feed it speed, Painter goes faster on its own paint and Swarm\u0027s drones fly out and sting.; Simulator, Race: each of those seven has its own look and sound.. Improved: Simulator, Race: the arrows are evened out again, and Comet takes a shorter leap.",
-    "pub_date":  "2026-12-11T08:09:07Z",
+    "version":  "0.59.0",
+    "notes":  "New: Simulator, Race: the six shoving arrows each play their own way. Avatar bends a different element each time, Gong throws a crowd further, Polarity pushes then pulls, Tide drags arrows out and back, Titan grows with every stomp and Gale shoves hardest and rides its own tailwind.; Simulator, Race: each of those six has its own look and sound.. Improved: Simulator, Race: the arrows are evened out again with the new shoves in.",
+    "pub_date":  "2026-12-11T08:55:40Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkZzYU9jQVlLV0t2Q2dsRW9YbFdBdjdUVG1VQ21EMTI0cXNPb0l2UU1PNVR0RmlycHMzb3lYWnVjbWdzTjdxY3ZhTE9CZGVJOGdoUGEzQ3Q3NXJ3bGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTc2NjU2CWZpbGU6SHViXzAuNTguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41OC4wClM2SDVmd2lPZ2N6cmF3OENsaXRDeWpWTVRTdWhmTWVhTjFxa2x4TFd1SGd2K1YrWkVKWkxZOGpXbVFyZCtCTHFnbWwxcXp3WjhWaGdqeWE1Yk43WkFnPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.58.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkdnQ3NNbkFiOTNKMWdXSWU1bEpsbG9PdjFtdmFRZ1ZmVUk1QkZRb2dKMW53Q3FiUTZLdkRvY3F2Y2ZDY3VDc3VHVEtmVnVMbHBHc1I1MTZpMXJjQmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTc5NDUwCWZpbGU6SHViXzAuNTkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41OS4wCmxQOG43N2l6amcxTm5WZTNmNDV0Z0gwODRCM1AySjVMQ3dtcks5TG9KS3JLVkw0L0txZWJONWJPMWQ2Z1JyZWlmK3huUmJjWkMzZWcrWmhqTkR4TENnPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.59.0_x64-setup.exe"
                                          }
                   }
 }
