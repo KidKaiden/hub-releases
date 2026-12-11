@@ -1,11 +1,11 @@
 {
-    "version":  "0.62.0",
-    "notes":  "New: Simulator, Race: the five arrows that get faster each play their own way. Ascendant changes form with every use, Engineer builds guns on the road, Forge heats up until it burns the road behind it, Maestro kicks harder when it lands on the beat, and Automaton bolts on a plate that takes a hit for it.; Simulator, Race: each of those five has its own look and sound.. Improved: Simulator, Race: the arrows are evened out again with the new tricks in.. Fixed: Simulator, Race: on races of two or three laps, the arrows that get faster no longer win far more than the rest.",
-    "pub_date":  "2026-12-11T12:57:24Z",
+    "version":  "0.63.0",
+    "notes":  "New: Simulator, Race: the four jumping arrows each play their own way. Glitch skips forward in jerks, Kitsune leaves a line of blue fire behind its jump, Looper goes out through one wall and in through the other, and Rift opens two portals that can pull a rival through with it.; Simulator, Race: each of those four has its own look and sound.. Improved: Simulator, Race: the arrows are evened out again with the new jumps in.. Fixed: Simulator, Race: the camera glides after an arrow that jumps instead of snapping to it.",
+    "pub_date":  "2026-12-11T14:03:44Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkVaVnRjaHdUUktiNkYvanBhTmtoMFpPRk11VzdidjB2bGxTc251T05sN2V0d0VVVk1PZjJ6akR6djd1azJqUnJ2QThEYmd5WnFBTkdXeXQ3K0F6VmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTkzOTUyCWZpbGU6SHViXzAuNjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42Mi4wCnhIQk0vdXp4RXFTTVdwZWJUOEpqTDZSL2hPRDRveFExOWVjTVZKY3BDc1ljMFJGbk1rbTRHaTZpaFZ2Z0EvY0ZOcnRleklxaGtBQ1Jadmppd3p1bUJnPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.62.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WktpZVRlZ2pwVG5lY2dMWjBlYXEwZGJzUTBkTzRXaldRR0RXU21yUHJxN0c4NnVEK3orRHJISlptblRQazEvUFp4YlNKNVJWTUtPN21wcmNwV3BuQndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk3OTM1CWZpbGU6SHViXzAuNjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42My4wClFMd3Q4NmpUUzk0bWVhVXRDanJ4WUU3VGRmTEJrck1LOGQ2cERIR1gzNHRvZnJGTkJWdWRwVm9MVC9XdktGYkVBcVRnakxKMGhzOEpaL2xQbDZQdENRPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.63.0_x64-setup.exe"
                                          }
                   }
 }
