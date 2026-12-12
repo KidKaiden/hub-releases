@@ -1,5 +1,5 @@
 {
- "version": "0.66.0",
- "built": "2026-12-12T01:33:26.310Z",
- "notes": "New: Simulator, Race: the three charging arrows each play their own way. Golem rolls like a boulder and shoves whoever it touches, Bastion soaks up hits and gives them back as one big shove, and Warden hooks the arrow ahead and drags it back.; Simulator, Race: each of those three has its own look and sound. That is every arrow now playing its own way.. Improved: Simulator, Race: the arrows are evened out again with the new charges in.. Fixed: Simulator, Race: dodging and ghosted arrows are no longer shown being shoved by Golem, and Devil's burn ring now sits round the arrow that is burning."
+ "version": "0.67.0",
+ "built": "2026-12-12T03:08:15.738Z",
+ "notes": "New: Simulator, Full Race: the first real map. Neon Circuit is a curved track, a figure of eight with a flyover, and the camera turns with the road as the arrows race round it. The little map in the corner now shows the real shape of the track, with the four quarters, the flyover and the start line.; Simulator, Full Race: the track is alive. Neon spills onto the road from both walls, lights run along the edges, arrows of light flow down the middle and a bright sweep crosses the road now and then. Beside the track there is circuit-board scenery (chips, capacitors, lit towers), a pit wall by the start and a light gantry across the road.. Improved: Simulator, Full Race: the shortest lap you can set is now 2 minutes, so every corner stays wide enough for the road. The other maps keep the straight track for now, one map at a time."
 }
