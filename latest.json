@@ -1,11 +1,11 @@
 {
-    "version":  "0.71.0",
-    "notes":  "New: Simulator, Full Race: the Wind map is a real track, The Gust. A causeway high above the clouds sweeps into one full curl, with a flyover you can see through, then ripples home. A windmill, a streamer gate, a sky rotunda and a twister stand beside it, with floating rocks, blossom trees, pinwheels, gusts and leaves.",
-    "pub_date":  "2026-12-12T10:26:45Z",
+    "version":  "0.72.0",
+    "notes":  "New: Simulator, Full Race: the Earth map is a real track, Canyon Rim. The road runs round the edge of a gorge, with layers of rock dropping to a teal river, then switchbacks, hairpins and a chicane. A geode, a vine gate, a great old tree and a waterfall stand beside it, with boulders, crystals, pines and fireflies.. Fixed: Simulator, Full Race: on the Wind map the open sky and clouds now come right up beside the road. Most of it was just off screen.",
+    "pub_date":  "2026-12-12T10:43:15Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkdSSjdXZVJ1cHlZWHo5KzdyL05UZDArTWs4cmh5OUIxS29yTjh3TEJQa3N0ZEhrT0JQOHZZNDBBTXF3S0llbW5CMjc1V3lhRnNrNTVoZ05uUzZET3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDcxMzE4CWZpbGU6SHViXzAuNzEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43MS4wCmY0dUprMWY4dEZMN0txT3V1ZmREN1FDYmdxbXVWenBUUUV3cnlsY1gzRlFtMUJCQTNBYVVxcmJ2S0d3eTZmeWlwaUcxcUlheldQYS9nV3hNdDhXcUJBPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.71.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk9qK1Zjb2Fia0pZNnRMV3QxeGRKVFJBdmI0RmR4MjJjclpYaDZoTDFGK3owN2pEclF4WDVzVWRtUFA0K3Z0L016UVg5ejd3QVVHMkgrRVNoR0VkYWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDcyMzA4CWZpbGU6SHViXzAuNzIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43Mi4wCjIrRVkxeWMzWW5zTzFjSndOQyt3cVVJR2x2WG5NOXd6Tk5EaXh2MFZjZmJjbmtkeWxSQ2RBRnYxb2l4cmhqZ2RWSFBhY1g0R0VVdElQWmt1OEtYZkN3PT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.72.0_x64-setup.exe"
                                          }
                   }
 }

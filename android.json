@@ -1,6 +1,6 @@
 {
-    "version":  "0.71.0",
-    "notes":  "New: Simulator, Full Race: the Wind map is a real track, The Gust. A causeway high above the clouds sweeps into one full curl, with a flyover you can see through, then ripples home. A windmill, a streamer gate, a sky rotunda and a twister stand beside it, with floating rocks, blossom trees, pinwheels, gusts and leaves.",
-    "pub_date":  "2026-12-12T10:26:45Z",
-    "url":  "files/Hub-0.71.0.apk"
+    "version":  "0.72.0",
+    "notes":  "New: Simulator, Full Race: the Earth map is a real track, Canyon Rim. The road runs round the edge of a gorge, with layers of rock dropping to a teal river, then switchbacks, hairpins and a chicane. A geode, a vine gate, a great old tree and a waterfall stand beside it, with boulders, crystals, pines and fireflies.. Fixed: Simulator, Full Race: on the Wind map the open sky and clouds now come right up beside the road. Most of it was just off screen.",
+    "pub_date":  "2026-12-12T10:43:15Z",
+    "url":  "files/Hub-0.72.0.apk"
 }
