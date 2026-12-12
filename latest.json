@@ -1,11 +1,11 @@
 {
-    "version":  "0.77.0",
-    "notes":  "New: Simulator, Full Race: the Olympus map is a real track, Crown of the Gods. Three round towers over a processional way on a mountain top at sunset, with a colonnade gate, war banners, olive trees, laurel stones and gold embers rising.",
-    "pub_date":  "2026-12-12T12:38:29Z",
+    "version":  "0.78.0",
+    "notes":  "New: Simulator, Full Race: the Shrine map is a real track, Pilgrim\u0027s Path. Winding S-bends under a row of great gates, with a pagoda, a moon pond with koi, blossom trees, bamboo and petals drifting down.",
+    "pub_date":  "2026-12-12T12:50:08Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkR3VW5NbVNvU1VRb3kxVHhTd3pieGI3MVJGTTVQaWxZT3JFMUNQNk1JbmhxSWlvNHUxNG1wYm8ySkxOMXFsd2xMYkpseVpZRkpKcGlkSU1mKzd4VkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc5MjIzCWZpbGU6SHViXzAuNzcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43Ny4wCnpRNEt2Wkk3MmNVL1RuQ1BsdHRLRkowcllrRll5enhYTy8za1VEUm1rZndtcmFaTHE3VnBRR3Q1UHBlcitIYzJYK2QwTUFoQ2NiQ2FSWW1ZcldmU0N3PT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.77.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WklOeUczTHo0MktLZVVaTkUwUTcvcDgwcjFuMHlQM201ZVBWRVFZRnYwM1NnRXJBKzdwZndUbER3NHI3eThoTmFIMlI3aEEyZ1d3RWoyUjFXNXVmaVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc5OTIyCWZpbGU6SHViXzAuNzguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43OC4wCjdmSkFnbXJ6M2RsaHBJdnR4dE5TaEVDVjQvblJIRmxHNi9lamxidFJOSVB2SXFzNHRQeSszTHMzVWdJb2JuS09YTTBMaGRlTFptdmJpUmp6blRzZENBPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.78.0_x64-setup.exe"
                                          }
                   }
 }
