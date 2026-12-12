@@ -1,6 +1,6 @@
 {
-    "version":  "0.68.0",
-    "notes":  "New: Simulator, Full Race: the Fire map is now a real track, Lightning Forge. The road is a jagged lightning bolt round a lava lake, with molten cracks, rifts, braziers, basalt and obsidian beside it, an arch of flame across the road, a volcano and drifting embers.. Improved: Simulator, Full Race: maps are drawn at twice the detail in full-size videos, so they stay sharp on a monitor or TV.; Simulator, Full Race: the flyover turns see-through while the race runs underneath it, so you can still watch the arrows, and is solid again when they drive over it.; Simulator, Full Race: the little map has no box round it any more. It sits low in the corner with a big lap count beside it.. Fixed: Simulator, Full Race: the flyover road itself was never being drawn on the Neon Circuit, only its posts. It is there now.; Simulator, Full Race: the glowing edge lines along both sides of the road were not being drawn on the Neon Circuit. They are back.",
-    "pub_date":  "2026-12-12T09:27:34Z",
-    "url":  "files/Hub-0.68.0.apk"
+    "version":  "0.69.0",
+    "notes":  "New: Simulator, Full Race: the Hell map is a real track, The Devil\u0027s Claws. Three hooked claws swirl round the Pit, which drops ledge by ledge to a red glow. A horned skull, a bone gate, a black altar and a summoning circle stand beside it, with bones, obsidian and soul braziers, falling ash and souls rising.. Improved: Simulator, Full Race: Hell is in the Look list, and in the mix when each race gets a new look.",
+    "pub_date":  "2026-12-12T09:47:06Z",
+    "url":  "files/Hub-0.69.0.apk"
 }
