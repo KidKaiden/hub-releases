@@ -1,6 +1,6 @@
 {
-    "version":  "0.79.0",
-    "notes":  "New: Simulator, Full Race: the Wasteland map is a real track, Broken Road. Long open runs snapped by sharp kinks, through cracked clay and green waste pools, past wrecked cars, tyre stacks, a scrap gate and a crashed plane, with dust blowing across. Every arena theme now has its own track.",
-    "pub_date":  "2026-12-12T13:16:53Z",
-    "url":  "files/Hub-0.79.0.apk"
+    "version":  "0.80.0",
+    "notes":  "New: Simulator, Full Race: choose the camera. Follows the road (as before, now with a Fastest turn slider), Never turns (the map stays the same way up), or Whole course (the whole lap on screen with the arrows going round it). Changing it does not run the races again.; Simulator, Full Race: each race now opens its line-up over a view of the whole course, then the count comes in close.; Simulator, Full Race: Things on the track can be Normal, Further apart or Far apart. Normal is as before; this one takes effect the next time you press Run.",
+    "pub_date":  "2026-12-12T13:56:07Z",
+    "url":  "files/Hub-0.80.0.apk"
 }
