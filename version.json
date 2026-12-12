@@ -1,5 +1,5 @@
 {
- "version": "0.72.0",
- "built": "2026-12-12T10:45:09.482Z",
- "notes": "New: Simulator, Full Race: the Earth map is a real track, Canyon Rim. The road runs round the edge of a gorge, with layers of rock dropping to a teal river, then switchbacks, hairpins and a chicane. A geode, a vine gate, a great old tree and a waterfall stand beside it, with boulders, crystals, pines and fireflies.. Fixed: Simulator, Full Race: on the Wind map the open sky and clouds now come right up beside the road. Most of it was just off screen."
+ "version": "0.73.0",
+ "built": "2026-12-12T11:13:41.652Z",
+ "notes": "New: Simulator, Full Race: the Desert map is a real track, Dune Run. A long run along the sand, big dune sweepers and a huge U-turn round a turquoise oasis, with a stepped pyramid, a sand gate, a camp of striped tents, an obelisk, palms and blowing sand.. Fixed: Simulator, Full Race: on the Earth map nothing hangs over the gorge any more, and the river shows from further up."
 }
