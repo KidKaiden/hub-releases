@@ -1,11 +1,11 @@
 {
-    "version":  "0.78.0",
-    "notes":  "New: Simulator, Full Race: the Shrine map is a real track, Pilgrim\u0027s Path. Winding S-bends under a row of great gates, with a pagoda, a moon pond with koi, blossom trees, bamboo and petals drifting down.",
-    "pub_date":  "2026-12-12T12:50:08Z",
+    "version":  "0.79.0",
+    "notes":  "New: Simulator, Full Race: the Wasteland map is a real track, Broken Road. Long open runs snapped by sharp kinks, through cracked clay and green waste pools, past wrecked cars, tyre stacks, a scrap gate and a crashed plane, with dust blowing across. Every arena theme now has its own track.",
+    "pub_date":  "2026-12-12T13:16:53Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WklOeUczTHo0MktLZVVaTkUwUTcvcDgwcjFuMHlQM201ZVBWRVFZRnYwM1NnRXJBKzdwZndUbER3NHI3eThoTmFIMlI3aEEyZ1d3RWoyUjFXNXVmaVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc5OTIyCWZpbGU6SHViXzAuNzguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43OC4wCjdmSkFnbXJ6M2RsaHBJdnR4dE5TaEVDVjQvblJIRmxHNi9lamxidFJOSVB2SXFzNHRQeSszTHMzVWdJb2JuS09YTTBMaGRlTFptdmJpUmp6blRzZENBPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.78.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WklWU3BZUlc5N0o0SG5pSklnNkpVUThvV25DNVhTRDlBMUxXcHREcVNtd3FFVUtYU0VYRmdKdVZ3SWhGWkV3QkdKclFmb1crMmt2WFg5ZG9OK0JtY2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDgxNTI3CWZpbGU6SHViXzAuNzkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43OS4wCkx5MnpEcmhOdUIwNE1LMEhjaWorYjFQSGt4ejZZa3JpaFV1SGJqREFqeUhPNUxaSlQzU3p1NFRlQ3U3R2pNT0NRakFneHFSaCtlRzhxSHM5NzRJU0RRPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.79.0_x64-setup.exe"
                                          }
                   }
 }
