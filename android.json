@@ -1,6 +1,6 @@
 {
-    "version":  "0.65.0",
-    "notes":  "New: Simulator, Race: the four speed-stealing arrows each play their own way. Crimson takes more the closer it is, Devil brands two arrows and the burn lingers, Mimic disguises itself as the one it drained, and Reaper reaches the furthest and cuts whoever is in the way.; Simulator, Race: each of those four has its own look and sound.. Improved: Simulator, Race: the arrows are evened out again with the new drains in.",
-    "pub_date":  "2026-12-11T16:25:21Z",
-    "url":  "files/Hub-0.65.0.apk"
+    "version":  "0.66.0",
+    "notes":  "New: Simulator, Race: the three charging arrows each play their own way. Golem rolls like a boulder and shoves whoever it touches, Bastion soaks up hits and gives them back as one big shove, and Warden hooks the arrow ahead and drags it back.; Simulator, Race: each of those three has its own look and sound. That is every arrow now playing its own way.. Improved: Simulator, Race: the arrows are evened out again with the new charges in.. Fixed: Simulator, Race: dodging and ghosted arrows are no longer shown being shoved by Golem, and Devil\u0027s burn ring now sits round the arrow that is burning.",
+    "pub_date":  "2026-12-12T01:31:34Z",
+    "url":  "files/Hub-0.66.0.apk"
 }
