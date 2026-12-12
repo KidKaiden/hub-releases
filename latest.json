@@ -1,11 +1,11 @@
 {
-    "version":  "0.74.0",
-    "notes":  "New: Simulator, Full Race: the Aurora map is a real track, Northern Ribbon. One long ribbon of S-curves and wide sweepers across blue night snow, with a lit cabin, an ice gate, great firs, ice spires, northern lights swaying and snow falling.",
-    "pub_date":  "2026-12-12T11:33:34Z",
+    "version":  "0.75.0",
+    "notes":  "New: Simulator, Full Race: the Cosmos map is a real track, Twin Orbits. A figure of eight hung in open space that crosses itself on a flyover, with a ringed planet, a warp gate, a docking station, a gravity well and shooting stars.. Fixed: Simulator, Full Race: at a flyover, the kerb of the road underneath no longer shows across the road on top.",
+    "pub_date":  "2026-12-12T11:57:18Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WklIVWs0K24yTlVHTjVwZVIvRzd3aWh0V1RDZ3F0bmM3UXBTWFFXb2p1eUhaTjBTajg3ODBQTGN1YXdKSU1jMDhQMUN3THkrZlpTbEcxTzJZSlNZN2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc1MzI3CWZpbGU6SHViXzAuNzQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43NC4wCjRKaEFMdHNDQ2VFMFRTbEl3WTN0ZHNYellNbGp2YVV2V093VGxld0RwUzB1ZnFqUHYvWkx0aERaY09LZUJFUjZKN2FyZVZpR2dLUjdwM05qWDZIQkR3PT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.74.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkFNdzJ5NWsyemZZUFBRRWlCSUZXclZOekNtdEdidXNGNk5IaVNVRDJNT29uVEo3d2VTbFVkMTZjMmRmNFg1RnE2M0dpZGY3N0FrSERuTGxlYWlGMmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc2NzkwCWZpbGU6SHViXzAuNzUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43NS4wCmpwTXdXeGdKUERXOUNtSE5MTmlKKzlWeFhZQjlkQmlwV0dyMjUzQXVxWHFtMlAwZ01RZHpPYVBKaEZBQjE1RFduVUZGQlZiWTY3U3JzL212OTdpWkN3PT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.75.0_x64-setup.exe"
                                          }
                   }
 }

@@ -1,6 +1,6 @@
 {
-    "version":  "0.74.0",
-    "notes":  "New: Simulator, Full Race: the Aurora map is a real track, Northern Ribbon. One long ribbon of S-curves and wide sweepers across blue night snow, with a lit cabin, an ice gate, great firs, ice spires, northern lights swaying and snow falling.",
-    "pub_date":  "2026-12-12T11:33:34Z",
-    "url":  "files/Hub-0.74.0.apk"
+    "version":  "0.75.0",
+    "notes":  "New: Simulator, Full Race: the Cosmos map is a real track, Twin Orbits. A figure of eight hung in open space that crosses itself on a flyover, with a ringed planet, a warp gate, a docking station, a gravity well and shooting stars.. Fixed: Simulator, Full Race: at a flyover, the kerb of the road underneath no longer shows across the road on top.",
+    "pub_date":  "2026-12-12T11:57:18Z",
+    "url":  "files/Hub-0.75.0.apk"
 }
