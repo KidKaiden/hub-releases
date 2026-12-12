@@ -1,11 +1,11 @@
 {
-    "version":  "0.76.0",
-    "notes":  "New: Simulator, Full Race: Heaven joins the maps, Stair of Clouds. A stair climbed through the clouds and three wide arches back down, with a temple, the pearl gate, a golden harp, a winged halo and feathers drifting down.",
-    "pub_date":  "2026-12-12T12:20:12Z",
+    "version":  "0.77.0",
+    "notes":  "New: Simulator, Full Race: the Olympus map is a real track, Crown of the Gods. Three round towers over a processional way on a mountain top at sunset, with a colonnade gate, war banners, olive trees, laurel stones and gold embers rising.",
+    "pub_date":  "2026-12-12T12:38:29Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkQzWUdVVG1iSCtKbkxMNGVkQTlUalhkM0xyd2ZTTnlRcXJmMDVUamlOc3B1bm05cnpCMENScXdTWEdUSmpSZ0JGRC9QZ0duRWFvTUhJS1dQdjZYRlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc4MTI2CWZpbGU6SHViXzAuNzYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43Ni4wClJOdGVDQ2JpUEZGQ2txcGIrTDFaRm9RT05FeFhVSThNREtqMkU3V1JoN2Rwcjl5M0c5cU83S1NUQk8xZktNTTllK1kvQnZLV0Yyb1FxRlJ4RHdKNkRnPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.76.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkR3VW5NbVNvU1VRb3kxVHhTd3pieGI3MVJGTTVQaWxZT3JFMUNQNk1JbmhxSWlvNHUxNG1wYm8ySkxOMXFsd2xMYkpseVpZRkpKcGlkSU1mKzd4VkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc5MjIzCWZpbGU6SHViXzAuNzcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43Ny4wCnpRNEt2Wkk3MmNVL1RuQ1BsdHRLRkowcllrRll5enhYTy8za1VEUm1rZndtcmFaTHE3VnBRR3Q1UHBlcitIYzJYK2QwTUFoQ2NiQ2FSWW1ZcldmU0N3PT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.77.0_x64-setup.exe"
                                          }
                   }
 }
