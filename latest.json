@@ -1,11 +1,11 @@
 {
-    "version":  "0.69.0",
-    "notes":  "New: Simulator, Full Race: the Hell map is a real track, The Devil\u0027s Claws. Three hooked claws swirl round the Pit, which drops ledge by ledge to a red glow. A horned skull, a bone gate, a black altar and a summoning circle stand beside it, with bones, obsidian and soul braziers, falling ash and souls rising.. Improved: Simulator, Full Race: Hell is in the Look list, and in the mix when each race gets a new look.",
-    "pub_date":  "2026-12-12T09:47:06Z",
+    "version":  "0.70.0",
+    "notes":  "New: Simulator, Full Race: the Water map is a real track, Lazy River. A river winds round a bean-shaped island in bend after flowing bend, through turquoise shallows and deep blue, with a lighthouse, a water arch, a wreck and a whirlpool, lily pads, coral, jellyfish, ripples and rising bubbles.",
+    "pub_date":  "2026-12-12T10:09:12Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkwvaWEwc21SQUk1Q3FhYUZWMkM1ZUlGdzJ3d3U0WEJLalpFS0F2VEdpUkNtMzlXNVp0TUZ6Q3VkZDR5QjlVNlllNmxQaERVWE5YUURyTmR1S2J5U1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY4OTM0CWZpbGU6SHViXzAuNjkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42OS4wCnNIeklmQnhEbmtDSmFVUTBwc01iRDdibGlxSmJsRUxVRWRlWmM5REc0eDZHK2hZSDgzQnEzc0h1TmsxN3NXeUhodEtOVTZUdWorRG5MczUzK3A5QUF3PT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.69.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkJWY29NbS9kOER1MVlVWHd3UnNJMmkrR2Vpa1QvVjJJR2N2NThqOXpXT1ZUdWdGejh6TGVyL3BsMW5mWUhDejlLc095eHczc0QrZ0c2ZHhBaFhjOEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDcwMjYxCWZpbGU6SHViXzAuNzAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43MC4wCktSWTZWamtQVk1ySmxibUFiZ2x2QUNYKzdBOEw3OEltL3J5NEhvNVlWVWpxZ1VCbC9XcFRFRmlFL0VZdm9GSW1hSkVUcXRWNll3Si9DdXhGNlVub0NBPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.70.0_x64-setup.exe"
                                          }
                   }
 }
