@@ -1,5 +1,5 @@
 {
- "version": "0.80.0",
- "built": "2026-12-12T13:58:02.565Z",
- "notes": "New: Simulator, Full Race: choose the camera. Follows the road (as before, now with a Fastest turn slider), Never turns (the map stays the same way up), or Whole course (the whole lap on screen with the arrows going round it). Changing it does not run the races again.; Simulator, Full Race: each race now opens its line-up over a view of the whole course, then the count comes in close.; Simulator, Full Race: Things on the track can be Normal, Further apart or Far apart. Normal is as before; this one takes effect the next time you press Run."
+ "version": "0.81.0",
+ "built": "2026-12-12T16:06:17.600Z",
+ "notes": "New: Simulator, Full Race: Camera follows lets you choose the leaders and pack (as before), the leader, or the pack."
 }

@@ -1,6 +1,6 @@
 {
-    "version":  "0.80.0",
-    "notes":  "New: Simulator, Full Race: choose the camera. Follows the road (as before, now with a Fastest turn slider), Never turns (the map stays the same way up), or Whole course (the whole lap on screen with the arrows going round it). Changing it does not run the races again.; Simulator, Full Race: each race now opens its line-up over a view of the whole course, then the count comes in close.; Simulator, Full Race: Things on the track can be Normal, Further apart or Far apart. Normal is as before; this one takes effect the next time you press Run.",
-    "pub_date":  "2026-12-12T13:56:07Z",
-    "url":  "files/Hub-0.80.0.apk"
+    "version":  "0.81.0",
+    "notes":  "New: Simulator, Full Race: Camera follows lets you choose the leaders and pack (as before), the leader, or the pack.",
+    "pub_date":  "2026-12-12T16:03:47Z",
+    "url":  "files/Hub-0.81.0.apk"
 }
