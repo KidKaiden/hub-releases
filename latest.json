@@ -1,11 +1,11 @@
 {
-    "version":  "0.70.0",
-    "notes":  "New: Simulator, Full Race: the Water map is a real track, Lazy River. A river winds round a bean-shaped island in bend after flowing bend, through turquoise shallows and deep blue, with a lighthouse, a water arch, a wreck and a whirlpool, lily pads, coral, jellyfish, ripples and rising bubbles.",
-    "pub_date":  "2026-12-12T10:09:12Z",
+    "version":  "0.71.0",
+    "notes":  "New: Simulator, Full Race: the Wind map is a real track, The Gust. A causeway high above the clouds sweeps into one full curl, with a flyover you can see through, then ripples home. A windmill, a streamer gate, a sky rotunda and a twister stand beside it, with floating rocks, blossom trees, pinwheels, gusts and leaves.",
+    "pub_date":  "2026-12-12T10:26:45Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkJWY29NbS9kOER1MVlVWHd3UnNJMmkrR2Vpa1QvVjJJR2N2NThqOXpXT1ZUdWdGejh6TGVyL3BsMW5mWUhDejlLc095eHczc0QrZ0c2ZHhBaFhjOEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDcwMjYxCWZpbGU6SHViXzAuNzAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43MC4wCktSWTZWamtQVk1ySmxibUFiZ2x2QUNYKzdBOEw3OEltL3J5NEhvNVlWVWpxZ1VCbC9XcFRFRmlFL0VZdm9GSW1hSkVUcXRWNll3Si9DdXhGNlVub0NBPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.70.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkdSSjdXZVJ1cHlZWHo5KzdyL05UZDArTWs4cmh5OUIxS29yTjh3TEJQa3N0ZEhrT0JQOHZZNDBBTXF3S0llbW5CMjc1V3lhRnNrNTVoZ05uUzZET3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDcxMzE4CWZpbGU6SHViXzAuNzEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43MS4wCmY0dUprMWY4dEZMN0txT3V1ZmREN1FDYmdxbXVWenBUUUV3cnlsY1gzRlFtMUJCQTNBYVVxcmJ2S0d3eTZmeWlwaUcxcUlheldQYS9nV3hNdDhXcUJBPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.71.0_x64-setup.exe"
                                          }
                   }
 }
