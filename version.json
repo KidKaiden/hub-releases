@@ -1,5 +1,5 @@
 {
- "version": "0.81.0",
- "built": "2026-12-12T16:06:17.600Z",
- "notes": "New: Simulator, Full Race: Camera follows lets you choose the leaders and pack (as before), the leader, or the pack."
+ "version": "0.81.1",
+ "built": "2026-12-13T02:45:32.305Z",
+ "notes": "Fixed: Publish: YouTube posts through the browser now go public by themselves. The Hub checks that Public was chosen, answers YouTube's still checking question, and only marks a video as sent once YouTube says it is published."
 }

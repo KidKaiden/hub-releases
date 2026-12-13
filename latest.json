@@ -1,11 +1,11 @@
 {
-    "version":  "0.81.0",
-    "notes":  "New: Simulator, Full Race: Camera follows lets you choose the leaders and pack (as before), the leader, or the pack.",
-    "pub_date":  "2026-12-12T16:03:47Z",
+    "version":  "0.81.1",
+    "notes":  "Fixed: Publish: YouTube posts through the browser now go public by themselves. The Hub checks that Public was chosen, answers YouTube\u0027s still checking question, and only marks a video as sent once YouTube says it is published.",
+    "pub_date":  "2026-12-13T02:43:08Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkRmTzMyNmttMm1MN2pRcVAvdG9YZXJ5V05JRFVST2h0WStvK1k2aVh6ZTBnWnQ2TzZwTmNDQWRzT3hIZkpFZjg3UG45Z3dnTUR1cERlZmFLblBMd2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkxNTc2CWZpbGU6SHViXzAuODEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44MS4wCk9KQW1pMEtLd3dKOEJGQ3Y5WnhqRlFMM1ZqY1FOenJVMzZHYXlJc0NYTFYxQWNwdklEdERsbHpwSjZWc0pTN2NxZGk2ME5uTzJUQWF4K0lKT01BTEJ3PT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.81.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkdnWE5UWVJ3dWc1RFpOUFNYbklKczZlRHVIcEV1RGxmWGtwTlQwWFdHSzk3cU9ZREM2RHFab2R6dDdMdDF5dXAwcFE5MHZadXYvMUpQRU1RMFdBbEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTI5OTMwCWZpbGU6SHViXzAuODEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44MS4xCkI0cVpES3F2V2JLOElZVVJNaS9UZUZiZVhmb3A0US9zTzI5Vy9LRTNHQUFKTWgxRDQyUGlvQkJBNTdOdjE4emVCTnlhaGhxZnVSN2dYY2V6eVdQSEN3PT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.81.1_x64-setup.exe"
                                          }
                   }
 }
