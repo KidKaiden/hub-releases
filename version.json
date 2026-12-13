@@ -1,5 +1,5 @@
 {
- "version": "0.81.1",
- "built": "2026-12-13T02:45:32.305Z",
- "notes": "Fixed: Publish: YouTube posts through the browser now go public by themselves. The Hub checks that Public was chosen, answers YouTube's still checking question, and only marks a video as sent once YouTube says it is published."
+ "version": "0.82.0",
+ "built": "2026-12-13T15:06:49.391Z",
+ "notes": "New: Simulator: Sprint Race, Full Race and Ring Escape can now be made at 1080p, 1440p or 4K. Choose it in the new Quality row.. Improved: Simulator, Arrows: the close-up now draws the arrow at the same fine detail as the videos.. Fixed: Simulator: the progress line no longer runs through the 1, 2 and 3 in races, and button labels are no longer cut off at some window sizes."
 }

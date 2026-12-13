@@ -1,11 +1,11 @@
 {
-    "version":  "0.81.1",
-    "notes":  "Fixed: Publish: YouTube posts through the browser now go public by themselves. The Hub checks that Public was chosen, answers YouTube\u0027s still checking question, and only marks a video as sent once YouTube says it is published.",
-    "pub_date":  "2026-12-13T02:43:08Z",
+    "version":  "0.82.0",
+    "notes":  "New: Simulator: Sprint Race, Full Race and Ring Escape can now be made at 1080p, 1440p or 4K. Choose it in the new Quality row.. Improved: Simulator, Arrows: the close-up now draws the arrow at the same fine detail as the videos.. Fixed: Simulator: the progress line no longer runs through the 1, 2 and 3 in races, and button labels are no longer cut off at some window sizes.",
+    "pub_date":  "2026-12-13T15:03:40Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkdnWE5UWVJ3dWc1RFpOUFNYbklKczZlRHVIcEV1RGxmWGtwTlQwWFdHSzk3cU9ZREM2RHFab2R6dDdMdDF5dXAwcFE5MHZadXYvMUpQRU1RMFdBbEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTI5OTMwCWZpbGU6SHViXzAuODEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44MS4xCkI0cVpES3F2V2JLOElZVVJNaS9UZUZiZVhmb3A0US9zTzI5Vy9LRTNHQUFKTWgxRDQyUGlvQkJBNTdOdjE4emVCTnlhaGhxZnVSN2dYY2V6eVdQSEN3PT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.81.1_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk56Y3VhUUVLdDJxNGxrNzlROVArZTBFcWlORUJHdk9DUlV4YTVzT0l4OUpPR3hLaW14YlNIMmk4U0FGdEZlRzZtVXlsTkFJRjlKK3NzYmlSZlk2VkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTc0NDA3CWZpbGU6SHViXzAuODIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44Mi4wClgwUHYyb0MzNHo4cW9KWitCSGZ3eCszaTRCdnVCU1o1MDBLZDlTWFkzeFdxNUU3K1R1VjA2eDRGM2JDaGxta0xSWnlCeE13ckN5N1o3cUdFZlV3R0RBPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.82.0_x64-setup.exe"
                                          }
                   }
 }
