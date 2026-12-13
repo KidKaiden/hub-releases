@@ -1,5 +1,5 @@
 {
- "version": "0.82.0",
- "built": "2026-12-13T15:06:49.391Z",
- "notes": "New: Simulator: Sprint Race, Full Race and Ring Escape can now be made at 1080p, 1440p or 4K. Choose it in the new Quality row.. Improved: Simulator, Arrows: the close-up now draws the arrow at the same fine detail as the videos.. Fixed: Simulator: the progress line no longer runs through the 1, 2 and 3 in races, and button labels are no longer cut off at some window sizes."
+ "version": "0.83.0",
+ "built": "2026-12-13T20:16:35.683Z",
+ "notes": "New: Simulator: Sprint Race has a new look, with glowing boxes, glass buttons, a bigger preview with Play in the middle, and a thumbnail you can take from any moment.. Improved: Simulator, Sprint Race: everything fits the screen on phone and PC, and boxes fold away when you do not need them."
 }

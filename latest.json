@@ -1,11 +1,11 @@
 {
-    "version":  "0.82.0",
-    "notes":  "New: Simulator: Sprint Race, Full Race and Ring Escape can now be made at 1080p, 1440p or 4K. Choose it in the new Quality row.. Improved: Simulator, Arrows: the close-up now draws the arrow at the same fine detail as the videos.. Fixed: Simulator: the progress line no longer runs through the 1, 2 and 3 in races, and button labels are no longer cut off at some window sizes.",
-    "pub_date":  "2026-12-13T15:03:40Z",
+    "version":  "0.83.0",
+    "notes":  "New: Simulator: Sprint Race has a new look, with glowing boxes, glass buttons, a bigger preview with Play in the middle, and a thumbnail you can take from any moment.. Improved: Simulator, Sprint Race: everything fits the screen on phone and PC, and boxes fold away when you do not need them.",
+    "pub_date":  "2026-12-13T20:14:10Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk56Y3VhUUVLdDJxNGxrNzlROVArZTBFcWlORUJHdk9DUlV4YTVzT0l4OUpPR3hLaW14YlNIMmk4U0FGdEZlRzZtVXlsTkFJRjlKK3NzYmlSZlk2VkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTc0NDA3CWZpbGU6SHViXzAuODIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44Mi4wClgwUHYyb0MzNHo4cW9KWitCSGZ3eCszaTRCdnVCU1o1MDBLZDlTWFkzeFdxNUU3K1R1VjA2eDRGM2JDaGxta0xSWnlCeE13ckN5N1o3cUdFZlV3R0RBPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.82.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkRDN1haM3poR3MwVVdTcnVKbHdhWC9KK2paTXMwZ2VJdnErbVA3ZlZiU0h2dDFmcGhIbktsakNqd01NbzVneWhqWTdib0w0UzU0NGN0b25jcVlySlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTkyOTk0CWZpbGU6SHViXzAuODMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44My4wClRYTmJDQ3FMbHpHNUZtY1dZTDdVZ3BqaUFKTDdlSk0yQ0QzdzlnUEZqaUtIV2tQZmtzOVI3RENzSWRiQXJpMWVIeS8raVkvZkRkRzJxVTlsYW5kREFBPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.83.0_x64-setup.exe"
                                          }
                   }
 }
