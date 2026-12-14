@@ -1,11 +1,11 @@
 {
-    "version":  "0.84.0",
-    "notes":  "New: Simulator: every page now uses the same cards as the Hub home screen, with one purple panel on each.. Improved: Simulator: Tournament, Ring Escape and Full Race previews fill the whole height, with the play buttons over the video.. Fixed: Simulator: labels are no longer cut off, sliced or sat on top of each other, and the social media boxes keep their names inside.",
-    "pub_date":  "2026-12-14T01:13:38Z",
+    "version":  "0.84.1",
+    "notes":  "New: World Link on the PC now shows a waiting screen, and which phone is watching.. Fixed: World Link: phones no longer sit on Connecting for ever.; World Link: changing the password on the PC signs your phone out, and it asks for the new one.",
+    "pub_date":  "2026-12-14T19:32:01Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk10cDI3ZzgxM3Btd3hoSmloRXJlZUM2bGxjQ1RLT0tYTXRmVkRlbTZMaDhWY0NESU9oN0w4eWV6U1RaL1hrMmFHZlVVSVlKa1pFd0M3NS8yRStWd0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjEwOTM2CWZpbGU6SHViXzAuODQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44NC4wCm5WMUd4bHlmdldaN1JYQ2hMYnp1SVhXNXlJNmgwYmViT0k1cFFpdjNjU1g4R3FmQ0ZCYUhVajVIZ09saFhjeDJkdHRwWGpzR2NSa25WV043bGMwVkJ3PT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.84.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkswbmVwd3NDOFZQeUo1clgrT2tjZ3ZJcENBbFoweThDM0dLTDUwcjRzdHVZSGxmQ1luYzV1Q3hFZjR6dXk5MUQ4S09pL2RKT2dqcmpjQnZLbVV0YmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjc2ODY4CWZpbGU6SHViXzAuODQuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44NC4xCkw3S3ZITXBLYXc5THdwM3Y3dzMyZXVJVlpIR1BzT2gxckplSWZvdXpBZ2lhTGVVbW9tS2VFbGl4NlBUNDZEbUxqS3RUTlEwd3h2NVl5SkEzV3ZLK0FBPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.84.1_x64-setup.exe"
                                          }
                   }
 }

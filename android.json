@@ -1,6 +1,6 @@
 {
-    "version":  "0.84.0",
-    "notes":  "New: Simulator: every page now uses the same cards as the Hub home screen, with one purple panel on each.. Improved: Simulator: Tournament, Ring Escape and Full Race previews fill the whole height, with the play buttons over the video.. Fixed: Simulator: labels are no longer cut off, sliced or sat on top of each other, and the social media boxes keep their names inside.",
-    "pub_date":  "2026-12-14T01:13:38Z",
-    "url":  "files/Hub-0.84.0.apk"
+    "version":  "0.84.1",
+    "notes":  "New: World Link on the PC now shows a waiting screen, and which phone is watching.. Fixed: World Link: phones no longer sit on Connecting for ever.; World Link: changing the password on the PC signs your phone out, and it asks for the new one.",
+    "pub_date":  "2026-12-14T19:32:01Z",
+    "url":  "files/Hub-0.84.1.apk"
 }
