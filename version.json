@@ -1,5 +1,5 @@
 {
- "version": "0.85.0",
- "built": "2026-12-14T20:33:09.780Z",
- "notes": "New: World Link: see one screen at a time (Left, Main, Right) and go full screen, with the options in a bubble you can move.; World Link on a phone: slide your finger like a trackpad, and the keyboard pops up when you click where you can type.. Fixed: World Link: the pointer and typing from a phone keyboard."
+ "version": "0.85.1",
+ "built": "2026-12-14T21:02:22.129Z",
+ "notes": "New: World Link on a phone: a second trackpad and click buttons under the picture, and the picture fills the phone when you turn it sideways.. Fixed: World Link: blank bands round the picture, keys running off the screen, and the pointer drifting when the options opened.; World Link: a screen that would not switch no longer lights the wrong tab, and the password box no longer flashes up."
 }
