@@ -1,5 +1,5 @@
 {
- "version": "0.85.1",
- "built": "2026-12-14T21:02:22.129Z",
- "notes": "New: World Link on a phone: a second trackpad and click buttons under the picture, and the picture fills the phone when you turn it sideways.. Fixed: World Link: blank bands round the picture, keys running off the screen, and the pointer drifting when the options opened.; World Link: a screen that would not switch no longer lights the wrong tab, and the password box no longer flashes up."
+ "version": "0.86.0",
+ "built": "2026-12-14T22:28:36.806Z",
+ "notes": "New: World Link: press Sound to hear your PC and see it as smooth video, with mouse and keyboard as before.; Publish has its own Full Race tab, so Full Race videos no longer mix with Sprint Race ones."
 }

@@ -1,11 +1,11 @@
 {
-    "version":  "0.85.1",
-    "notes":  "New: World Link on a phone: a second trackpad and click buttons under the picture, and the picture fills the phone when you turn it sideways.. Fixed: World Link: blank bands round the picture, keys running off the screen, and the pointer drifting when the options opened.; World Link: a screen that would not switch no longer lights the wrong tab, and the password box no longer flashes up.",
-    "pub_date":  "2026-12-14T21:00:13Z",
+    "version":  "0.86.0",
+    "notes":  "New: World Link: press Sound to hear your PC and see it as smooth video, with mouse and keyboard as before.; Publish has its own Full Race tab, so Full Race videos no longer mix with Sprint Race ones.",
+    "pub_date":  "2026-12-14T22:26:02Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkI3QWxYdW42U2pxNkY1UXdvMHZkV3hJOXZCMDZhbkt4ZzRXWlFJUGh1OU9rNXM0V3FaZDByM1lvRE8ybUtOb1NHSzdrMTUvYlhHZE5NYitJbUtweWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjgyMTQwCWZpbGU6SHViXzAuODUuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44NS4xClh4QnkzY1NIcjUrYWEzWWd1Q1ZycS9kNUJGTXNybHI3SHlSZUZJTXZKZGR3U0U1UG9nYjFvQy9SVnUxOEhrL1VFanpaWTR3cldyVkJHM1FMbjFWdUJnPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.85.1_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkphSjZpdEo1TE9oN0M2SVNDckdEaHc2bzZaZytpQ3hGaWNWN3VIQWd5U2MyL21HcEg2UStkUkg1ZElUSFFsKzMyL1NJYWRKbk9SUVgrMVhWVHQ0QXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjg3MzE1CWZpbGU6SHViXzAuODYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44Ni4wCkFRUzV5UU5xb0Jqa3V1aUV2QkVzL0ZRRlIrZEhVb2thZGlOcm5Bd0JmTi94QmphemFZUnFHQ3FPZ2lVVzFtbW1TMU04K2FKNzJsZ2RlMHFEcGZCS0NBPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.86.0_x64-setup.exe"
                                          }
                   }
 }
