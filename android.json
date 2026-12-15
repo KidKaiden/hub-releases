@@ -1,6 +1,6 @@
 {
-    "version":  "0.88.1",
-    "notes":  "World Link games: full screen in the browser, Windows and Android apps, and where there is none; 0.88.1 notes",
-    "pub_date":  "2026-12-15T03:56:57Z",
-    "url":  "files/Hub-0.88.1.apk"
+    "version":  "0.89.0",
+    "notes":  "New: Converter: a new app. Paste a link, open the arrow for the choices (video or sound, quality, a part of it, subtitles), and your PC makes the file. A Library keeps the results on Videos, Audio and Cuts shelves.",
+    "pub_date":  "2026-12-15T07:43:30Z",
+    "url":  "files/Hub-0.89.0.apk"
 }

@@ -1,11 +1,11 @@
 {
-    "version":  "0.88.1",
-    "notes":  "World Link games: full screen in the browser, Windows and Android apps, and where there is none; 0.88.1 notes",
-    "pub_date":  "2026-12-15T03:56:57Z",
+    "version":  "0.89.0",
+    "notes":  "New: Converter: a new app. Paste a link, open the arrow for the choices (video or sound, quality, a part of it, subtitles), and your PC makes the file. A Library keeps the results on Videos, Audio and Cuts shelves.",
+    "pub_date":  "2026-12-15T07:43:30Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk5hUWJqR0NCK05tbTl2cU9qbmxnRTFnaVFnWlExWUFwMFpCQU5mcWFUU0dKanZuSWNUOFBZQitHbUZLeGN6bmJsSWdjaUZPSDQ5QWdMYWNHR3kyTHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzA3MTM0CWZpbGU6SHViXzAuODguMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44OC4xClpNNG8zalRmK2FTZlp3dXdkSHFlWmZrMTRKSFJ5V1NqWFpnRjJlY09Eb0NoMC95aGFvUlQ3UEJPV1lPSFp2WmFiZWVWR0M1d3pqcU5MMlZ3a3hxUEJnPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.88.1_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkQrTDBXVlBaV1ZLOHowWHRha2trNVB1RlM1dGNrQmlJc1R0OStZRkxFZmRDeTA5R3RkbzVJQzVGN0piYUtjcjBUcG1tZ0JWUXZyZEZkcE1ZZ3c4TFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzIwNzUwCWZpbGU6SHViXzAuODkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44OS4wCmowSnlyVkJvazhDK0h2UFBhU1NVVmFQbkYvUytGVWpIZUtRQ3Nxd2I1VDFMN2tJQVBXdFUzVG9GUmpSRk16a2Y0Q0pZK0ZvbzQ2M3ZyNXJ4Z1NYa0JnPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.89.0_x64-setup.exe"
                                          }
                   }
 }

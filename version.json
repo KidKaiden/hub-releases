@@ -1,5 +1,5 @@
 {
- "version": "0.88.1",
- "built": "2026-12-15T03:58:56.363Z",
- "notes": "World Link games: full screen in the browser, Windows and Android apps, and where there is none; 0.88.1 notes"
+ "version": "0.89.0",
+ "built": "2026-12-15T07:45:52.303Z",
+ "notes": "New: Converter: a new app. Paste a link, open the arrow for the choices (video or sound, quality, a part of it, subtitles), and your PC makes the file. A Library keeps the results on Videos, Audio and Cuts shelves."
 }
