@@ -1,6 +1,6 @@
 {
-    "version":  "0.94.0",
-    "notes":  "New: Settings is now Profile, with a person icon.; Profile on a phone has its own layout: a banner for your picture, Look and This device as tap-to-flip tiles, guides and shortcuts you swipe (they fade at the edge instead of being cut), and one Updates button. Each part is its own card.",
-    "pub_date":  "2026-12-15T20:04:30Z",
-    "url":  "files/Hub-0.94.0.apk"
+    "version":  "0.95.0",
+    "notes":  "New: Your profile picture now follows your account: choose it once and it shows on your PC and your phone. Zoom and position are set per device (and per PC or phone layout), so the same picture can be framed differently where the screen is a different shape.",
+    "pub_date":  "2026-12-15T20:23:07Z",
+    "url":  "files/Hub-0.95.0.apk"
 }

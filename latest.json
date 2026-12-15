@@ -1,11 +1,11 @@
 {
-    "version":  "0.94.0",
-    "notes":  "New: Settings is now Profile, with a person icon.; Profile on a phone has its own layout: a banner for your picture, Look and This device as tap-to-flip tiles, guides and shortcuts you swipe (they fade at the edge instead of being cut), and one Updates button. Each part is its own card.",
-    "pub_date":  "2026-12-15T20:04:30Z",
+    "version":  "0.95.0",
+    "notes":  "New: Your profile picture now follows your account: choose it once and it shows on your PC and your phone. Zoom and position are set per device (and per PC or phone layout), so the same picture can be framed differently where the screen is a different shape.",
+    "pub_date":  "2026-12-15T20:23:07Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkFnQUk3ZFhZTkQwUjhEa3ZON0JBNXBaRVo2WlhVR0dGQlE4Z1B1VUhiQlZFUjVRVlE0REk1ZHkzMG4rMzlTeFNWRTBON2JxYUxMbENDdkZVRnk4eVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY1MjAxCWZpbGU6SHViXzAuOTQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45NC4wCm5BV29XU1ZaRExXMEFSWUMvTllXKy9SeVd3N0lQaTJjczNreDZScDRWWUxEZTBDMEUwYkdyWVIrbTJoVzdVc2E1OGl6aGFSWitvRW1aOVY0bituU0F3PT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.94.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkxSZkd4NGYvaDBnY0ZxUlY0R25PbWdCT1VEZnllSVhTY0tnNHBXazM3YVVSSFZEMm1XSFVzOHp4NDNQMWlsbEtQd1IwSG1nUWxibCtCdDRvMmpIb3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY2MzE0CWZpbGU6SHViXzAuOTUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45NS4wCkRqU3lFTG1QV09nTG8rY0g2K2JvWHhnNWx1ZkVKdXAzSm1RSXNGdlZGY2wwRU0rTWlGYUFZSzg0RVZqcGk5T09jVEc5aE95WFdUVEMxSytvWXhCd0NBPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.95.0_x64-setup.exe"
                                          }
                   }
 }
