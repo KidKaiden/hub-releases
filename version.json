@@ -1,5 +1,5 @@
 {
- "version": "0.89.0",
- "built": "2026-12-15T07:45:52.303Z",
- "notes": "New: Converter: a new app. Paste a link, open the arrow for the choices (video or sound, quality, a part of it, subtitles), and your PC makes the file. A Library keeps the results on Videos, Audio and Cuts shelves."
+ "version": "0.90.0",
+ "built": "2026-12-15T09:05:25.673Z",
+ "notes": "New: Converter: watch your videos and listen to your sounds right inside the app. Press Play on any finished file; the next one starts by itself and Up next lists the rest. It plays from your PC as it goes, so nothing is saved on the phone."
 }

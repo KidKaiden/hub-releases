@@ -1,11 +1,11 @@
 {
-    "version":  "0.89.0",
-    "notes":  "New: Converter: a new app. Paste a link, open the arrow for the choices (video or sound, quality, a part of it, subtitles), and your PC makes the file. A Library keeps the results on Videos, Audio and Cuts shelves.",
-    "pub_date":  "2026-12-15T07:43:30Z",
+    "version":  "0.90.0",
+    "notes":  "New: Converter: watch your videos and listen to your sounds right inside the app. Press Play on any finished file; the next one starts by itself and Up next lists the rest. It plays from your PC as it goes, so nothing is saved on the phone.",
+    "pub_date":  "2026-12-15T09:03:35Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkQrTDBXVlBaV1ZLOHowWHRha2trNVB1RlM1dGNrQmlJc1R0OStZRkxFZmRDeTA5R3RkbzVJQzVGN0piYUtjcjBUcG1tZ0JWUXZyZEZkcE1ZZ3c4TFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzIwNzUwCWZpbGU6SHViXzAuODkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44OS4wCmowSnlyVkJvazhDK0h2UFBhU1NVVmFQbkYvUytGVWpIZUtRQ3Nxd2I1VDFMN2tJQVBXdFUzVG9GUmpSRk16a2Y0Q0pZK0ZvbzQ2M3ZyNXJ4Z1NYa0JnPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.89.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkZRNXltTVlRVDdva25DVTZDSjFNb2Z2R0p1WTJXQ0NoNEFkQUtlYzBaVXNNdzdPZWpyelZ0OGZWNUFvUUhoMmdac1ZNYXNyZ0dMTU9WTGNnNlNWb1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzI1NTI0CWZpbGU6SHViXzAuOTAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45MC4wCno4dnVPekVkQVRxWUlRQzRzZitVTFVIWExVQlFZTDZMY1BteE9jR2lpWmlaMWphMUF5d1Z5MzRVOHhOeUQzMFhMNC95dFJ5cTA2WDNxSkJiWER0dENnPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.90.0_x64-setup.exe"
                                          }
                   }
 }
