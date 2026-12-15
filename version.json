@@ -1,5 +1,5 @@
 {
- "version": "0.96.1",
- "built": "2026-12-15T20:47:20.374Z",
- "notes": "Profile panels: stop the stretched first paint on a MacBook"
+ "version": "0.97.0",
+ "built": "2026-12-15T23:20:11.669Z",
+ "notes": "New: Your banner can show several pictures. Tick the ones you want, then have it change by itself (every 3 seconds up to 5 minutes) or only when you swap it with the arrows, the dots or a swipe."
 }

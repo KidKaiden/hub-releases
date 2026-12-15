@@ -1,6 +1,6 @@
 {
-    "version":  "0.96.1",
-    "notes":  "Profile panels: stop the stretched first paint on a MacBook",
-    "pub_date":  "2026-12-15T20:45:10Z",
-    "url":  "files/Hub-0.96.1.apk"
+    "version":  "0.97.0",
+    "notes":  "New: Your banner can show several pictures. Tick the ones you want, then have it change by itself (every 3 seconds up to 5 minutes) or only when you swap it with the arrows, the dots or a swipe.",
+    "pub_date":  "2026-12-15T23:18:10Z",
+    "url":  "files/Hub-0.97.0.apk"
 }

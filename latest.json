@@ -1,11 +1,11 @@
 {
-    "version":  "0.96.1",
-    "notes":  "Profile panels: stop the stretched first paint on a MacBook",
-    "pub_date":  "2026-12-15T20:45:10Z",
+    "version":  "0.97.0",
+    "notes":  "New: Your banner can show several pictures. Tick the ones you want, then have it change by itself (every 3 seconds up to 5 minutes) or only when you swap it with the arrows, the dots or a swipe.",
+    "pub_date":  "2026-12-15T23:18:10Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkFlbVFEWDk5bVZCQmJZTk9oRmNvTWRnNWlKbytjQnlrSUlsQ0RzZ2hjWFJKWmM4K25oVlh5Q3ViY1BUaXhXaE9HV1BYNG5ZOGNqL0t3YVgyQ1I5OWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY3NjM4CWZpbGU6SHViXzAuOTYuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45Ni4xClJyQ3YxTUM0bnp4R01ZUVNlUUFUOGVadk1WY1hiSXIyZTdabFI4ZHdMMTNqVWl2VWF0dlgrVjk3WHhYZzNOTXRwcnROYmp3MnJNWVBaRlR5QmtvU0NRPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.96.1_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkhJSERObGEyMXpkWCtyaEJSd1VZS3FnOEF2OTVxQ2JTWVU1cm5Za1pFMmNjN0RMcGQ0YVRPd002QlJYTVRSSmJ2QzA3OE5ndDg2T21CdkQ2WCtpcncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc2ODA5CWZpbGU6SHViXzAuOTcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45Ny4wCkxJUm9yZGZLRHlVU0NEOWx5d1Uyb3pvbis4dE51bnUrWjBXVW5kZ0FIVk9iR01QTDlxZlZIOEp1ZHdJeVo2V2pGMVhmeG03M1lpNmMyaVErc1BuRERBPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.97.0_x64-setup.exe"
                                          }
                   }
 }
