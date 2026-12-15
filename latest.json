@@ -1,11 +1,11 @@
 {
-    "version":  "0.91.0",
-    "notes":  "New: Converter is now found by Hub search, JARVIS and the Setup guides (a new Get the Converter ready guide).",
-    "pub_date":  "2026-12-15T12:47:15Z",
+    "version":  "0.92.0",
+    "notes":  "New: Away from home, when Admin or Publish needs a fresh sign-in, a quick sign-in box opens right there. Type your password and carry on, no logging out and in again.",
+    "pub_date":  "2026-12-15T18:15:14Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkR5aE9sZU5sRDJLNDJDOVB5OVh6aEpjczNKWHpRRWZrOEp4Y3p2K1hUdUlvbDNDTmNXMHMwUUF6SDJDRlBFaFN1ektxMGY3N3orM2xiOUlXejVCY2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM4OTY0CWZpbGU6SHViXzAuOTEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45MS4wCk8rbklvWjFxVWJuT2Z1V2RKZ1pWWHZpQnhqNitwTGMxZ3h2RFIzV1hsTFplZm9XWnVhWExhRjQ0NVpLM2dJWHV4VEY5R0NBb3haaE5JSkRCM2FSWUR3PT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.91.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkVKdWlBRGZGdjU4YkE2K3IzRDVSdk9pWUlpOFEwbXdXYk03N2IxWEVpZ044VWdPTWRCVmNZbVFva3JoOXBteGpET2VnY2l5MmVqOWJwSGR6ZERGVGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU4NjYwCWZpbGU6SHViXzAuOTIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45Mi4wClZUL3o1ZFN6VnZLSitZTUFYTUxXbGRjK0g3Tm5sOE04VjNhZ3RkM1RuNEo5b3Y1YTBzUUc5RDUxRXpWK2VOdFRLL040ZE1yUHh2b1BRQ2E0T3dwU0RBPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.92.0_x64-setup.exe"
                                          }
                   }
 }

@@ -1,5 +1,5 @@
 {
- "version": "0.91.0",
- "built": "2026-12-15T12:49:26.155Z",
- "notes": "New: Converter is now found by Hub search, JARVIS and the Setup guides (a new Get the Converter ready guide)."
+ "version": "0.92.0",
+ "built": "2026-12-15T18:17:42.237Z",
+ "notes": "New: Away from home, when Admin or Publish needs a fresh sign-in, a quick sign-in box opens right there. Type your password and carry on, no logging out and in again."
 }
