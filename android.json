@@ -1,6 +1,6 @@
 {
-    "version":  "0.93.1",
-    "notes":  "Changelog for 0.93.1; Settings panels: fixes from the bug sweep",
-    "pub_date":  "2026-12-15T19:43:12Z",
-    "url":  "files/Hub-0.93.1.apk"
+    "version":  "0.94.0",
+    "notes":  "New: Settings is now Profile, with a person icon.; Profile on a phone has its own layout: a banner for your picture, Look and This device as tap-to-flip tiles, guides and shortcuts you swipe (they fade at the edge instead of being cut), and one Updates button. Each part is its own card.",
+    "pub_date":  "2026-12-15T20:04:30Z",
+    "url":  "files/Hub-0.94.0.apk"
 }
