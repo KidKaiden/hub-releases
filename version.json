@@ -1,5 +1,5 @@
 {
- "version": "0.86.0",
- "built": "2026-12-14T22:28:36.806Z",
- "notes": "New: World Link: press Sound to hear your PC and see it as smooth video, with mouse and keyboard as before.; Publish has its own Full Race tab, so Full Race videos no longer mix with Sprint Race ones."
+ "version": "0.87.0",
+ "built": "2026-12-15T01:32:18.898Z",
+ "notes": "New: World Link: your PC as smooth video at 1080p, up to 60 a second, without pressing anything. The corner shows the real figure.; World Link: ask JARVIS to open a website or program, type, or press a key on your PC while you watch. It asks first.. Fixed: World Link: the video comes back by itself after a drop, and gets lighter when the connection is weak or relayed."
 }

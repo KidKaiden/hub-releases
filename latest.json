@@ -1,11 +1,11 @@
 {
-    "version":  "0.86.0",
-    "notes":  "New: World Link: press Sound to hear your PC and see it as smooth video, with mouse and keyboard as before.; Publish has its own Full Race tab, so Full Race videos no longer mix with Sprint Race ones.",
-    "pub_date":  "2026-12-14T22:26:02Z",
+    "version":  "0.87.0",
+    "notes":  "New: World Link: your PC as smooth video at 1080p, up to 60 a second, without pressing anything. The corner shows the real figure.; World Link: ask JARVIS to open a website or program, type, or press a key on your PC while you watch. It asks first.. Fixed: World Link: the video comes back by itself after a drop, and gets lighter when the connection is weak or relayed.",
+    "pub_date":  "2026-12-15T01:30:19Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkphSjZpdEo1TE9oN0M2SVNDckdEaHc2bzZaZytpQ3hGaWNWN3VIQWd5U2MyL21HcEg2UStkUkg1ZElUSFFsKzMyL1NJYWRKbk9SUVgrMVhWVHQ0QXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjg3MzE1CWZpbGU6SHViXzAuODYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44Ni4wCkFRUzV5UU5xb0Jqa3V1aUV2QkVzL0ZRRlIrZEhVb2thZGlOcm5Bd0JmTi94QmphemFZUnFHQ3FPZ2lVVzFtbW1TMU04K2FKNzJsZ2RlMHFEcGZCS0NBPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.86.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk1ucG4rYWdtb2ZndEI5Qm5lWk1PcW5GSUtNUW53RmtVWUErUDhJcUw1Tnh0c0QxWFVjakZIcmJQMktxL0E1Mm4zd0dVQ3lGdUYzY05naHlCSmJJTHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjk4MzM3CWZpbGU6SHViXzAuODcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44Ny4wCmJPMTVSdnhkcW04N0dIWlNiUUUzMCtySStnbHhmOTBsSUhPV0JOVWw0ek45NVNWSEFCZnNSZEF5bDdQMlpRMW1ZeW5mNmFmUHFFblhUNkZKUmxTRENRPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.87.0_x64-setup.exe"
                                          }
                   }
 }
