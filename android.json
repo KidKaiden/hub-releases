@@ -1,6 +1,6 @@
 {
-    "version":  "0.90.0",
-    "notes":  "New: Converter: watch your videos and listen to your sounds right inside the app. Press Play on any finished file; the next one starts by itself and Up next lists the rest. It plays from your PC as it goes, so nothing is saved on the phone.",
-    "pub_date":  "2026-12-15T09:03:35Z",
-    "url":  "files/Hub-0.90.0.apk"
+    "version":  "0.91.0",
+    "notes":  "New: Converter is now found by Hub search, JARVIS and the Setup guides (a new Get the Converter ready guide).",
+    "pub_date":  "2026-12-15T12:47:15Z",
+    "url":  "files/Hub-0.91.0.apk"
 }

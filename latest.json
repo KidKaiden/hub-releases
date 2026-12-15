@@ -1,11 +1,11 @@
 {
-    "version":  "0.90.0",
-    "notes":  "New: Converter: watch your videos and listen to your sounds right inside the app. Press Play on any finished file; the next one starts by itself and Up next lists the rest. It plays from your PC as it goes, so nothing is saved on the phone.",
-    "pub_date":  "2026-12-15T09:03:35Z",
+    "version":  "0.91.0",
+    "notes":  "New: Converter is now found by Hub search, JARVIS and the Setup guides (a new Get the Converter ready guide).",
+    "pub_date":  "2026-12-15T12:47:15Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkZRNXltTVlRVDdva25DVTZDSjFNb2Z2R0p1WTJXQ0NoNEFkQUtlYzBaVXNNdzdPZWpyelZ0OGZWNUFvUUhoMmdac1ZNYXNyZ0dMTU9WTGNnNlNWb1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzI1NTI0CWZpbGU6SHViXzAuOTAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45MC4wCno4dnVPekVkQVRxWUlRQzRzZitVTFVIWExVQlFZTDZMY1BteE9jR2lpWmlaMWphMUF5d1Z5MzRVOHhOeUQzMFhMNC95dFJ5cTA2WDNxSkJiWER0dENnPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.90.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkR5aE9sZU5sRDJLNDJDOVB5OVh6aEpjczNKWHpRRWZrOEp4Y3p2K1hUdUlvbDNDTmNXMHMwUUF6SDJDRlBFaFN1ektxMGY3N3orM2xiOUlXejVCY2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM4OTY0CWZpbGU6SHViXzAuOTEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45MS4wCk8rbklvWjFxVWJuT2Z1V2RKZ1pWWHZpQnhqNitwTGMxZ3h2RFIzV1hsTFplZm9XWnVhWExhRjQ0NVpLM2dJWHV4VEY5R0NBb3haaE5JSkRCM2FSWUR3PT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.91.0_x64-setup.exe"
                                          }
                   }
 }
