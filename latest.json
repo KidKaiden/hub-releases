@@ -1,11 +1,11 @@
 {
-    "version":  "0.97.0",
-    "notes":  "New: Your banner can show several pictures. Tick the ones you want, then have it change by itself (every 3 seconds up to 5 minutes) or only when you swap it with the arrows, the dots or a swipe.",
-    "pub_date":  "2026-12-15T23:18:10Z",
+    "version":  "0.97.1",
+    "notes":  "New: Simulator: a new Accounts page. Every account you post with is there, sorted by platform. Tick an account, or drag it, onto Tournament, Sprint Race, Full Race or Ring Escape. A Publish | Accounts switch at the top takes you between the two.; One video can now go to several accounts, even two on the same platform.; X is added as a platform. Until you sign an X account in, its videos wait in the Ready to post folder. Posting to X has not been tried with a real account yet.; Simulator tidy-up: the pill switch on Arrows and Publish, Sound page sections that fold with Reset and Undo, and song buttons all one height.",
+    "pub_date":  "2026-12-15T23:33:46Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkhJSERObGEyMXpkWCtyaEJSd1VZS3FnOEF2OTVxQ2JTWVU1cm5Za1pFMmNjN0RMcGQ0YVRPd002QlJYTVRSSmJ2QzA3OE5ndDg2T21CdkQ2WCtpcncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc2ODA5CWZpbGU6SHViXzAuOTcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45Ny4wCkxJUm9yZGZLRHlVU0NEOWx5d1Uyb3pvbis4dE51bnUrWjBXVW5kZ0FIVk9iR01QTDlxZlZIOEp1ZHdJeVo2V2pGMVhmeG03M1lpNmMyaVErc1BuRERBPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.97.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wko2MjNtTUdKenZjQmlGRXhiOWIzU05jWGVxaXQ5RnJEK2hRaiszVEtGcm1QUjhpTkxsM2VCbHFUaGRzVktGM3QyS0RmQVFBZ3BycjVvczh3bnVGRkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc3NzQ4CWZpbGU6SHViXzAuOTcuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45Ny4xCllWNWdlakJxeGVwaEc4dkNVdVljbFZJSmhoY2syRS9YZVZkS0ZUcnIwaHF1ZEhkQXRwd0psQys1TERBaUVheU9vY2N1Vk9PTGY2S21BTUJaWEJPL0FBPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.97.1_x64-setup.exe"
                                          }
                   }
 }

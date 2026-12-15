@@ -1,5 +1,5 @@
 {
- "version": "0.97.0",
- "built": "2026-12-15T23:20:11.669Z",
- "notes": "New: Your banner can show several pictures. Tick the ones you want, then have it change by itself (every 3 seconds up to 5 minutes) or only when you swap it with the arrows, the dots or a swipe."
+ "version": "0.97.1",
+ "built": "2026-12-15T23:35:49.662Z",
+ "notes": "New: Simulator: a new Accounts page. Every account you post with is there, sorted by platform. Tick an account, or drag it, onto Tournament, Sprint Race, Full Race or Ring Escape. A Publish | Accounts switch at the top takes you between the two.; One video can now go to several accounts, even two on the same platform.; X is added as a platform. Until you sign an X account in, its videos wait in the Ready to post folder. Posting to X has not been tried with a real account yet.; Simulator tidy-up: the pill switch on Arrows and Publish, Sound page sections that fold with Reset and Undo, and song buttons all one height."
 }
