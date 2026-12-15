@@ -1,6 +1,6 @@
 {
-    "version":  "0.88.0",
-    "notes":  "New: World Link \u003e Gaming: play your PC\u0027s games inside the Hub. No password: it knows your Tailscale account.",
-    "pub_date":  "2026-12-15T03:45:29Z",
-    "url":  "files/Hub-0.88.0.apk"
+    "version":  "0.88.1",
+    "notes":  "World Link games: full screen in the browser, Windows and Android apps, and where there is none; 0.88.1 notes",
+    "pub_date":  "2026-12-15T03:56:57Z",
+    "url":  "files/Hub-0.88.1.apk"
 }

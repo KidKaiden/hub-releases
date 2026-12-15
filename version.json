@@ -1,5 +1,5 @@
 {
- "version": "0.88.0",
- "built": "2026-12-15T03:47:28.813Z",
- "notes": "New: World Link > Gaming: play your PC's games inside the Hub. No password: it knows your Tailscale account."
+ "version": "0.88.1",
+ "built": "2026-12-15T03:58:56.363Z",
+ "notes": "World Link games: full screen in the browser, Windows and Android apps, and where there is none; 0.88.1 notes"
 }

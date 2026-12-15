@@ -1,11 +1,11 @@
 {
-    "version":  "0.88.0",
-    "notes":  "New: World Link \u003e Gaming: play your PC\u0027s games inside the Hub. No password: it knows your Tailscale account.",
-    "pub_date":  "2026-12-15T03:45:29Z",
+    "version":  "0.88.1",
+    "notes":  "World Link games: full screen in the browser, Windows and Android apps, and where there is none; 0.88.1 notes",
+    "pub_date":  "2026-12-15T03:56:57Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkRiRFA3ZldEcU8zcmtxZHBnSzNaR0VCTklSMDNoaDhxZURTUGtLWitDTU9IelFQU2N4YnJlVmg3M3loVHNCazdXTWR3SDNrQlVwbXJ4M1E0ZG0yMkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzA2NDQ3CWZpbGU6SHViXzAuODguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44OC4wCnhzSEN3RCsrL1Y3bGo4SGhiNmVUS3ZVREliSFRJbWR5ZHRoUUxoNFNKRkZRS2JYYlBlSzc3MHNWZUhLd1pEZ2RqeDVFcERYTGVISFlmOFpSUEJWdEN3PT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.88.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk5hUWJqR0NCK05tbTl2cU9qbmxnRTFnaVFnWlExWUFwMFpCQU5mcWFUU0dKanZuSWNUOFBZQitHbUZLeGN6bmJsSWdjaUZPSDQ5QWdMYWNHR3kyTHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzA3MTM0CWZpbGU6SHViXzAuODguMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44OC4xClpNNG8zalRmK2FTZlp3dXdkSHFlWmZrMTRKSFJ5V1NqWFpnRjJlY09Eb0NoMC95aGFvUlQ3UEJPV1lPSFp2WmFiZWVWR0M1d3pqcU5MMlZ3a3hxUEJnPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.88.1_x64-setup.exe"
                                          }
                   }
 }
