@@ -1,11 +1,11 @@
 {
-    "version":  "0.93.0",
-    "notes":  "New: Settings on a PC is now a full-screen set of panels: change the colour, text size, notifications, update mode and more right there, and tap a panel title for the full settings. Updates and backup are four parts along the bottom.; Put your own picture behind your profile panel, and move and zoom it until it looks right.; Setup guides show in a row you can swipe, and tapping one opens that guide straight away.; Sharing is easier to read: a grid on a PC showing which app can see or change which part of your data, and folding cards on a phone. Scrollbars are hidden everywhere.",
-    "pub_date":  "2026-12-15T19:26:57Z",
+    "version":  "0.93.1",
+    "notes":  "Changelog for 0.93.1; Settings panels: fixes from the bug sweep",
+    "pub_date":  "2026-12-15T19:43:12Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkFjRVNWb1dwdEZvaFlrUjFuenYxZy9WcGJZbEpvNm9vUlZ4bHppbEJOaG9MRmtYM3dybVV3T1VNdnprWUdLNEJncDdnRVhpRjR5L2k0VVlPV3Z0a2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzYyOTM1CWZpbGU6SHViXzAuOTMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45My4wCklyNUVuYk4xVGxCQ3VLWHl5YTltM1VzUjcwKytxa0NEKzZYa0d4V2E5R09MSzZVcmM0WUNmODhYNW9TcmQ4ZnNqTHNWaWJ0Z3NzbWttSVorMFE3Q0F3PT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.93.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkJrckxpcnRhZ2k4bXlwZUcyNlJRUjVrV1JUQmxNd3VqM2RENlZGaWM0dUVSa0lCUDZiMTRUZ095VFlqcXkzM1FqNFNMaFFxVURzMGV3VzhtQnBFSFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzYzOTA3CWZpbGU6SHViXzAuOTMuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45My4xCnBDR0tVTVExRkx4R0lrNFVXSUc5SHlZL2FVRTJCMS9IRFJvc0d2TDNDN2krbXViaC9Pc3hKYXNzRVhIajFFZGhzLzBjZU5VcURhNmhNQ0VRMW1KSkFBPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.93.1_x64-setup.exe"
                                          }
                   }
 }
