@@ -1,11 +1,11 @@
 {
-    "version":  "0.95.0",
-    "notes":  "New: Your profile picture now follows your account: choose it once and it shows on your PC and your phone. Zoom and position are set per device (and per PC or phone layout), so the same picture can be framed differently where the screen is a different shape.",
-    "pub_date":  "2026-12-15T20:23:07Z",
+    "version":  "0.96.0",
+    "notes":  "New: A round profile picture: tap your circle on Profile to put a photo in it. It shows on Profile, in the top bar and in Sharing.; A small library of your pictures: add as many as you like (up to 12), tap one to use it for your banner or your profile picture, delete or take one off. They follow your account to every device; the zoom and position stay per device.",
+    "pub_date":  "2026-12-15T20:33:21Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkxSZkd4NGYvaDBnY0ZxUlY0R25PbWdCT1VEZnllSVhTY0tnNHBXazM3YVVSSFZEMm1XSFVzOHp4NDNQMWlsbEtQd1IwSG1nUWxibCtCdDRvMmpIb3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY2MzE0CWZpbGU6SHViXzAuOTUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45NS4wCkRqU3lFTG1QV09nTG8rY0g2K2JvWHhnNWx1ZkVKdXAzSm1RSXNGdlZGY2wwRU0rTWlGYUFZSzg0RVZqcGk5T09jVEc5aE95WFdUVEMxSytvWXhCd0NBPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.95.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkpXdDZZa3lSTGIvWGx5MDRTSGRVaU55SExKdDdCTk1xckhJRFhVMFlGNVExUnk5RERtMmhQUEZ4TXVSZVAwSVNGb1VkQXVHOElOYkdnSi81WXNSL3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY2OTI3CWZpbGU6SHViXzAuOTYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45Ni4wCmsxQkp2QUZxbXVhSmgvMGJadE5QZklQWEE1T3hDRElGZm83TnpxNVhkYnpVZUFBRy81K3dFQTZud2hMNUNPM2N1UFNmdnIySVBXU0ZadzJKRGhOL0JRPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.96.0_x64-setup.exe"
                                          }
                   }
 }

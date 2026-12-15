@@ -1,6 +1,6 @@
 {
-    "version":  "0.95.0",
-    "notes":  "New: Your profile picture now follows your account: choose it once and it shows on your PC and your phone. Zoom and position are set per device (and per PC or phone layout), so the same picture can be framed differently where the screen is a different shape.",
-    "pub_date":  "2026-12-15T20:23:07Z",
-    "url":  "files/Hub-0.95.0.apk"
+    "version":  "0.96.0",
+    "notes":  "New: A round profile picture: tap your circle on Profile to put a photo in it. It shows on Profile, in the top bar and in Sharing.; A small library of your pictures: add as many as you like (up to 12), tap one to use it for your banner or your profile picture, delete or take one off. They follow your account to every device; the zoom and position stay per device.",
+    "pub_date":  "2026-12-15T20:33:21Z",
+    "url":  "files/Hub-0.96.0.apk"
 }
