@@ -1,6 +1,6 @@
 {
-    "version":  "0.98.0",
-    "notes":  "New: Messages is now called Circle. Your chats are where they were.; Circle has an Inbox: friend requests and business invites in one place, with Accept and No. Lately shows what got a yes.; On a PC the Inbox is a list with the person you pick shown in full beside it. On a phone it is simple rows.; A count on Circle and a line on the Hub home show what is waiting, and devices with notifications on are told when someone asks.",
-    "pub_date":  "2026-12-16T00:42:59Z",
-    "url":  "files/Hub-0.98.0.apk"
+    "version":  "0.99.0",
+    "notes":  "New: New app: Deals. Paste a product link and the Hub watches the price, keeps its history and tells you when it really drops, judged against what it usually costs.; Follow Shopify shops to see everything reduced, what is new, and sale pages the shop has not linked. HotUKDeals shows alongside.; Find me this: type a product and see the offers that can reach you. eBay, a shopping search and Shopify search need a free set-up in Hub \u003e Setup first.; Codes: keep your own, see the ones HotUKDeals gives, and say whether they worked. The Hub browser extension (reload it) can watch an Amazon or Argos price and put a code in the box.; Item Analytics \u0026 Historical Trends: a space on each item for your own analytics script.",
+    "pub_date":  "2026-12-16T01:29:52Z",
+    "url":  "files/Hub-0.99.0.apk"
 }
