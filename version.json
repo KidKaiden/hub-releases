@@ -1,5 +1,5 @@
 {
- "version": "0.103.1",
- "built": "2026-12-16T12:58:55.525Z",
- "notes": "New: Publish and Accounts say when an account needs signing in again, with a button to do it.. Fixed: YouTube uploads that stopped at Google's \"Verify that it's you\" now wait for you instead of failing, and post once you sign in again."
+ "version": "0.104.0",
+ "built": "2026-12-16T22:47:45.129Z",
+ "notes": "New: Accounts shows which account each simulator posts to, with a switch for each platform and a tap to change it.; Play a waiting video on Publish before it goes out.; Switch platforms on or off for one video that is already waiting.; Publish has a phone layout of its own, with the video first, and no more divider lines.. Improved: Arrows is rebuilt for phone and PC: search, the picked arrow beside the grid, abilities under its video, and a Fight screen that fits.; Light mode is a soft off-white in every app now, so it no longer glares.. Fixed: Universal Cable: the banner title, the website buttons and Reset Cable can be read in light looks."
 }

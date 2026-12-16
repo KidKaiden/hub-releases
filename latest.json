@@ -1,11 +1,11 @@
 {
-    "version":  "0.103.1",
-    "notes":  "New: Publish and Accounts say when an account needs signing in again, with a button to do it.. Fixed: YouTube uploads that stopped at Google\u0027s \"Verify that it\u0027s you\" now wait for you instead of failing, and post once you sign in again.",
-    "pub_date":  "2026-12-16T12:56:15Z",
+    "version":  "0.104.0",
+    "notes":  "New: Accounts shows which account each simulator posts to, with a switch for each platform and a tap to change it.; Play a waiting video on Publish before it goes out.; Switch platforms on or off for one video that is already waiting.; Publish has a phone layout of its own, with the video first, and no more divider lines.. Improved: Arrows is rebuilt for phone and PC: search, the picked arrow beside the grid, abilities under its video, and a Fight screen that fits.; Light mode is a soft off-white in every app now, so it no longer glares.. Fixed: Universal Cable: the banner title, the website buttons and Reset Cable can be read in light looks.",
+    "pub_date":  "2026-12-16T22:45:17Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkV6ckM4M3FMcHFITHZuOUMwUFBQS1JFRVZ6RzBoLzZFTW5ORGR6bldYaGhEWHl0UTgyQ2liOUZpNzhBYTRJZUp2VTg4eHlUTGJDQTBUTGhLaHdpeWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI1OTMzCWZpbGU6SHViXzAuMTAzLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTAzLjEKTlJNNlc4cC84LzJZVGlPLzJlNVRlTkE2SUlFZVArVVYyUlp5SnRIQnU3RnFrNjM2Yk44UVpVUUNJOHlhT2pHeElETUNialJIcXNFUng2WHRLdXlzRGc9PQo=",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.103.1_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkpQZmFLOWtRbHUvVWE1RU10NVRNd2MyU3UrNk1VSjZ0WktJZVBxTkdtMUE5aXBnSUtweXlzaGZ5OG1pNTFiaDBwY1pQYnNIT0Z0TGZpSml3TllMd0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDYxMjYzCWZpbGU6SHViXzAuMTA0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTA0LjAKTnRNOW54UkR0WXhycHVteDdicEd2OTNFM29hTE1YdmpwVUJBU2thVU9DQ2hJb1pCRUV3SGZVVzB5OVhnV1dydytLeXVPYmdQcTVvelVNcEdtaWdSQ2c9PQo=",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.104.0_x64-setup.exe"
                                          }
                   }
 }
