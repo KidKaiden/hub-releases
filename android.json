@@ -1,6 +1,6 @@
 {
-    "version":  "0.102.1",
-    "notes":  "Fixed: Safety: a website added to Cable can no longer reach this PC or anything on your home network.; Cable and Deals only open ordinary web addresses, without a port number.",
-    "pub_date":  "2026-12-16T08:51:23Z",
-    "url":  "files/Hub-0.102.1.apk"
+    "version":  "0.103.0",
+    "notes":  "New: Universal Cable has new screens: pictures first, website marks on posters, and a play button for each website that has a title.; Websites are picture tiles with title counts. Settings shows the six looks as pictures.. Fixed: Cable\u0027s Home stayed empty on a second device until you pressed refresh.; Counts beside choices, like Saved 5, had lost their space.",
+    "pub_date":  "2026-12-16T10:13:46Z",
+    "url":  "files/Hub-0.103.0.apk"
 }
