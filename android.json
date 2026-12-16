@@ -1,6 +1,6 @@
 {
-    "version":  "0.100.0",
-    "notes":  "New: Your Profile starts clean: your background, picture and name, with anything waiting for you down the side (under your name on a phone).; Eight backgrounds to pick from. The sunset shows until you choose one.; Your pictures: every picture you set is kept there. Each is only yours until you switch it to Friends, and friends can like it.; Circle \u003e People: each friend has a profile with what they choose to show and what connects you, plus Friends lately.; \"Look\" is now \"Customise\". It sits lower on Profile, with the colours last and spaced apart.",
-    "pub_date":  "2026-12-16T03:58:20Z",
-    "url":  "files/Hub-0.100.0.apk"
+    "version":  "0.101.0",
+    "notes":  "New: The Sharing page is gone. Friends live in Circle \u003e People, and what each app can see is in Privacy \u003e Apps.; On a phone, Circle takes Sharing\u0027s place in the bottom bar.",
+    "pub_date":  "2026-12-16T04:31:09Z",
+    "url":  "files/Hub-0.101.0.apk"
 }

@@ -1,5 +1,5 @@
 {
- "version": "0.100.0",
- "built": "2026-12-16T04:00:53.492Z",
- "notes": "New: Your Profile starts clean: your background, picture and name, with anything waiting for you down the side (under your name on a phone).; Eight backgrounds to pick from. The sunset shows until you choose one.; Your pictures: every picture you set is kept there. Each is only yours until you switch it to Friends, and friends can like it.; Circle > People: each friend has a profile with what they choose to show and what connects you, plus Friends lately.; \"Look\" is now \"Customise\". It sits lower on Profile, with the colours last and spaced apart."
+ "version": "0.101.0",
+ "built": "2026-12-16T04:33:14.605Z",
+ "notes": "New: The Sharing page is gone. Friends live in Circle > People, and what each app can see is in Privacy > Apps.; On a phone, Circle takes Sharing's place in the bottom bar."
 }
