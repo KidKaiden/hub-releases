@@ -1,6 +1,6 @@
 {
-    "version":  "0.102.0",
-    "notes":  "New: Deals on a PC opens like a shop: three big deals with Shop now, then shelves of pictures.; For you: the shop learns from what you search and open. Back room \u003e Deal rules switches it off or forgets it.; Find me this shows products as pictures, with codes and voucher deals. Type a shop’s website once to get its codes.; Tap the heart on a product to watch its price.; Universal Cable: the whole catalogue can be collected for any website you add, and more page layouts are read.. Fixed: Deals in a narrow window: the product page no longer squeezes the name, and the other pages fit.; The number on the phone’s heart button is no longer cut off.",
-    "pub_date":  "2026-12-16T06:45:37Z",
-    "url":  "files/Hub-0.102.0.apk"
+    "version":  "0.102.1",
+    "notes":  "Fixed: Safety: a website added to Cable can no longer reach this PC or anything on your home network.; Cable and Deals only open ordinary web addresses, without a port number.",
+    "pub_date":  "2026-12-16T08:51:23Z",
+    "url":  "files/Hub-0.102.1.apk"
 }

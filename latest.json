@@ -1,11 +1,11 @@
 {
-    "version":  "0.102.0",
-    "notes":  "New: Deals on a PC opens like a shop: three big deals with Shop now, then shelves of pictures.; For you: the shop learns from what you search and open. Back room \u003e Deal rules switches it off or forgets it.; Find me this shows products as pictures, with codes and voucher deals. Type a shop’s website once to get its codes.; Tap the heart on a product to watch its price.; Universal Cable: the whole catalogue can be collected for any website you add, and more page layouts are read.. Fixed: Deals in a narrow window: the product page no longer squeezes the name, and the other pages fit.; The number on the phone’s heart button is no longer cut off.",
-    "pub_date":  "2026-12-16T06:45:37Z",
+    "version":  "0.102.1",
+    "notes":  "Fixed: Safety: a website added to Cable can no longer reach this PC or anything on your home network.; Cable and Deals only open ordinary web addresses, without a port number.",
+    "pub_date":  "2026-12-16T08:51:23Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WlBzQlZ2MXZIRlJGb1NIRFdXVEpuOTU3T2x4eTJ1SkdyZmlTb2U2c29JKy9HOGVFOUk0S3dtT3lteHRiL3hQTERPQmQzcUluK2FpSXd3OGlzU3ZjTndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDAzNjg2CWZpbGU6SHViXzAuMTAyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTAyLjAKV0ZFQXlaNDdsOTRzclNsY0lkK0tOTFpya0FmdHR0SHZtMzZ1U2R4NkxwbXFzbkdzc1VYaDlGNGpPdkxReXhqbEZ5WS9DbW1xMU9Zb3NJbnRKaHNPRGc9PQo=",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.102.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk1jaVlCaE9kd0I5TFpheURnRG04bWQrY0NYQ243dk1sbSsyY05MZnlRZE0wNXFzY3VCOXdUSE9sVDRqa1h3YWdSZjZTeWlqSzA5bkRDcGZNUCsxbWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDExMjA2CWZpbGU6SHViXzAuMTAyLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTAyLjEKMEoyU0dmV2ZKYTlIRG5LRi8ranBTZ0tXNmU1dHVpRURmOHpNd2M4ZUdIRHVJa25VZHdXWlRCM1N4aFhHRFRoeFpzb2xqQXBoQTlRWkh3cnY2c2NXRFE9PQo=",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.102.1_x64-setup.exe"
                                          }
                   }
 }
