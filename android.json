@@ -1,6 +1,6 @@
 {
-    "version":  "0.101.0",
-    "notes":  "New: The Sharing page is gone. Friends live in Circle \u003e People, and what each app can see is in Privacy \u003e Apps.; On a phone, Circle takes Sharing\u0027s place in the bottom bar.",
-    "pub_date":  "2026-12-16T04:31:09Z",
-    "url":  "files/Hub-0.101.0.apk"
+    "version":  "0.101.1",
+    "notes":  "New: Deals on a phone is now a shop: a banner you swipe, codes to tap and copy, shops to pick, two shelves of pictures, a heart to watch a price, and a product sheet that comes up from the bottom.; Many more deals: several HotUKDeals lists and ten popular UK shops, with nothing to set up. Both can be switched off in the back room.; Codes now come from the shops’ own front pages as well, with how much each takes off.; The switchers in Deals are pills that fade where there is more to slide to. The back room’s sit at the top, and its numbers take you to what they count.; Deals: each item now shows a deal verdict, the lowest, average and highest price seen, how today compares, and a chart, from your own analytics script.",
+    "pub_date":  "2026-12-16T04:39:49Z",
+    "url":  "files/Hub-0.101.1.apk"
 }

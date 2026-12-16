@@ -1,11 +1,11 @@
 {
-    "version":  "0.101.0",
-    "notes":  "New: The Sharing page is gone. Friends live in Circle \u003e People, and what each app can see is in Privacy \u003e Apps.; On a phone, Circle takes Sharing\u0027s place in the bottom bar.",
-    "pub_date":  "2026-12-16T04:31:09Z",
+    "version":  "0.101.1",
+    "notes":  "New: Deals on a phone is now a shop: a banner you swipe, codes to tap and copy, shops to pick, two shelves of pictures, a heart to watch a price, and a product sheet that comes up from the bottom.; Many more deals: several HotUKDeals lists and ten popular UK shops, with nothing to set up. Both can be switched off in the back room.; Codes now come from the shops’ own front pages as well, with how much each takes off.; The switchers in Deals are pills that fade where there is more to slide to. The back room’s sit at the top, and its numbers take you to what they count.; Deals: each item now shows a deal verdict, the lowest, average and highest price seen, how today compares, and a chart, from your own analytics script.",
+    "pub_date":  "2026-12-16T04:39:49Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk5jT1REK0NDQWNNM0JONHNjaEltOTNaMCt3d0t3TllqZlZVdm8wb0JUdUJhbjdVMElFZHdmQkhJTXRrUko3SjVCTW1NSHZhVWt0eGt5MUZPMXJHWlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzk1NTkyCWZpbGU6SHViXzAuMTAxLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTAxLjAKN2xidUdYU1lTRXhOZUp4QVBHZE52MkRrN1lJZUR4Vno1aEYzR3FIdnlPZWFSQk5XandCU2JIWVpDOXRMZFQwb21NRTg4eFJEVnhNV00wK0dEN0xVRGc9PQo=",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.101.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk93c2hzLzI1NnR3OGo5TWwzeENFeFNjVklXYUVXZUgwQi9LRXpxOVFGd1ppVzRESzdlZUo5cmtRL1REczhMS3dPLzBHcXFFYmMyemtuSVpoNXl4S2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzk2MTEyCWZpbGU6SHViXzAuMTAxLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTAxLjEKRm9GMTdBb3RVdUMzUlcvUlJJeVpWWGRsR01mbzVpaFQ5RDVlck9PeTBEeFVGdVozendHMWxEUUYwa053N29RdGR5Y2RheldqL3RnME05eUVCdUJvQXc9PQo=",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.101.1_x64-setup.exe"
                                          }
                   }
 }
