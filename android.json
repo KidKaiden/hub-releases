@@ -1,6 +1,6 @@
 {
-    "version":  "0.99.0",
-    "notes":  "New: New app: Deals. Paste a product link and the Hub watches the price, keeps its history and tells you when it really drops, judged against what it usually costs.; Follow Shopify shops to see everything reduced, what is new, and sale pages the shop has not linked. HotUKDeals shows alongside.; Find me this: type a product and see the offers that can reach you. eBay, a shopping search and Shopify search need a free set-up in Hub \u003e Setup first.; Codes: keep your own, see the ones HotUKDeals gives, and say whether they worked. The Hub browser extension (reload it) can watch an Amazon or Argos price and put a code in the box.; Item Analytics \u0026 Historical Trends: a space on each item for your own analytics script.",
-    "pub_date":  "2026-12-16T01:29:52Z",
-    "url":  "files/Hub-0.99.0.apk"
+    "version":  "0.100.0",
+    "notes":  "New: Your Profile starts clean: your background, picture and name, with anything waiting for you down the side (under your name on a phone).; Eight backgrounds to pick from. The sunset shows until you choose one.; Your pictures: every picture you set is kept there. Each is only yours until you switch it to Friends, and friends can like it.; Circle \u003e People: each friend has a profile with what they choose to show and what connects you, plus Friends lately.; \"Look\" is now \"Customise\". It sits lower on Profile, with the colours last and spaced apart.",
+    "pub_date":  "2026-12-16T03:58:20Z",
+    "url":  "files/Hub-0.100.0.apk"
 }

@@ -1,5 +1,5 @@
 {
- "version": "0.99.0",
- "built": "2026-12-16T01:31:56.958Z",
- "notes": "New: New app: Deals. Paste a product link and the Hub watches the price, keeps its history and tells you when it really drops, judged against what it usually costs.; Follow Shopify shops to see everything reduced, what is new, and sale pages the shop has not linked. HotUKDeals shows alongside.; Find me this: type a product and see the offers that can reach you. eBay, a shopping search and Shopify search need a free set-up in Hub > Setup first.; Codes: keep your own, see the ones HotUKDeals gives, and say whether they worked. The Hub browser extension (reload it) can watch an Amazon or Argos price and put a code in the box.; Item Analytics & Historical Trends: a space on each item for your own analytics script."
+ "version": "0.100.0",
+ "built": "2026-12-16T04:00:53.492Z",
+ "notes": "New: Your Profile starts clean: your background, picture and name, with anything waiting for you down the side (under your name on a phone).; Eight backgrounds to pick from. The sunset shows until you choose one.; Your pictures: every picture you set is kept there. Each is only yours until you switch it to Friends, and friends can like it.; Circle > People: each friend has a profile with what they choose to show and what connects you, plus Friends lately.; \"Look\" is now \"Customise\". It sits lower on Profile, with the colours last and spaced apart."
 }
