@@ -1,6 +1,6 @@
 {
-    "version":  "0.97.1",
-    "notes":  "New: Simulator: a new Accounts page. Every account you post with is there, sorted by platform. Tick an account, or drag it, onto Tournament, Sprint Race, Full Race or Ring Escape. A Publish | Accounts switch at the top takes you between the two.; One video can now go to several accounts, even two on the same platform.; X is added as a platform. Until you sign an X account in, its videos wait in the Ready to post folder. Posting to X has not been tried with a real account yet.; Simulator tidy-up: the pill switch on Arrows and Publish, Sound page sections that fold with Reset and Undo, and song buttons all one height.",
-    "pub_date":  "2026-12-15T23:33:46Z",
-    "url":  "files/Hub-0.97.1.apk"
+    "version":  "0.98.0",
+    "notes":  "New: Messages is now called Circle. Your chats are where they were.; Circle has an Inbox: friend requests and business invites in one place, with Accept and No. Lately shows what got a yes.; On a PC the Inbox is a list with the person you pick shown in full beside it. On a phone it is simple rows.; A count on Circle and a line on the Hub home show what is waiting, and devices with notifications on are told when someone asks.",
+    "pub_date":  "2026-12-16T00:42:59Z",
+    "url":  "files/Hub-0.98.0.apk"
 }
