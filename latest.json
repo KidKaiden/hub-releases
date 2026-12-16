@@ -1,11 +1,11 @@
 {
-    "version":  "0.101.1",
-    "notes":  "New: Deals on a phone is now a shop: a banner you swipe, codes to tap and copy, shops to pick, two shelves of pictures, a heart to watch a price, and a product sheet that comes up from the bottom.; Many more deals: several HotUKDeals lists and ten popular UK shops, with nothing to set up. Both can be switched off in the back room.; Codes now come from the shops’ own front pages as well, with how much each takes off.; The switchers in Deals are pills that fade where there is more to slide to. The back room’s sit at the top, and its numbers take you to what they count.; Deals: each item now shows a deal verdict, the lowest, average and highest price seen, how today compares, and a chart, from your own analytics script.",
-    "pub_date":  "2026-12-16T04:39:49Z",
+    "version":  "0.102.0",
+    "notes":  "New: Deals on a PC opens like a shop: three big deals with Shop now, then shelves of pictures.; For you: the shop learns from what you search and open. Back room \u003e Deal rules switches it off or forgets it.; Find me this shows products as pictures, with codes and voucher deals. Type a shop’s website once to get its codes.; Tap the heart on a product to watch its price.; Universal Cable: the whole catalogue can be collected for any website you add, and more page layouts are read.. Fixed: Deals in a narrow window: the product page no longer squeezes the name, and the other pages fit.; The number on the phone’s heart button is no longer cut off.",
+    "pub_date":  "2026-12-16T06:45:37Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk93c2hzLzI1NnR3OGo5TWwzeENFeFNjVklXYUVXZUgwQi9LRXpxOVFGd1ppVzRESzdlZUo5cmtRL1REczhMS3dPLzBHcXFFYmMyemtuSVpoNXl4S2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzk2MTEyCWZpbGU6SHViXzAuMTAxLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTAxLjEKRm9GMTdBb3RVdUMzUlcvUlJJeVpWWGRsR01mbzVpaFQ5RDVlck9PeTBEeFVGdVozendHMWxEUUYwa053N29RdGR5Y2RheldqL3RnME05eUVCdUJvQXc9PQo=",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.101.1_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WlBzQlZ2MXZIRlJGb1NIRFdXVEpuOTU3T2x4eTJ1SkdyZmlTb2U2c29JKy9HOGVFOUk0S3dtT3lteHRiL3hQTERPQmQzcUluK2FpSXd3OGlzU3ZjTndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDAzNjg2CWZpbGU6SHViXzAuMTAyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTAyLjAKV0ZFQXlaNDdsOTRzclNsY0lkK0tOTFpya0FmdHR0SHZtMzZ1U2R4NkxwbXFzbkdzc1VYaDlGNGpPdkxReXhqbEZ5WS9DbW1xMU9Zb3NJbnRKaHNPRGc9PQo=",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.102.0_x64-setup.exe"
                                          }
                   }
 }

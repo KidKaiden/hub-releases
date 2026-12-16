@@ -1,5 +1,5 @@
 {
- "version": "0.101.1",
- "built": "2026-12-16T04:41:54.519Z",
- "notes": "New: Deals on a phone is now a shop: a banner you swipe, codes to tap and copy, shops to pick, two shelves of pictures, a heart to watch a price, and a product sheet that comes up from the bottom.; Many more deals: several HotUKDeals lists and ten popular UK shops, with nothing to set up. Both can be switched off in the back room.; Codes now come from the shops’ own front pages as well, with how much each takes off.; The switchers in Deals are pills that fade where there is more to slide to. The back room’s sit at the top, and its numbers take you to what they count.; Deals: each item now shows a deal verdict, the lowest, average and highest price seen, how today compares, and a chart, from your own analytics script."
+ "version": "0.102.0",
+ "built": "2026-12-16T06:48:08.119Z",
+ "notes": "New: Deals on a PC opens like a shop: three big deals with Shop now, then shelves of pictures.; For you: the shop learns from what you search and open. Back room > Deal rules switches it off or forgets it.; Find me this shows products as pictures, with codes and voucher deals. Type a shop’s website once to get its codes.; Tap the heart on a product to watch its price.; Universal Cable: the whole catalogue can be collected for any website you add, and more page layouts are read.. Fixed: Deals in a narrow window: the product page no longer squeezes the name, and the other pages fit.; The number on the phone’s heart button is no longer cut off."
 }
