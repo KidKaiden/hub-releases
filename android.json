@@ -1,6 +1,6 @@
 {
-    "version":  "0.103.0",
-    "notes":  "New: Universal Cable has new screens: pictures first, website marks on posters, and a play button for each website that has a title.; Websites are picture tiles with title counts. Settings shows the six looks as pictures.. Fixed: Cable\u0027s Home stayed empty on a second device until you pressed refresh.; Counts beside choices, like Saved 5, had lost their space.",
-    "pub_date":  "2026-12-16T10:13:46Z",
-    "url":  "files/Hub-0.103.0.apk"
+    "version":  "0.103.1",
+    "notes":  "New: Publish and Accounts say when an account needs signing in again, with a button to do it.. Fixed: YouTube uploads that stopped at Google\u0027s \"Verify that it\u0027s you\" now wait for you instead of failing, and post once you sign in again.",
+    "pub_date":  "2026-12-16T12:56:15Z",
+    "url":  "files/Hub-0.103.1.apk"
 }
