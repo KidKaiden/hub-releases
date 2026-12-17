@@ -1,11 +1,11 @@
 {
-    "version":  "0.104.0",
-    "notes":  "New: Accounts shows which account each simulator posts to, with a switch for each platform and a tap to change it.; Play a waiting video on Publish before it goes out.; Switch platforms on or off for one video that is already waiting.; Publish has a phone layout of its own, with the video first, and no more divider lines.. Improved: Arrows is rebuilt for phone and PC: search, the picked arrow beside the grid, abilities under its video, and a Fight screen that fits.; Light mode is a soft off-white in every app now, so it no longer glares.. Fixed: Universal Cable: the banner title, the website buttons and Reset Cable can be read in light looks.",
-    "pub_date":  "2026-12-16T22:45:17Z",
+    "version":  "0.105.0",
+    "notes":  "New: The Factory is a 3D floor with a machine for each simulator. It makes many videos at once and books each one on a day and time.; A Factory calendar: see every booked video, and drag one to another day or tap it to move it.; The Scout looks for hashtags and titles in each game\u0027s style on YouTube and puts the hashtags on new factory videos.; A video you render yourself on any simulator page shows on the Factory floor while it is made.. Improved: The Factory no longer repeats every few hours or films the set-up on a simulator page: you choose days, posts a day and times.",
+    "pub_date":  "2026-12-17T01:19:19Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkpQZmFLOWtRbHUvVWE1RU10NVRNd2MyU3UrNk1VSjZ0WktJZVBxTkdtMUE5aXBnSUtweXlzaGZ5OG1pNTFiaDBwY1pQYnNIT0Z0TGZpSml3TllMd0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDYxMjYzCWZpbGU6SHViXzAuMTA0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTA0LjAKTnRNOW54UkR0WXhycHVteDdicEd2OTNFM29hTE1YdmpwVUJBU2thVU9DQ2hJb1pCRUV3SGZVVzB5OVhnV1dydytLeXVPYmdQcTVvelVNcEdtaWdSQ2c9PQo=",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.104.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkxTenNVUE4zSzdkc2V6S3Btb3BMcGVlS2lscVZJdnBXNnNUTUJEUlJiMG5RVDlwT0tHcXc3TWNoSXpCb09kdUk5TlVZblFmVDlmc3NpalZqdDNSQUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDcwNDcyCWZpbGU6SHViXzAuMTA1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTA1LjAKVXVLcDRzTGU4Um5VRWJCdStNSVphQWxTc0lJby9oVkVuaEN1eHMwQWJkK2hvbHByUFEyQXg3a0JObjhyNzB6NDJxRlk4ZmRBaHpudkpYSmNJMnpjRGc9PQo=",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.105.0_x64-setup.exe"
                                          }
                   }
 }

@@ -1,6 +1,6 @@
 {
-    "version":  "0.104.0",
-    "notes":  "New: Accounts shows which account each simulator posts to, with a switch for each platform and a tap to change it.; Play a waiting video on Publish before it goes out.; Switch platforms on or off for one video that is already waiting.; Publish has a phone layout of its own, with the video first, and no more divider lines.. Improved: Arrows is rebuilt for phone and PC: search, the picked arrow beside the grid, abilities under its video, and a Fight screen that fits.; Light mode is a soft off-white in every app now, so it no longer glares.. Fixed: Universal Cable: the banner title, the website buttons and Reset Cable can be read in light looks.",
-    "pub_date":  "2026-12-16T22:45:17Z",
-    "url":  "files/Hub-0.104.0.apk"
+    "version":  "0.105.0",
+    "notes":  "New: The Factory is a 3D floor with a machine for each simulator. It makes many videos at once and books each one on a day and time.; A Factory calendar: see every booked video, and drag one to another day or tap it to move it.; The Scout looks for hashtags and titles in each game\u0027s style on YouTube and puts the hashtags on new factory videos.; A video you render yourself on any simulator page shows on the Factory floor while it is made.. Improved: The Factory no longer repeats every few hours or films the set-up on a simulator page: you choose days, posts a day and times.",
+    "pub_date":  "2026-12-17T01:19:19Z",
+    "url":  "files/Hub-0.105.0.apk"
 }
