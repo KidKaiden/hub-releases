@@ -1,5 +1,5 @@
 {
- "version": "0.108.0",
- "built": "2026-12-17T09:17:33.447Z",
- "notes": "New: Admin has an Apps page: how much each app is used, who can use it, and what went wrong. Switch an app off for one person and the server refuses it for them; their Hub hides it.; Sign one device out (People or Safety), or everyone else at once from Safety.; Backups: choose how many days of copies to keep, and a second place (another drive) that every new copy is also put in.; Admin Server shows the PC's free disk and memory, which helper programs are running (Gaming, Sunshine, World Link, Local AI) and each version the server has run. Safety shows wrong sign-in tries and which keys still need setting.. Improved: Every Admin page is redesigned in the Hub look, with its own phone layout: the part pills slide and fade, lists open their own page with a back link, and buttons are big enough for a thumb.; Admin uses the whole screen on a wide PC, with a lower row on Home."
+ "version": "0.108.1",
+ "built": "2026-12-18T05:26:50.852Z",
+ "notes": "Fixed: Circle: a friend's profile picture now shows when they set or change it, without closing the app. Circle looks again when you come back to it, every couple of minutes, and after a failed try, so a phone left open for days no longer keeps showing initials.; A banner or profile picture framed on more than one device now shows the way you framed it last, for you and for your friends."
 }
