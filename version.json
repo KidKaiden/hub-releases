@@ -1,5 +1,5 @@
 {
- "version": "0.108.2",
- "built": "2026-12-18T05:46:43.690Z",
- "notes": "Fixed: Your profile page in a narrow window: Account and Higher contrast are no longer cut off at the side. The panels stack in one column.; Identities on a PC: the lock and set-up screen fills the page, with the words on the left and the password box beside them."
+ "version": "0.108.3",
+ "built": "2026-12-18T10:02:17.822Z",
+ "notes": "Improved: Behind the scenes: every accessibility and code warning is cleared, unused code is removed, and the Simulator's setup types now live in their own file.. Fixed: Safer wiping: when an old plain data file is removed, a failed overwrite or delete is now reported instead of being passed over, and the clipper post list and web poster settings report a failed save.; Security updates: the build tools (vite, ws and the Android build's file reader) are on patched versions, so the audit now finds nothing."
 }

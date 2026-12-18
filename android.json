@@ -1,6 +1,6 @@
 {
-    "version":  "0.108.2",
-    "notes":  "Fixed: Your profile page in a narrow window: Account and Higher contrast are no longer cut off at the side. The panels stack in one column.; Identities on a PC: the lock and set-up screen fills the page, with the words on the left and the password box beside them.",
-    "pub_date":  "2026-12-18T05:44:28Z",
-    "url":  "files/Hub-0.108.2.apk"
+    "version":  "0.108.3",
+    "notes":  "Improved: Behind the scenes: every accessibility and code warning is cleared, unused code is removed, and the Simulator\u0027s setup types now live in their own file.. Fixed: Safer wiping: when an old plain data file is removed, a failed overwrite or delete is now reported instead of being passed over, and the clipper post list and web poster settings report a failed save.; Security updates: the build tools (vite, ws and the Android build\u0027s file reader) are on patched versions, so the audit now finds nothing.",
+    "pub_date":  "2026-12-18T09:59:50Z",
+    "url":  "files/Hub-0.108.3.apk"
 }
