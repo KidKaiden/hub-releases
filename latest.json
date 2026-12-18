@@ -1,11 +1,11 @@
 {
-    "version":  "0.108.4",
-    "notes":  "Fixed: On a PC, the banner on your Circle profile and on your friends’ profiles now has the same shape as the one in the Hub, so a picture is cropped the same in both.",
-    "pub_date":  "2026-12-18T10:15:08Z",
+    "version":  "0.109.0",
+    "notes":  "Improved: The Updates page is redesigned: three columns on a PC, one on a phone, with no empty space. Checking and installing, the list of versions, backups and your apps are all on it.; Hub opens with a smaller start-up file (479 KB down to 359 KB): the list of past versions now loads only when you open it.",
+    "pub_date":  "2026-12-18T23:01:21Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkdRcFdoR0xlMUJTdGtlZzhiT0V0SHgxUE1yR25YTXFxVUlGSXRqYlhlZFN5VkhaMVp2ZElMeldhbW04KzRGZzBPNVFsOXM3Uk5YU1BlNXNBa3NpeHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTg5MDIyCWZpbGU6SHViXzAuMTA4LjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTA4LjQKem15UmxzRGJSbmJRQjRKbVRwMXRoVURHbVdXZHUwTXFodVYxNkFkM1hOM0ZWUTFMOW8wLzBFamhYRVRoaG9rLzBqVHA0VWlwb2xIMEJzMzZMT1RTQ2c9PQo=",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.108.4_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WklUQVFLVlF4cTRPalhUMUtBd0xrRjRRQk83N2lmOVFGYUgxcDBnWS9DRGk3K1NOWWovRmh2RXdkVXBBZU9YOHA1NGJFM1QveUZJZGNJZisvRllRS1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjM1MDI2CWZpbGU6SHViXzAuMTA5LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTA5LjAKMlkwY1Y4eXcrZUxLQVNzdlJweXUya29WS1R4N09sRVBpYXFQQThYQmdLVWUzMWFNc1ltMnFpUUNqTWU2VlFleHpRZVR0MHNkeVp3eCtuRmpLdU9HQ1E9PQo=",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.109.0_x64-setup.exe"
                                          }
                   }
 }

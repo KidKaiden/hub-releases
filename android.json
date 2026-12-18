@@ -1,6 +1,6 @@
 {
-    "version":  "0.108.4",
-    "notes":  "Fixed: On a PC, the banner on your Circle profile and on your friends’ profiles now has the same shape as the one in the Hub, so a picture is cropped the same in both.",
-    "pub_date":  "2026-12-18T10:15:08Z",
-    "url":  "files/Hub-0.108.4.apk"
+    "version":  "0.109.0",
+    "notes":  "Improved: The Updates page is redesigned: three columns on a PC, one on a phone, with no empty space. Checking and installing, the list of versions, backups and your apps are all on it.; Hub opens with a smaller start-up file (479 KB down to 359 KB): the list of past versions now loads only when you open it.",
+    "pub_date":  "2026-12-18T23:01:21Z",
+    "url":  "files/Hub-0.109.0.apk"
 }
