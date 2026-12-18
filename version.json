@@ -1,5 +1,5 @@
 {
- "version": "0.108.3",
- "built": "2026-12-18T10:02:17.822Z",
- "notes": "Improved: Behind the scenes: every accessibility and code warning is cleared, unused code is removed, and the Simulator's setup types now live in their own file.. Fixed: Safer wiping: when an old plain data file is removed, a failed overwrite or delete is now reported instead of being passed over, and the clipper post list and web poster settings report a failed save.; Security updates: the build tools (vite, ws and the Android build's file reader) are on patched versions, so the audit now finds nothing."
+ "version": "0.108.4",
+ "built": "2026-12-18T10:17:04.308Z",
+ "notes": "Fixed: On a PC, the banner on your Circle profile and on your friends’ profiles now has the same shape as the one in the Hub, so a picture is cropped the same in both."
 }

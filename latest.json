@@ -1,11 +1,11 @@
 {
-    "version":  "0.108.3",
-    "notes":  "Improved: Behind the scenes: every accessibility and code warning is cleared, unused code is removed, and the Simulator\u0027s setup types now live in their own file.. Fixed: Safer wiping: when an old plain data file is removed, a failed overwrite or delete is now reported instead of being passed over, and the clipper post list and web poster settings report a failed save.; Security updates: the build tools (vite, ws and the Android build\u0027s file reader) are on patched versions, so the audit now finds nothing.",
-    "pub_date":  "2026-12-18T09:59:50Z",
+    "version":  "0.108.4",
+    "notes":  "Fixed: On a PC, the banner on your Circle profile and on your friends’ profiles now has the same shape as the one in the Hub, so a picture is cropped the same in both.",
+    "pub_date":  "2026-12-18T10:15:08Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wkx4SzhpbDExK1VwUXJUQmtPZzEvUEFubE52ZTduOU84VWwvSFlPeHRnRXA4MnpXd1c0c05sbUtJKy90ZW41aytRWXRNMDZZdFk2MTFrVG51VjlwYmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTg4MTM2CWZpbGU6SHViXzAuMTA4LjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTA4LjMKNGo5ZDdMQjJ6YW1ET2pobFJCR2lzNzM0bHJQdnpkSVpWM3JEZ0pZNzFSdnJpQlpzd1diZnMzWEs5UU5OSGJUb01BcHN3SjJyY2dUcHlYZWp2aHIyQ1E9PQo=",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.108.3_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkdRcFdoR0xlMUJTdGtlZzhiT0V0SHgxUE1yR25YTXFxVUlGSXRqYlhlZFN5VkhaMVp2ZElMeldhbW04KzRGZzBPNVFsOXM3Uk5YU1BlNXNBa3NpeHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTg5MDIyCWZpbGU6SHViXzAuMTA4LjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTA4LjQKem15UmxzRGJSbmJRQjRKbVRwMXRoVURHbVdXZHUwTXFodVYxNkFkM1hOM0ZWUTFMOW8wLzBFamhYRVRoaG9rLzBqVHA0VWlwb2xIMEJzMzZMT1RTQ2c9PQo=",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.108.4_x64-setup.exe"
                                          }
                   }
 }
