@@ -1,6 +1,6 @@
 {
-    "version":  "0.108.1",
-    "notes":  "Fixed: Circle: a friend\u0027s profile picture now shows when they set or change it, without closing the app. Circle looks again when you come back to it, every couple of minutes, and after a failed try, so a phone left open for days no longer keeps showing initials.; A banner or profile picture framed on more than one device now shows the way you framed it last, for you and for your friends.",
-    "pub_date":  "2026-12-18T05:24:31Z",
-    "url":  "files/Hub-0.108.1.apk"
+    "version":  "0.108.2",
+    "notes":  "Fixed: Your profile page in a narrow window: Account and Higher contrast are no longer cut off at the side. The panels stack in one column.; Identities on a PC: the lock and set-up screen fills the page, with the words on the left and the password box beside them.",
+    "pub_date":  "2026-12-18T05:44:28Z",
+    "url":  "files/Hub-0.108.2.apk"
 }
