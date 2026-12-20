@@ -1,11 +1,11 @@
 {
-    "version":  "0.109.0",
-    "notes":  "Improved: The Updates page is redesigned: three columns on a PC, one on a phone, with no empty space. Checking and installing, the list of versions, backups and your apps are all on it.; Hub opens with a smaller start-up file (479 KB down to 359 KB): the list of past versions now loads only when you open it.",
-    "pub_date":  "2026-12-18T23:01:21Z",
+    "version":  "0.109.1",
+    "notes":  "Fixed: World Link on an iPhone turned sideways now shows your whole PC screen, with no crop and no window frame around it.",
+    "pub_date":  "2026-12-20T21:26:07Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WklUQVFLVlF4cTRPalhUMUtBd0xrRjRRQk83N2lmOVFGYUgxcDBnWS9DRGk3K1NOWWovRmh2RXdkVXBBZU9YOHA1NGJFM1QveUZJZGNJZisvRllRS1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjM1MDI2CWZpbGU6SHViXzAuMTA5LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTA5LjAKMlkwY1Y4eXcrZUxLQVNzdlJweXUya29WS1R4N09sRVBpYXFQQThYQmdLVWUzMWFNc1ltMnFpUUNqTWU2VlFleHpRZVR0MHNkeVp3eCtuRmpLdU9HQ1E9PQo=",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.109.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkVFSjZxUC85VU5nTEF3WDYzVEtvRUtWVUk2REZLVjBPb0N0STNTcWZHR0s5Smx5eVZJc0lqSkVGemxNakJ4cGVNK1d6bnJjYkFFNmtvYXo3cGMzRmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODAyMTM3CWZpbGU6SHViXzAuMTA5LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTA5LjEKc1FIWHV4a1RsQkk0UnlIdENUN054UU5GTUY4bUpzeE1wSkZ4b0VZYzRlUHZMVWxRQjlBU25hcENUZVpJQVJ2NzZiWkt4T0c5eDJHd2p2TkRWRVlFREE9PQo=",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.109.1_x64-setup.exe"
                                          }
                   }
 }

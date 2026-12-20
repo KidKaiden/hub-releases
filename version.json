@@ -1,5 +1,5 @@
 {
- "version": "0.109.0",
- "built": "2026-12-18T23:03:48.194Z",
- "notes": "Improved: The Updates page is redesigned: three columns on a PC, one on a phone, with no empty space. Checking and installing, the list of versions, backups and your apps are all on it.; Hub opens with a smaller start-up file (479 KB down to 359 KB): the list of past versions now loads only when you open it."
+ "version": "0.109.1",
+ "built": "2026-12-20T21:28:59.265Z",
+ "notes": "Fixed: World Link on an iPhone turned sideways now shows your whole PC screen, with no crop and no window frame around it."
 }

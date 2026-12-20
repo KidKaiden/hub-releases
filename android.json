@@ -1,6 +1,6 @@
 {
-    "version":  "0.109.0",
-    "notes":  "Improved: The Updates page is redesigned: three columns on a PC, one on a phone, with no empty space. Checking and installing, the list of versions, backups and your apps are all on it.; Hub opens with a smaller start-up file (479 KB down to 359 KB): the list of past versions now loads only when you open it.",
-    "pub_date":  "2026-12-18T23:01:21Z",
-    "url":  "files/Hub-0.109.0.apk"
+    "version":  "0.109.1",
+    "notes":  "Fixed: World Link on an iPhone turned sideways now shows your whole PC screen, with no crop and no window frame around it.",
+    "pub_date":  "2026-12-20T21:26:07Z",
+    "url":  "files/Hub-0.109.1.apk"
 }
