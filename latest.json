@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.2",
-    "notes":  "Full Race HD preview and export draw about twice as fast with the same picture; whole-lap camera no longer crashes the HD look",
-    "pub_date":  "2026-12-21T06:25:30Z",
+    "version":  "0.110.3",
+    "notes":  "New: Chat Room now updates itself: it checks your Hub (then the public site) at start and every few hours, shows \"Update ready\", and installs when no reply is running. Settings has an Update automatically switch.; Hub \u003e Updates shows the Chat Room version installed and the newest one, with an Update button. Install this version by hand once; after that it updates itself.",
+    "pub_date":  "2026-12-21T06:47:53Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkVobE5kbkpUdWpQMll1bVlMeGdQTUNPYWNyN0NOQmFCL0pERUNWWHZDVGlFcFFpVGFIbFVkS213cWVHTHF1a3VwNEx4QmkvZFY1SEdkQ1kvekxNT3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM0NDk2CWZpbGU6SHViXzAuMTEwLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEwLjIKOGpydTI5WGhXUmdySlJ3Mm5uYXlUMmpQZEVLZ1VKUFdWTkpvQ3RXZzMrcDNGdUR1bEpyOGVGbHE3M1RtaDYxaEgxWHJpdHVaSWpEN0JlN3ZBbzlUQmc9PQo=",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.2_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WklUVlpoeTVqV3k1RlJDYWFHVmlwUFBGbWltNHZObmlUR3dyQzNwVThzTjlXZFI5ZzlDTEdBQTlock1NSkRrdDF2a0k2RkV4Ukszc1V5V1dDSkxnTndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM1Nzk0CWZpbGU6SHViXzAuMTEwLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEwLjMKL1hqeTNjS1JpM0Q2Wmg0Z2p1cnM4M2luTXR6M2RtdnRHYlBKc2JXampGMDBvcmlYMUF2cHowTUtzejUrdXlSeVFuMWZRRVo4dEx6eDRCR3UyTEtIQXc9PQo=",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.3_x64-setup.exe"
                                          }
                   }
 }

@@ -1,5 +1,5 @@
 {
- "version": "0.110.2",
- "built": "2026-12-21T06:28:18.462Z",
- "notes": "Full Race HD preview and export draw about twice as fast with the same picture; whole-lap camera no longer crashes the HD look"
+ "version": "0.110.3",
+ "built": "2026-12-21T06:47:56.173Z",
+ "notes": "New: Chat Room now updates itself: it checks your Hub (then the public site) at start and every few hours, shows \"Update ready\", and installs when no reply is running. Settings has an Update automatically switch.; Hub > Updates shows the Chat Room version installed and the newest one, with an Update button. Install this version by hand once; after that it updates itself."
 }
