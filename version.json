@@ -1,5 +1,5 @@
 {
- "version": "0.110.0",
- "built": "2026-12-21T04:00:38.107Z",
- "notes": "Claude Chat Room as a real Windows app, with sign-in and install tracking"
+ "version": "0.110.1",
+ "built": "2026-12-21T06:10:00.043Z",
+ "notes": "New: Chat Room: name an account (\"Account 2, ...\") and only that account answers. Accounts pass the turn with @Name, so there are no wasted replies.; Chat Room: each account can have its own model (A1 and A2 pickers, or /model a2 opus), and your plugins, skills and connectors work inside it.. Improved: Chat Room: thinking blocks, attachments, task board, slash commands, shortcuts, search, a status line and a calmer look. Get the new installer from AI chat > Chat Room."
 }
