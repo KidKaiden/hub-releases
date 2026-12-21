@@ -1,5 +1,5 @@
 {
- "version": "0.110.7",
- "built": "2026-12-21T11:26:34.612Z",
- "notes": "Full Race HD preview and export faster: the arrow-effect glow and shaded road are made on the graphics card, trail pixels cheaper (Wind 1080p 62 to 49 ms a frame, Fire 88 to 69)"
+ "version": "0.110.8",
+ "built": "2026-12-21T16:19:08.880Z",
+ "notes": "New: Finance > Business: a Rules screen (Business options > Rules) to change or delete the Every time rules. Correcting a rule now really changes it, and Every time sorts waiting payments with one message and one Undo.; Chat Room: use it from your phone through the Hub, a resizable and zoomable preview with older and newer outputs, pictures in the chat, drafts kept per chat, and an alert when replies finish.. Improved: Finance > Business: the All page adds up only businesses in your main currency (a business in another currency shows Not in total), one business fits one screen on PC, and the Trading chart is used throughout.; Chat Room accounts are stronger by default: they can run commands, think harder and finish and check their work. You can turn the shell off in Settings."
 }

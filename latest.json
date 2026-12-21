@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.7",
-    "notes":  "Full Race HD preview and export faster: the arrow-effect glow and shaded road are made on the graphics card, trail pixels cheaper (Wind 1080p 62 to 49 ms a frame, Fire 88 to 69)",
-    "pub_date":  "2026-12-21T11:24:37Z",
+    "version":  "0.110.8",
+    "notes":  "New: Finance \u003e Business: a Rules screen (Business options \u003e Rules) to change or delete the Every time rules. Correcting a rule now really changes it, and Every time sorts waiting payments with one message and one Undo.; Chat Room: use it from your phone through the Hub, a resizable and zoomable preview with older and newer outputs, pictures in the chat, drafts kept per chat, and an alert when replies finish.. Improved: Finance \u003e Business: the All page adds up only businesses in your main currency (a business in another currency shows Not in total), one business fits one screen on PC, and the Trading chart is used throughout.; Chat Room accounts are stronger by default: they can run commands, think harder and finish and check their work. You can turn the shell off in Settings.",
+    "pub_date":  "2026-12-21T16:19:06Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WktQUCs4UU1VVXlDQjdGZzBMR1VoTkgzYnI1UEJVSzg4REFLa3YycDlFdVBhRGdpQWFOS1E2cnlteDluemJZR2tITFdrczhvL1BLcDlIdzdxVVdFNEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUyMzkzCWZpbGU6SHViXzAuMTEwLjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEwLjcKeEVLWUI5NVVPRVVEajVVY1FZOFJMcnY0SkxwclJtS1ZZd0pUekhjclByeE1BbnAvY2xRdGpEV052S0g5NW4vcFpLU0RWekJHSTc1K1hlK3lYeE0zQVE9PQo=",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.7_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WktvVlErengrdm40amhRZ0Nvd3plVndnMS9nbGpEZ0daK3MxUDQxbXpKWnkraUdCOTNoSVExaVUrbTg5ZnNiRlg3QkRDc2FIaWVJQXl4UVRsVXdmelFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODcwMDYxCWZpbGU6SHViXzAuMTEwLjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEwLjgKSENZVTRUWjRKYVpDN2ltSVc4MlhpMDZsQm1iNDBoUGM5Wmk1aHFGRklFKzd2RE1yTDFFNUg0R21wY1NMYURVUU5rRnJCZWdkc2t2VHo2c0xJdnFZQXc9PQo=",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.8_x64-setup.exe"
                                          }
                   }
 }

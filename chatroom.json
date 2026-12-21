@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.5",
-    "notes":  "Full Race HD preview and export faster: the arrow-effect glow and shaded road are made on the graphics card, trail pixels cheaper (Wind 1080p 62 to 49 ms a frame, Fire 88 to 69)",
-    "pub_date":  "2026-12-21T11:29:12Z",
+    "version":  "1.0.6",
+    "notes":  "New: Finance \u003e Business: a Rules screen (Business options \u003e Rules) to change or delete the Every time rules. Correcting a rule now really changes it, and Every time sorts waiting payments with one message and one Undo.; Chat Room: use it from your phone through the Hub, a resizable and zoomable preview with older and newer outputs, pictures in the chat, drafts kept per chat, and an alert when replies finish.. Improved: Finance \u003e Business: the All page adds up only businesses in your main currency (a business in another currency shows Not in total), one business fits one screen on PC, and the Trading chart is used throughout.; Chat Room accounts are stronger by default: they can run commands, think harder and finish and check their work. You can turn the shell off in Settings.",
+    "pub_date":  "2026-12-21T16:23:02Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkFWaWtuOVVlYXBoOEVpK1kwYXZsQWZsbFp0STc4ejBqZ3NOa012VGJXdTlZbVZiRVdML085OSs5c2E3dGxrRGprVzYvcGltMWlLMFRWeFkvbVhmNGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUyNTUyCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjUKWFR6Mkl2L2N1b2tPWHZQQzRaSEhRNFc2NlpLK1Z0elp6Nk1SNXdsejBtMGpGT08yTG1STHNrQ09kZjZBWDczVWlvZjRmM3hCYUU0a3Y1S05ScFprQ0E9PQo=",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.5_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkdnbGhobWtWM1I5Y2F6UW9ucythN3kzNzRBUm5wUml3OEx0akhkQk0wMW9HWkZKRGhjUE00cDl5UkpwWmZpV1N4VmRCRk1PcHFiRmNLSTJiUStUdnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODcwMTgyCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjYKY1lTT3JraWJVY3dqVk5IVTcrQStUVXJhbE9FR1BiQjRFYWF6MSt5RTNyZDBLSWZraFNCS0dGS0QwS0pRanQ1T2E0Y3BlWU05RUUwRWcyNTRMNThsRHc9PQo=",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.6_x64-setup.exe"
                                          }
                   }
 }
