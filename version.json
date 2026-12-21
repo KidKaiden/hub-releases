@@ -1,5 +1,5 @@
 {
- "version": "0.110.11",
- "built": "2026-12-21T17:12:39.365Z",
- "notes": "Full Race HD: the ground pictures stay on the graphics card as a ring and only the strip the camera uncovers is copied in each frame (Wind 1080p about 98 to 47 ms on the test PC); the scenery painted over them is taken off and re-sent by small tiles; pieces that stand still keep a list of the texels they cover. Pictures match the earlier ones (at most 0.018% of pixels differ by more than 8 levels)."
+ "version": "0.110.12",
+ "built": "2026-12-21T17:27:54.305Z",
+ "notes": "Full Race HD: cheaper frame. The undo of the scenery is kept as 32 bit words, the card is no longer asked for errors every frame, and the bench can measure with one wait at the end. Pictures identical to 0.110.11. Wind 1080p about 32 ms a frame (card and processor side by side), Fire about 74 ms on the test PC."
 }
