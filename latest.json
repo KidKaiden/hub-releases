@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.0",
-    "notes":  "Claude Chat Room as a real Windows app, with sign-in and install tracking",
-    "pub_date":  "2026-12-21T03:58:38Z",
+    "version":  "0.110.2",
+    "notes":  "Full Race HD preview and export draw about twice as fast with the same picture; whole-lap camera no longer crashes the HD look",
+    "pub_date":  "2026-12-21T06:25:30Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WlBnYmFqVFZwSHVBbjAzdTVNVWFMRWxzcU1oRTlKMTlNZ2pTV2lVSWZ2aGVhNU1QamNsQTMybUo5L0thL0RieStmcXppS2w4eWIxY1R1MTFYYUtiMWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODI1NjM2CWZpbGU6SHViXzAuMTEwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEwLjAKbGs0MnAwVW9lVStFYjE4TWZaSS81UXVSb3ZZQUpzbVFOdDhwRGppbk5FaGdzdTFRUXJmc0ozWmJDNHA0TU9wOXA4NU93Vyt0RDFTWkl5eTBnVEV4Q0E9PQo=",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkVobE5kbkpUdWpQMll1bVlMeGdQTUNPYWNyN0NOQmFCL0pERUNWWHZDVGlFcFFpVGFIbFVkS213cWVHTHF1a3VwNEx4QmkvZFY1SEdkQ1kvekxNT3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM0NDk2CWZpbGU6SHViXzAuMTEwLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEwLjIKOGpydTI5WGhXUmdySlJ3Mm5uYXlUMmpQZEVLZ1VKUFdWTkpvQ3RXZzMrcDNGdUR1bEpyOGVGbHE3M1RtaDYxaEgxWHJpdHVaSWpEN0JlN3ZBbzlUQmc9PQo=",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.2_x64-setup.exe"
                                          }
                   }
 }
