@@ -1,5 +1,5 @@
 {
- "version": "0.110.15",
- "built": "2026-12-21T23:09:08.809Z",
- "notes": "Finance: Business and Banking get the approved panels and the Hub's standard pills; Costs split into Stock bought and Running costs; Profit also shows the figure without stock bought; Bills, Calendar, Spending, Payments and Categories use the finished panels."
+ "version": "0.110.16",
+ "built": "2026-12-21T23:46:52.151Z",
+ "notes": "Finance: Settings and Tracking get the approved panels. Tracking adds a debt-free date for all debts (highest interest first or smallest first), Pay more each month on a debt (months sooner, interest saved) and Ahead or behind on a goal."
 }

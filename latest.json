@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.15",
-    "notes":  "Finance: Business and Banking get the approved panels and the Hub\u0027s standard pills; Costs split into Stock bought and Running costs; Profit also shows the figure without stock bought; Bills, Calendar, Spending, Payments and Categories use the finished panels.",
-    "pub_date":  "2026-12-21T23:06:59Z",
+    "version":  "0.110.16",
+    "notes":  "Finance: Settings and Tracking get the approved panels. Tracking adds a debt-free date for all debts (highest interest first or smallest first), Pay more each month on a debt (months sooner, interest saved) and Ahead or behind on a goal.",
+    "pub_date":  "2026-12-21T23:44:35Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkpRSWs5cUNzL3ZPa2JXSUxLdmRVVExVVkVnb0NMT21QN00zY0tlVlhFMFdFbkQ0MHZyaDJVWnVSUHJtK2ZLbGRRd25SVDFlZ01VUjVSeFZrd2RjSEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODk0NTQ2CWZpbGU6SHViXzAuMTEwLjE1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4xNQpYbkVDZDBvc3ZDZ3A3UUJNU240V2JUYzNBOTdIbFh6UEtOWDVMNElJcjJ6WUxqWDdUOXQ2Z2ZBM0E0ZVpJU05RNHJLVnhaUVdNVnltTDJTNUNmODNDQT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.15_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkdVMkpiUUxvZlB2cmE1MEtXcm1WTE5LYm5BcS9QREZHbzA2V2tkQkZYRVdORGpadWkyaFgyWFU1a3hab29TdnllRERTMjAvY3NCRHRLODllU01DQ3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODk2ODEwCWZpbGU6SHViXzAuMTEwLjE2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4xNgpJR3VrMGs5cDVJTk9PcU1tdjJzMmdIVEdrVFdtL0pxNGRCU0IycWVsMUhhUUVGWUFxcERtY0ZPZlZ4MC94dzZIVzNPUFF1NGozaHJYV0ZzQmVXRFFBdz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.16_x64-setup.exe"
                                          }
                   }
 }
