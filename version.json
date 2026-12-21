@@ -1,5 +1,5 @@
 {
- "version": "0.110.16",
- "built": "2026-12-21T23:46:52.151Z",
- "notes": "Finance: Settings and Tracking get the approved panels. Tracking adds a debt-free date for all debts (highest interest first or smallest first), Pay more each month on a debt (months sooner, interest saved) and Ahead or behind on a goal."
+ "version": "0.110.17",
+ "built": "2026-12-21T23:50:08.889Z",
+ "notes": "Chat Room: waiting-messages tray, message buttons clickable, no turn limit, you choose who leads (only the lead answers), Esc needs two presses to stop"
 }

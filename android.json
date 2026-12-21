@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.16",
-    "notes":  "Finance: Settings and Tracking get the approved panels. Tracking adds a debt-free date for all debts (highest interest first or smallest first), Pay more each month on a debt (months sooner, interest saved) and Ahead or behind on a goal.",
-    "pub_date":  "2026-12-21T23:44:35Z",
-    "url":  "files/Hub-0.110.16.apk"
+    "version":  "0.110.17",
+    "notes":  "Chat Room: waiting-messages tray, message buttons clickable, no turn limit, you choose who leads (only the lead answers), Esc needs two presses to stop",
+    "pub_date":  "2026-12-21T23:48:05Z",
+    "url":  "files/Hub-0.110.17.apk"
 }
