@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.4",
+    "version":  "0.110.5",
     "notes":  "Full Race and Race previews now draw at full HD, so the particle effects are as sharp as the finished video",
-    "pub_date":  "2026-12-21T07:06:29Z",
+    "pub_date":  "2026-12-21T07:09:42Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk5Edll3ZkVWeExad1MyT2hRMGg5cFI0TXdBQStmdTVUV3pQbTRVaWJmUXRVb3ZGUTNVL3NwZjd1L1I3Wkg0Qzc0ZFlVaVZCUmFlSDIwMVdKREN0QmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM2OTA0CWZpbGU6SHViXzAuMTEwLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEwLjQKem5PZHlwYjNqWDY2MDJrbTZQQW1EbXA5NmNGSmZseExQVVJhWStLWGZqUkd0ZWhTUCszZ0ZBdGdxRlNoNkI5RDlHVzc5THRuQ2xQOVlwWXlpZEEwRFE9PQo=",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.4_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk9lT3ZEV1NMZnVpc2NUbkhhZ1paVElDMWtkRHZTdE1SK1FxOTdka2U5TG9tKzZxakFVd1VCRFdYOXhaQ1JTb3pSRGZvNGRacDBoV0hCa1d0WHRNTGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM3MTAwCWZpbGU6SHViXzAuMTEwLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEwLjUKQ3RpZnFPa1ZBSnQzU1ZGSitvMmxMNE5GSlFXaGN1SXEzUTN0MC9JWFZEZHNJR0M5SXcxS2dFOEd3eTVLaHBqL0J2RFhvRUcwMGFYVU1Pdjd2bjN3QlE9PQo=",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.5_x64-setup.exe"
                                          }
                   }
 }
