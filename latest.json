@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.13",
-    "notes":  "Full Race HD: the arrows and the trail pixels are cheaper to draw (nothing is made for each arrow pixel, the offsets of a trail pixel are worked out once). Pictures identical to 0.110.12. Wind 1080p about 27 ms a frame (card and processor side by side), Fire about 69 ms on the test PC.",
-    "pub_date":  "2026-12-21T17:56:07Z",
+    "version":  "0.110.14",
+    "notes":  "Full Race HD: scenery now drawn on the graphics card, Fire about twice as fast, same look",
+    "pub_date":  "2026-12-21T22:42:26Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk1ZenZjRFdJOHo2eFZrd0VYL3dROUdMaUM1TkpDeVVJUjVjUHF3eWZwS2xFa1g5QzJ1b0FqdmRCM0V5MEc0VXhnUERkUzVweHBkaSsvOWZWM21QOEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODc1OTIzCWZpbGU6SHViXzAuMTEwLjEzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4xMwp4Ry9JNmlOamZNRzVOa0FIWUNpY1JXZ0UyLy9UbEtqOVROZS9KNENhYUJiWVUzS2VRelFqMzExL3hQejZFY3FVdWdTWUxKb1VRN1F3Y0kvQms5Sm1Edz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.13_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkFzUnFkYnVsdVJxU25BTTRjLzJ1MHc2NncxVll6SWZ1RGszclVXSzJzcDJKT3dSb3RKNHNKdGFZYWsxTEdmZmJnc2dlSW5sRDU1d3h6bWsyM1dLVVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODkzMDkzCWZpbGU6SHViXzAuMTEwLjE0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4xNApMa3Q2UHcxbE1TWDFuTUZkWXpkVG9jMGlPenpvR3dGUEt6Wm9TQkxwdXMrWUVMbjNPTW43Z0lvMzg5ZmVrREtuTFU3U0J5OFMxNWVSbkt2bHR4SFFCQT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.14_x64-setup.exe"
                                          }
                   }
 }

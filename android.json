@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.13",
-    "notes":  "Full Race HD: the arrows and the trail pixels are cheaper to draw (nothing is made for each arrow pixel, the offsets of a trail pixel are worked out once). Pictures identical to 0.110.12. Wind 1080p about 27 ms a frame (card and processor side by side), Fire about 69 ms on the test PC.",
-    "pub_date":  "2026-12-21T17:56:07Z",
-    "url":  "files/Hub-0.110.13.apk"
+    "version":  "0.110.14",
+    "notes":  "Full Race HD: scenery now drawn on the graphics card, Fire about twice as fast, same look",
+    "pub_date":  "2026-12-21T22:42:26Z",
+    "url":  "files/Hub-0.110.14.apk"
 }
