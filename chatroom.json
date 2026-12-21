@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.4",
-    "notes":  "New: Chat Room settings: thinking strength for each account, how much freedom they have (edit, plan only, full), shell on or off, answer length, standing instructions and a role per account.. Improved: Chat Room: thinking and tool steps fold into one slim line per turn; click it to see them live and afterwards.",
-    "pub_date":  "2026-12-21T07:23:30Z",
+    "version":  "1.0.5",
+    "notes":  "Full Race HD preview and export faster: the arrow-effect glow and shaded road are made on the graphics card, trail pixels cheaper (Wind 1080p 62 to 49 ms a frame, Fire 88 to 69)",
+    "pub_date":  "2026-12-21T11:29:12Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkhpeTFLdWtRUnoyUy92Y2ZBWHF0aExIQmdZSklPSmVaQnhOWHRmNkdYR29ZL3NvUGloRXBtRFN1elRyTVVGVXkxT1B5OXdaOHFWdktYRTl1bVNuemcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM3ODEwCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQKb3JaTWdCcE9NNHNQbXJnS1hBTWllYjJkYlFuei9hYW41YlozOG1YbTB6RlJXZHRmYmdsSndWc3YrQzkwa2hvY3NacFhaSk94YStIbmZnN1RLbWFLRHc9PQo=",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.4_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkFWaWtuOVVlYXBoOEVpK1kwYXZsQWZsbFp0STc4ejBqZ3NOa012VGJXdTlZbVZiRVdML085OSs5c2E3dGxrRGprVzYvcGltMWlLMFRWeFkvbVhmNGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUyNTUyCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjUKWFR6Mkl2L2N1b2tPWHZQQzRaSEhRNFc2NlpLK1Z0elp6Nk1SNXdsejBtMGpGT08yTG1STHNrQ09kZjZBWDczVWlvZjRmM3hCYUU0a3Y1S05ScFprQ0E9PQo=",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.5_x64-setup.exe"
                                          }
                   }
 }

@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.5",
-    "notes":  "New: Chat Room settings: thinking strength for each account, how much freedom they have (edit, plan only, full), shell on or off, answer length, standing instructions and a role per account.. Improved: Chat Room: thinking and tool steps fold into one slim line per turn; click it to see them live and afterwards.",
-    "pub_date":  "2026-12-21T07:19:20Z",
-    "url":  "files/Hub-0.110.5.apk"
+    "version":  "0.110.7",
+    "notes":  "Full Race HD preview and export faster: the arrow-effect glow and shaded road are made on the graphics card, trail pixels cheaper (Wind 1080p 62 to 49 ms a frame, Fire 88 to 69)",
+    "pub_date":  "2026-12-21T11:24:37Z",
+    "url":  "files/Hub-0.110.7.apk"
 }
