@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.14",
-    "notes":  "Full Race HD: scenery now drawn on the graphics card, Fire about twice as fast, same look",
-    "pub_date":  "2026-12-21T22:42:26Z",
+    "version":  "0.110.15",
+    "notes":  "Finance: Business and Banking get the approved panels and the Hub\u0027s standard pills; Costs split into Stock bought and Running costs; Profit also shows the figure without stock bought; Bills, Calendar, Spending, Payments and Categories use the finished panels.",
+    "pub_date":  "2026-12-21T23:06:59Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkFzUnFkYnVsdVJxU25BTTRjLzJ1MHc2NncxVll6SWZ1RGszclVXSzJzcDJKT3dSb3RKNHNKdGFZYWsxTEdmZmJnc2dlSW5sRDU1d3h6bWsyM1dLVVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODkzMDkzCWZpbGU6SHViXzAuMTEwLjE0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4xNApMa3Q2UHcxbE1TWDFuTUZkWXpkVG9jMGlPenpvR3dGUEt6Wm9TQkxwdXMrWUVMbjNPTW43Z0lvMzg5ZmVrREtuTFU3U0J5OFMxNWVSbkt2bHR4SFFCQT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.14_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkpRSWs5cUNzL3ZPa2JXSUxLdmRVVExVVkVnb0NMT21QN00zY0tlVlhFMFdFbkQ0MHZyaDJVWnVSUHJtK2ZLbGRRd25SVDFlZ01VUjVSeFZrd2RjSEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODk0NTQ2CWZpbGU6SHViXzAuMTEwLjE1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4xNQpYbkVDZDBvc3ZDZ3A3UUJNU240V2JUYzNBOTdIbFh6UEtOWDVMNElJcjJ6WUxqWDdUOXQ2Z2ZBM0E0ZVpJU05RNHJLVnhaUVdNVnltTDJTNUNmODNDQT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.15_x64-setup.exe"
                                          }
                   }
 }

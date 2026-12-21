@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.7",
-    "notes":  "New: Chat Room: the Files tab shows This chat or All outputs, so each chat keeps its own pictures and pages, with a grid of every output.. Fixed: Chat Room: the phone link passes the outputs list too.",
-    "pub_date":  "2026-12-21T16:45:20Z",
+    "version":  "1.0.8",
+    "notes":  "Finance: Business and Banking get the approved panels and the Hub\u0027s standard pills; Costs split into Stock bought and Running costs; Profit also shows the figure without stock bought; Bills, Calendar, Spending, Payments and Categories use the finished panels.",
+    "pub_date":  "2026-12-21T23:12:18Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkNBb1ZRa0dQaS9jcEVySHlaOVJMU0ZxcU1GR1VqcGtBZjJXS1JzOWVBYjlCTDFVUTV6UDQ5aGl6bzJvcmtmUzliQnZGbDhRU3NRbTllVFBQODdsaGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODcxNTIwCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjcKRzF5T2FnQ2YxWjNTL0hDUHdQNEtWaSt6ZnoyY2lpVWdneWtEUlRtWVlGV0JBandPcXo5UnNqVDBZajRmZnFMOWVBb1FYd3NybFZmQ3p4YUxXeE5MQ2c9PQo=",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.7_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk9SSHg5aWhUeURubjRuQjlrK1VsRWdFOFRVZEI4eEF4RFF3bXJ1UkIrRnI1aVVodUxNQ3ZCZHc2eGVQSitYSFpmaThlZFNZVVBjUHlWRytnMEYyOFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODk0NzM4CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjgKRk0wdW9OK1A1akhZVFZrSU83ZWpDZVBnT0xFNG9KUFEyVTNtZkEyTnQzWDBBV0pVcnZkVVJZVDl5bnFIaVl3WERNK3lkd1FOL2NzSzIrVVhNOHU0Q1E9PQo=",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.8_x64-setup.exe"
                                          }
                   }
 }
