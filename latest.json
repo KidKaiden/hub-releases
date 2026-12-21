@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.12",
-    "notes":  "Full Race HD: cheaper frame. The undo of the scenery is kept as 32 bit words, the card is no longer asked for errors every frame, and the bench can measure with one wait at the end. Pictures identical to 0.110.11. Wind 1080p about 32 ms a frame (card and processor side by side), Fire about 74 ms on the test PC.",
-    "pub_date":  "2026-12-21T17:25:47Z",
+    "version":  "0.110.13",
+    "notes":  "Full Race HD: the arrows and the trail pixels are cheaper to draw (nothing is made for each arrow pixel, the offsets of a trail pixel are worked out once). Pictures identical to 0.110.12. Wind 1080p about 27 ms a frame (card and processor side by side), Fire about 69 ms on the test PC.",
+    "pub_date":  "2026-12-21T17:56:07Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkNtZjBidU1uRmRRTW1nRlo3YnRpU2s3SXlGUXlyL29KUWFxNU1lT2hkeU9zd25RYjU4Z3VZVXVFUElaTzlZUjhkWXhVNmxKOGRnTXRRakNRNkZZSGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODc0MDcyCWZpbGU6SHViXzAuMTEwLjEyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4xMgphbjZ3SnBSWVM0YnIwa0N2QUVwZ25nd0xBTkJDWTBuUEZ3VDJRdXEzNEM5bDJUcUJZU05uT0FzU3JIMlJNK3FQK1lVdXJpMXN1eHFQTzh1WWlnd0JBdz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.12_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk1ZenZjRFdJOHo2eFZrd0VYL3dROUdMaUM1TkpDeVVJUjVjUHF3eWZwS2xFa1g5QzJ1b0FqdmRCM0V5MEc0VXhnUERkUzVweHBkaSsvOWZWM21QOEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODc1OTIzCWZpbGU6SHViXzAuMTEwLjEzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4xMwp4Ry9JNmlOamZNRzVOa0FIWUNpY1JXZ0UyLy9UbEtqOVROZS9KNENhYUJiWVUzS2VRelFqMzExL3hQejZFY3FVdWdTWUxKb1VRN1F3Y0kvQms5Sm1Edz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.13_x64-setup.exe"
                                          }
                   }
 }

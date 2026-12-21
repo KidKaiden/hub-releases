@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.12",
-    "notes":  "Full Race HD: cheaper frame. The undo of the scenery is kept as 32 bit words, the card is no longer asked for errors every frame, and the bench can measure with one wait at the end. Pictures identical to 0.110.11. Wind 1080p about 32 ms a frame (card and processor side by side), Fire about 74 ms on the test PC.",
-    "pub_date":  "2026-12-21T17:25:47Z",
-    "url":  "files/Hub-0.110.12.apk"
+    "version":  "0.110.13",
+    "notes":  "Full Race HD: the arrows and the trail pixels are cheaper to draw (nothing is made for each arrow pixel, the offsets of a trail pixel are worked out once). Pictures identical to 0.110.12. Wind 1080p about 27 ms a frame (card and processor side by side), Fire about 69 ms on the test PC.",
+    "pub_date":  "2026-12-21T17:56:07Z",
+    "url":  "files/Hub-0.110.13.apk"
 }
