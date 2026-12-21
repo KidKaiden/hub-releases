@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.2",
-    "notes":  "Full Race HD preview and export draw about twice as fast with the same picture; whole-lap camera no longer crashes the HD look",
-    "pub_date":  "2026-12-21T06:25:30Z",
-    "url":  "files/Hub-0.110.2.apk"
+    "version":  "0.110.4",
+    "notes":  "Full Race and Race previews now draw at full HD, so the particle effects are as sharp as the finished video",
+    "pub_date":  "2026-12-21T07:06:29Z",
+    "url":  "files/Hub-0.110.4.apk"
 }

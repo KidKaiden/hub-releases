@@ -1,10 +1,10 @@
 {
     "version":  "0.110.4",
-    "notes":  "Improved: Chat Room: a clearer \"update ready\" bar with Restart now and Later, on/off switches in Settings, and Version with Check now on one line.; Hub \u003e Updates: the Chat Room row shows the installed and new version with an Update button, or a green Up to date.",
-    "pub_date":  "2026-12-21T06:57:11Z",
+    "notes":  "Full Race and Race previews now draw at full HD, so the particle effects are as sharp as the finished video",
+    "pub_date":  "2026-12-21T07:06:29Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkJPL2Z2WWQ5SHdJQzZXa2R1ZDFUWnNzakhjSWdORWRhcE1jelk1NEpqUWZ0cG9FNmppaHI2UnNJZTBhanA2YmRsbkhnL3hVVXZ2RlRzY0dGbndTcUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM2MzUwCWZpbGU6SHViXzAuMTEwLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEwLjQKTi81NG53NC8vNFFtelhCbEs0WDRHZnJqTnBZSEt4RGw4eW9IeCt0YWZ5K3dIc0V5cjJsZnhnNlFmODRPTFlPaTJUSElaNXVHbnpRYllCcTdseGJrQVE9PQo=",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk5Edll3ZkVWeExad1MyT2hRMGg5cFI0TXdBQStmdTVUV3pQbTRVaWJmUXRVb3ZGUTNVL3NwZjd1L1I3Wkg0Qzc0ZFlVaVZCUmFlSDIwMVdKREN0QmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM2OTA0CWZpbGU6SHViXzAuMTEwLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEwLjQKem5PZHlwYjNqWDY2MDJrbTZQQW1EbXA5NmNGSmZseExQVVJhWStLWGZqUkd0ZWhTUCszZ0ZBdGdxRlNoNkI5RDlHVzc5THRuQ2xQOVlwWXlpZEEwRFE9PQo=",
                                              "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.4_x64-setup.exe"
                                          }
                   }

@@ -1,5 +1,5 @@
 {
  "version": "0.110.4",
- "built": "2026-12-21T06:57:14.002Z",
- "notes": "Improved: Chat Room: a clearer \"update ready\" bar with Restart now and Later, on/off switches in Settings, and Version with Check now on one line.; Hub > Updates: the Chat Room row shows the installed and new version with an Update button, or a green Up to date."
+ "built": "2026-12-21T07:08:26.465Z",
+ "notes": "Full Race and Race previews now draw at full HD, so the particle effects are as sharp as the finished video"
 }
