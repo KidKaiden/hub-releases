@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.3",
-    "notes":  "Full Race and Race previews now draw at full HD, so the particle effects are as sharp as the finished video",
-    "pub_date":  "2026-12-21T07:14:26Z",
+    "version":  "1.0.4",
+    "notes":  "New: Chat Room settings: thinking strength for each account, how much freedom they have (edit, plan only, full), shell on or off, answer length, standing instructions and a role per account.. Improved: Chat Room: thinking and tool steps fold into one slim line per turn; click it to see them live and afterwards.",
+    "pub_date":  "2026-12-21T07:23:30Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WlBSSHErZ29YZEMvRVgzOTJXTG5yUEl4ZERKZWNqeVA1c1ZES2xvYThaMzA0K0Vsc1VUWG1ROFBnazY4ZzNJMG01MTBZZ0cyTGlaaWQ3N1N1bmdiRmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM3MjY2CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjMKUFlielRIUGxEaWNjaGs3cVVjYUZ0N2lhZ1lzWWVsaEdheGN2RUd1MTBUclUzVnVQREpwTHVxSDlyclFQQ2xYcEp2d1NkSHdJdHpZWS9tcy9GcmZ0Qmc9PQo=",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.3_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkhpeTFLdWtRUnoyUy92Y2ZBWHF0aExIQmdZSklPSmVaQnhOWHRmNkdYR29ZL3NvUGloRXBtRFN1elRyTVVGVXkxT1B5OXdaOHFWdktYRTl1bVNuemcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM3ODEwCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQKb3JaTWdCcE9NNHNQbXJnS1hBTWllYjJkYlFuei9hYW41YlozOG1YbTB6RlJXZHRmYmdsSndWc3YrQzkwa2hvY3NacFhaSk94YStIbmZnN1RLbWFLRHc9PQo=",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.4_x64-setup.exe"
                                          }
                   }
 }

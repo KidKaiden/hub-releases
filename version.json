@@ -1,5 +1,5 @@
 {
  "version": "0.110.5",
- "built": "2026-12-21T07:11:41.945Z",
- "notes": "Full Race and Race previews now draw at full HD, so the particle effects are as sharp as the finished video"
+ "built": "2026-12-21T07:19:22.794Z",
+ "notes": "New: Chat Room settings: thinking strength for each account, how much freedom they have (edit, plan only, full), shell on or off, answer length, standing instructions and a role per account.. Improved: Chat Room: thinking and tool steps fold into one slim line per turn; click it to see them live and afterwards."
 }

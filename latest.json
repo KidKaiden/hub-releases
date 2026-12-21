@@ -1,10 +1,10 @@
 {
     "version":  "0.110.5",
-    "notes":  "Full Race and Race previews now draw at full HD, so the particle effects are as sharp as the finished video",
-    "pub_date":  "2026-12-21T07:09:42Z",
+    "notes":  "New: Chat Room settings: thinking strength for each account, how much freedom they have (edit, plan only, full), shell on or off, answer length, standing instructions and a role per account.. Improved: Chat Room: thinking and tool steps fold into one slim line per turn; click it to see them live and afterwards.",
+    "pub_date":  "2026-12-21T07:19:20Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk9lT3ZEV1NMZnVpc2NUbkhhZ1paVElDMWtkRHZTdE1SK1FxOTdka2U5TG9tKzZxakFVd1VCRFdYOXhaQ1JTb3pSRGZvNGRacDBoV0hCa1d0WHRNTGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM3MTAwCWZpbGU6SHViXzAuMTEwLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEwLjUKQ3RpZnFPa1ZBSnQzU1ZGSitvMmxMNE5GSlFXaGN1SXEzUTN0MC9JWFZEZHNJR0M5SXcxS2dFOEd3eTVLaHBqL0J2RFhvRUcwMGFYVU1Pdjd2bjN3QlE9PQo=",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wkwyd2UyUGZWZFkrUG1sWG9OYjZBeElQYU41bDFYZ1poVlF4Y0xjRlhvSlVHa3JyUkQxTTMxTmx4WldMdS9NNW1Gb2FzU3g2cGJiLzZWZDNyZGUrdkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM3Njc5CWZpbGU6SHViXzAuMTEwLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEwLjUKQUZjRFB2VUxPUkhxRENKakpLV0hLTWFBZHNyYUtYNWlrTEFuSzJuT0FoQm9QeEVVS0NWeTVHZEJVUHFqQ2RtSU9FLzBOOVdjbm0xTGE0QUJhT2hVRFE9PQo=",
                                              "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.5_x64-setup.exe"
                                          }
                   }
