@@ -1,5 +1,5 @@
 {
- "version": "0.109.2",
- "built": "2026-12-21T00:09:53.755Z",
- "notes": "Improved: Full Race now has the new HD look in the Simulator: lit pixel scenery on all 13 maps, a pixel finish bar with lap gates and a pixel mini map, small standings arrows bottom right, and no dark fade across the top. The preview and the exported video (1080p to 4K, wide and vertical) use the same picture, at the game's normal speed with its own particles.; Heads up: the HD picture takes about 0.2 s a frame on this PC, so the live preview is slower than real time and an export takes roughly 8 times the length of the video. The count-in, replay, photo finish, intro, victory and table screens keep the old look for now."
+ "version": "0.110.0",
+ "built": "2026-12-21T04:00:38.107Z",
+ "notes": "Claude Chat Room as a real Windows app, with sign-in and install tracking"
 }
