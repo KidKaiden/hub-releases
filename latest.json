@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.9",
-    "notes":  "New: Chat Room: the Files tab shows This chat or All outputs, so each chat keeps its own pictures and pages, with a grid of every output.. Fixed: Chat Room: the phone link passes the outputs list too.",
-    "pub_date":  "2026-12-21T16:40:40Z",
+    "version":  "0.110.11",
+    "notes":  "Full Race HD: the ground pictures stay on the graphics card as a ring and only the strip the camera uncovers is copied in each frame (Wind 1080p about 98 to 47 ms on the test PC); the scenery painted over them is taken off and re-sent by small tiles; pieces that stand still keep a list of the texels they cover. Pictures match the earlier ones (at most 0.018% of pixels differ by more than 8 levels).",
+    "pub_date":  "2026-12-21T17:10:34Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkV1a1V3MmkzSUdWdGxhMkJtTjZkckJIV1pNckVCUjBFRUxMeU5Nd21CUWxBekxLQUluVlVoNC9DMEVpRmUrSS9MQUtlTmZtc1ZaMkZwVVNHVDFlY1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODcxMzk2CWZpbGU6SHViXzAuMTEwLjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEwLjkKTUV0VUVtRVBuUGtBc0ZJUGZaUk96YTNubmJOSzZ4RnlEN0R4Q0xrM1Fnc0tUNmtmM1F0OE9OWjczb3lDSHB3UlVsSEVJV0pwT2szNWpSQklLbEhCQXc9PQo=",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.9_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkV3akd1UEY0RW5PelNFZzIrYUVYbWtrZGZiVWQrU0xXRE44WU9pWVlhK05Ea09iNkM0a1o2eUVNOHByQ2tLSUkyQUJIM1F3U20yVEV4VWk0RGZ3QndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODczMTU3CWZpbGU6SHViXzAuMTEwLjExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4xMQpTdkd2K0xLWmVQR1VJRElKUnBBdlhESy9MME1zdlJSbFhwb0ROTCthMUc4NGVyb0IrMllZdUtGOVowd1N6L2ozLzFnVnJUemlyTGFMVHR5WVhVR0VDZz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.11_x64-setup.exe"
                                          }
                   }
 }

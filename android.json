@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.7",
-    "notes":  "Full Race HD preview and export faster: the arrow-effect glow and shaded road are made on the graphics card, trail pixels cheaper (Wind 1080p 62 to 49 ms a frame, Fire 88 to 69)",
-    "pub_date":  "2026-12-21T11:24:37Z",
-    "url":  "files/Hub-0.110.7.apk"
+    "version":  "0.110.11",
+    "notes":  "Full Race HD: the ground pictures stay on the graphics card as a ring and only the strip the camera uncovers is copied in each frame (Wind 1080p about 98 to 47 ms on the test PC); the scenery painted over them is taken off and re-sent by small tiles; pieces that stand still keep a list of the texels they cover. Pictures match the earlier ones (at most 0.018% of pixels differ by more than 8 levels).",
+    "pub_date":  "2026-12-21T17:10:34Z",
+    "url":  "files/Hub-0.110.11.apk"
 }
