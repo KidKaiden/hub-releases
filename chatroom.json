@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.1",
-    "notes":  "New: Chat Room now updates itself: it checks your Hub (then the public site) at start and every few hours, shows \"Update ready\", and installs when no reply is running. Settings has an Update automatically switch.; Hub \u003e Updates shows the Chat Room version installed and the newest one, with an Update button. Install this version by hand once; after that it updates itself.",
-    "pub_date":  "2026-12-21T06:51:55Z",
+    "version":  "1.0.2",
+    "notes":  "Improved: Chat Room: a clearer \"update ready\" bar with Restart now and Later, on/off switches in Settings, and Version with Check now on one line.; Hub \u003e Updates: the Chat Room row shows the installed and new version with an Update button, or a green Up to date.",
+    "pub_date":  "2026-12-21T07:01:12Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkdwWlBNZER0aXRscTRuTDJXWWZCUUg0YXBYd2NUVnJqRUlEN0Q0bzFpcHBvR3BCZEJYY3o1eFNhaW1Pc2FpNHVTczh3TW05Wm04MC9hMlVTL3dQUUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM1OTE1CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjEKNFNMMS8yNEFHekk0ODdnWTQrenVMakxJSEYyMVpNOFFlaHBzS09IMjBablRpRVkrUVB0eGpLS0Y3Rm5IK1JaTCs1SDZXaG9zZVJxUXRnV28wM2lGRFE9PQo=",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.1_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkN4YklER0hXT052Y3hqNmxqdE0zMjRCYlJ6QzBaL013c0VuSE1ON1RoQnltRjRVN1pBSmhlM1ZlWEh1Y1F6QjNkL1gvcmpUTjI1ZUFTOVlMUWFIOHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM2NDcyCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjIKUWVzck5tZmVhcnlsQnRNMXErcjhLV1lDcmw3MndNSCtaRXN2M1RNSWlKTVZhajd1ZG9zSzZxbGh6VUFoVlZZU2pJU2QrL2x2c2F5b1RoQ3NOZFBZQ1E9PQo=",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.2_x64-setup.exe"
                                          }
                   }
 }

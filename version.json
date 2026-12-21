@@ -1,5 +1,5 @@
 {
- "version": "0.110.3",
- "built": "2026-12-21T06:47:56.173Z",
- "notes": "New: Chat Room now updates itself: it checks your Hub (then the public site) at start and every few hours, shows \"Update ready\", and installs when no reply is running. Settings has an Update automatically switch.; Hub > Updates shows the Chat Room version installed and the newest one, with an Update button. Install this version by hand once; after that it updates itself."
+ "version": "0.110.4",
+ "built": "2026-12-21T06:57:14.002Z",
+ "notes": "Improved: Chat Room: a clearer \"update ready\" bar with Restart now and Later, on/off switches in Settings, and Version with Check now on one line.; Hub > Updates: the Chat Room row shows the installed and new version with an Update button, or a green Up to date."
 }
