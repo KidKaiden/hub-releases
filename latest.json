@@ -1,11 +1,11 @@
 {
-    "version":  "0.109.1",
-    "notes":  "Fixed: World Link on an iPhone turned sideways now shows your whole PC screen, with no crop and no window frame around it.",
-    "pub_date":  "2026-12-20T21:26:07Z",
+    "version":  "0.109.2",
+    "notes":  "Improved: Full Race now has the new HD look in the Simulator: lit pixel scenery on all 13 maps, a pixel finish bar with lap gates and a pixel mini map, small standings arrows bottom right, and no dark fade across the top. The preview and the exported video (1080p to 4K, wide and vertical) use the same picture, at the game\u0027s normal speed with its own particles.; Heads up: the HD picture takes about 0.2 s a frame on this PC, so the live preview is slower than real time and an export takes roughly 8 times the length of the video. The count-in, replay, photo finish, intro, victory and table screens keep the old look for now.",
+    "pub_date":  "2026-12-21T00:07:54Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkVFSjZxUC85VU5nTEF3WDYzVEtvRUtWVUk2REZLVjBPb0N0STNTcWZHR0s5Smx5eVZJc0lqSkVGemxNakJ4cGVNK1d6bnJjYkFFNmtvYXo3cGMzRmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODAyMTM3CWZpbGU6SHViXzAuMTA5LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTA5LjEKc1FIWHV4a1RsQkk0UnlIdENUN054UU5GTUY4bUpzeE1wSkZ4b0VZYzRlUHZMVWxRQjlBU25hcENUZVpJQVJ2NzZiWkt4T0c5eDJHd2p2TkRWRVlFREE9PQo=",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.109.1_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk1rU0RhMEFVVEE4MGtiY2RDUGpydjBJbVdJVCtuaFBqNm1Rak5OQWF2NXJxK2JnSUh5Rmk5Zng4OXRuaTYrTnBhZW15MnhaV1F0cHhYbTY0RktUeWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODExNzkyCWZpbGU6SHViXzAuMTA5LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTA5LjIKUzlxY0oxVXVDLy9PdVNwZUlTT01iR3pIVlFzMkR2aWF3MGs2ZTdVVE5JU0xhd2tvNzhMbUZSK1ViaXhzcG9Rekt1NDVNSFRBQS9QQnZsSHdYcVhTREE9PQo=",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.109.2_x64-setup.exe"
                                          }
                   }
 }
