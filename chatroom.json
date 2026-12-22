@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.14",
-    "notes":  "Chat Room: your message can interrupt the reply that is running (Send now in the waiting tray, or Ctrl+Enter)",
-    "pub_date":  "2026-12-22T00:43:20Z",
+    "version":  "1.0.15",
+    "notes":  "Chat Room: the preview fits pages and pictures to the panel at any size (Fit), + / - for manual zoom",
+    "pub_date":  "2026-12-22T14:10:33Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk9mbjdJbEw5QnZqMGErYU9QL2VEeklwOGs0Zkp1VHhHMThCTWpBcHpjWDlRc3pIZDd1TjhvNjZoRUpYbHNpNkcySGNXZWtzR1Z6a3VUNE5Lbk92VWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTAwMjAwCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNApOWm90eFp4TXg5YUllWkxxMGtUeWZ6b1g5c3ZRTnA3ZjkveHQzdUJFbUE2ZGdkL3o1c3Y4QlNUblRQQ3ltSXlrRitRY3EvM2M1Nk94ZVN1R24yUFBBdz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.14_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkpEYTc1TEQ3Z1RnOGY0ZWJvUkRYZlVERzhFNU02QnFpaW43S0lsdnM5cTlieTRWZ25qZ095K3pVQ1RxUnN1NlUvVmdWcThFYkkveFBiRC9vUWNIMGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTQ4NjMzCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNQpVWkRTeGNQS2p4YmxmbnFiVWI2TzF4cUc5L3RQRzMrOEM5TWtuODJ4Qk5vbEM4Q2FrWVFGM0owQnFvSkRFQlNHMXd0NUlHZ1l4am9KUXVqUnpXRC9CUT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.15_x64-setup.exe"
                                          }
                   }
 }

@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.23",
-    "notes":  "Chat Room: your message can interrupt the reply that is running (Send now in the waiting tray, or Ctrl+Enter)",
-    "pub_date":  "2026-12-22T00:33:48Z",
+    "version":  "0.110.24",
+    "notes":  "Chat Room: the preview fits pages and pictures to the panel at any size (Fit), + / - for manual zoom",
+    "pub_date":  "2026-12-22T14:04:04Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk96VG5oMHdMalBvLzBzSk9rbjNlV1BqWHk3bmlNNmNQZkI1UHBDazVYSnVCdXlhdVBuUE4ySVdEMkNwSEZndk1RZ1NJQ0JLUjJwR1JWTEFGOHBSMVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODk5OTg5CWZpbGU6SHViXzAuMTEwLjIzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4yMwpYRm1pcWl2WlZxdnV0ZkJDdW9WaHFIUW9mNzE5c0k5Zm5SNXJXRHd1b04vK0JjZ283ckhZUmYySTR6cmZQWWJBL0dDS0tkL3dENU9GVGVESm5CSENBZz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.23_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wkx2cmRtaStLV0RTSzFkL2QyaTFlOHVtTXRDNEpxWEVwa1VsSStOcXhXYk5VM3kzWHJYSGJXWnRiVjBuRTZ2Q1ZTRmZrYUpEK1Z3OHp6VkR4dEUybFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTQ4NDA5CWZpbGU6SHViXzAuMTEwLjI0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4yNApDZ0Z6djdZTW5KWk1pWTFRbEFXVnZJS3BIcjdRbEJxdG0vdWt4YndON2hocVNqUnlsYldMVUJQbHB2SUp3SXFmRzFGUkwremJpSGhiMVpTVjNJWGRBUT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.24_x64-setup.exe"
                                          }
                   }
 }

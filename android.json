@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.23",
-    "notes":  "Chat Room: your message can interrupt the reply that is running (Send now in the waiting tray, or Ctrl+Enter)",
-    "pub_date":  "2026-12-22T00:33:48Z",
-    "url":  "files/Hub-0.110.23.apk"
+    "version":  "0.110.24",
+    "notes":  "Chat Room: the preview fits pages and pictures to the panel at any size (Fit), + / - for manual zoom",
+    "pub_date":  "2026-12-22T14:04:04Z",
+    "url":  "files/Hub-0.110.24.apk"
 }
