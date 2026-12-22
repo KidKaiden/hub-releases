@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.19",
-    "notes":  "Chat Room: clear working line with timer and current step, Install now button while replies run, shell commands no longer left in the background",
-    "pub_date":  "2026-12-21T23:58:59Z",
+    "version":  "0.110.20",
+    "notes":  "Finance: Home no longer shows the Bills calendar block, and Banking, Tracking and Savings line up at the same height. Settings fills wide PC screens in balanced columns.",
+    "pub_date":  "2026-12-22T00:05:44Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wko3eGI1bkF6UXhRU3E2cTZLK1NwRno2aXdwUUo5ZGQwcnhZOWFrTnJmc291Z0krcGs3YnpqYU1EOVZNY04xdm5TUUxjek1RQnYrRS9TUWhFRC9za3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODk4MDAxCWZpbGU6SHViXzAuMTEwLjE5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4xOQpqbE9DK2IvRzdTdDBzL0dkbkdaNStpaDZISHBXUmRjZ2ZwNUVvSUFVQ1h1NUdwZGo4MWJySW9OSXJjTHREbER1RnZMNFNydU5weVdrUlcxWEZNaCtDdz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.19_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkY5ZWg0WGIxUUwzbm1MckdMcG5FWTdLUERWWTY5cDZRcmFzTUNidEhmU0ZQUjlubElYWVMxRjM0cFYyc1BOSnVoNFNCR3IvNi9WQ1ZsTUpTK0RweGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODk4MzQ0CWZpbGU6SHViXzAuMTEwLjIwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4yMAoyN1pNNzRyZ3FFRXkyRlo3T01VUTlZelNhcmgwNmhNemNEclV1UzRiZllPMHRJV0tuNjhhWFQxZTZ4MnFnY1lRUjRXTzdvRkZOOFBtN2FNQWxhdEdDdz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.20_x64-setup.exe"
                                          }
                   }
 }

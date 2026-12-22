@@ -1,5 +1,5 @@
 {
- "version": "0.110.19",
- "built": "2026-12-22T00:06:42.816Z",
- "notes": "Chat Room: clear working line with timer and current step, Install now button while replies run, shell commands no longer left in the background"
+ "version": "0.110.20",
+ "built": "2026-12-22T00:12:26.034Z",
+ "notes": "Finance: Home no longer shows the Bills calendar block, and Banking, Tracking and Savings line up at the same height. Settings fills wide PC screens in balanced columns."
 }

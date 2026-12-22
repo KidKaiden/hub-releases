@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.19",
-    "notes":  "Chat Room: clear working line with timer and current step, Install now button while replies run, shell commands no longer left in the background",
-    "pub_date":  "2026-12-21T23:58:59Z",
-    "url":  "files/Hub-0.110.19.apk"
+    "version":  "0.110.20",
+    "notes":  "Finance: Home no longer shows the Bills calendar block, and Banking, Tracking and Savings line up at the same height. Settings fills wide PC screens in balanced columns.",
+    "pub_date":  "2026-12-22T00:05:44Z",
+    "url":  "files/Hub-0.110.20.apk"
 }
