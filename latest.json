@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.36",
-    "notes":  "Full Race HD: finer-pixel trail experiment taken out",
-    "pub_date":  "2026-12-22T20:08:26Z",
+    "version":  "0.110.37",
+    "notes":  "Full Race HD: original trail and ability shapes back, HD lighting kept",
+    "pub_date":  "2026-12-22T20:27:22Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WklCQ25qUXUrYkRVMm9IaS9QRFFBdEF5bGFpcTMwUloxUjZtbUZLSzUzSGNKOWdpbWpvZlRUd0l5a2RXVG04cHlxRU01TFhyMlYwb1pVK084QkxNVGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTcwMjI0CWZpbGU6SHViXzAuMTEwLjM2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4zNgo1ODdiNEJGQ3gwZjhTRER5N1J2QThNMG0xRzFGTE4yVE1yTjZmL1lpYjVoWktEZHRvM2RraXU2OUVuZkJiNWFJQ1hvcC91UXlUK0Zhb3IvM2FvcEVBQT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.36_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkE0R3JLbTFsZDQ1TGxvZm9vczZQZWx1cGowY1BKdkhyL1RmYWNVMFBJM1BtZnhOaGpNaGNiOU9GRFlUMnJMMDFnY0psKzNLaklXeUgwVHA4VnJWeXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTcxMzU5CWZpbGU6SHViXzAuMTEwLjM3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4zNwpwZ3VVR2wrMDJWUWxpMU4vOWx5Q1BSUWs2SkdmbGNPd045N3QyMEZhaStvcjB0RjFFVm1YUzBnVC9kMGwwMEVBVDFzb1RmOUJJblY2UEV5Y3ZBcmJCdz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.37_x64-setup.exe"
                                          }
                   }
 }
