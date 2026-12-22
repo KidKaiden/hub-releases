@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.28",
-    "notes":  "Full Race HD: more dead code removed, no change to the look",
-    "pub_date":  "2026-12-22T15:32:55Z",
+    "version":  "0.110.29",
+    "notes":  "Chat Room from phone or Chromebook: all the newer controls (waiting tray, edit, pause, undo, notes) now get through the Hub",
+    "pub_date":  "2026-12-22T18:55:12Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk9Hakdqdmt5UnJWYWxja1ZiZk96UEJrMjV6YTVYZzRLUy9ZQm1oSG80NzZqbWJFN0d0K1AxSDNQTGRkbVltSDl5YllvSlphMGpoNHM5bXdmMURXb1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTUzODk0CWZpbGU6SHViXzAuMTEwLjI4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4yOApRUUZkYjZ2c2FhQ1lGbER5OFZGM2hHUFViUkd2aDRCb1R4TWN5bTc5Z3RhNTQ1Tk5KclROSkRNcCtGMSt2R1Q2RTZkUVBEZ3J1WEUxc1FsWEFqSmZCQT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.28_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wklwbkg0bC83c3NWaitWS2k1T1NkUkY5Y2NNU2lCdXdiNDIvMTJCdFVzUVlaWUhIMnVYUm50UWt1SWdQLzlqRjJxREN1dzdUV1dmWVhTL2VSVFZqU3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY1ODczCWZpbGU6SHViXzAuMTEwLjI5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4yOQpSVTZjbXgyc2dKTXZOQTQrbTl5ODlhSWNDR2RxKzJZbkZSdEZvTGE3Q1NjdzZVZFdqRkJUWG9qMTBhY0NWZ1VQcUdVdkxpcDAwM3ppS0tybDQ0ZkNDZz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.29_x64-setup.exe"
                                          }
                   }
 }
