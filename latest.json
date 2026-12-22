@@ -1,10 +1,10 @@
 {
     "version":  "0.110.24",
-    "notes":  "Chat Room: the preview fits pages and pictures to the panel at any size (Fit), + / - for manual zoom",
-    "pub_date":  "2026-12-22T14:04:04Z",
+    "notes":  "Full Race HD: arrows now drawn on the graphics card, same look, a few ms faster",
+    "pub_date":  "2026-12-22T14:07:35Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wkx2cmRtaStLV0RTSzFkL2QyaTFlOHVtTXRDNEpxWEVwa1VsSStOcXhXYk5VM3kzWHJYSGJXWnRiVjBuRTZ2Q1ZTRmZrYUpEK1Z3OHp6VkR4dEUybFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTQ4NDA5CWZpbGU6SHViXzAuMTEwLjI0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4yNApDZ0Z6djdZTW5KWk1pWTFRbEFXVnZJS3BIcjdRbEJxdG0vdWt4YndON2hocVNqUnlsYldMVUJQbHB2SUp3SXFmRzFGUkwremJpSGhiMVpTVjNJWGRBUT09Cg==",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk5UTlg1NnR6TnBTdWI3TTZwYUtMT1B2ak8yNU1UWGoyeWtQS3plSkVreG0xTU43K3lFcEMvb3RnVFltRGh1dGpOQlR0Yk02RlZrM1dndHJUTUZtZGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTQ4Nzk5CWZpbGU6SHViXzAuMTEwLjI0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4yNApIdkhGaGdNN2RkREp3cVZzS1JtZEtMZGdTdyttOCtPMlZLKzRaZUp0eGxQVkJnMzZQRUczczhieEVOa3YvZHR3VjJ1SjBsR2M3MW05UXZuSWE4Z2NBZz09Cg==",
                                              "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.24_x64-setup.exe"
                                          }
                   }
