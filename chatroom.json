@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.24",
-    "notes":  "Full Race HD: pixel-art trails with finer detail, soft version removed",
-    "pub_date":  "2026-12-22T19:48:48Z",
+    "version":  "1.0.25",
+    "notes":  "Chat Room: files written outside the shared folder now show and preview",
+    "pub_date":  "2026-12-22T19:55:43Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkxDN240RFJqRHdzRHZuaktVdnptcDhtUVhzNjl2b3lidzhFYnJnMzFvRXY3VngwUVQxM2Q1ZlEraFJsYlJCTU81dUFjMzJZUi90bGpmbVhIMFVwaVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY4OTI4CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4yNAo0MXRwVmxjYXloNEFmQjNuRGo0bDcyQng2TU5ISHFvblNLQmM2TlVOYUttbEhwTDY4NFRnbmFxUEl3VU40S1kyRmVSc3NCUllSYlk4aXcrTS9QWkxEUT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.24_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wkx6eXYvZjJMSlM5dVNIYXBpNFRwOWkzR2lNNURJM01XQ1cxU2QxRjFBd2dwYmxmWHBacE5YY3pnZ1E4SGJZRmx1M2cycmhPa0YwS1ViRU45cWFoWEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY5MzQyCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4yNQpjTEgyTm03d0VVazRqWVRWY1VRNVNVanhCY1VicnVkeUphbFNSdE5NVHJudG42L0NhTmxTZlZjeUsrbjRDZUNLWXV2UTFkOXV1MUVaZ0JaTk1XWElBdz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.25_x64-setup.exe"
                                          }
                   }
 }
