@@ -1,5 +1,5 @@
 {
- "version": "0.110.41",
- "built": "2026-12-22T23:19:47.859Z",
- "notes": "Chat Room: Open on your phone on the download page and in Hub > AI > Chat Room, with a home-screen install on Android and iPhone"
+ "version": "0.110.42",
+ "built": "2026-12-22T23:44:17.218Z",
+ "notes": "Business: the price you type for a sale is no longer swapped for the item usual price when data updates"
 }
