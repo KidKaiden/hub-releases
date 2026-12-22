@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.26",
-    "notes":  "Full Race HD: scenery kept clear of the race track on all maps",
-    "pub_date":  "2026-12-22T14:48:59Z",
-    "url":  "files/Hub-0.110.26.apk"
+    "version":  "0.110.27",
+    "notes":  "Full Race HD: scenery kept off the road, dead code removed from the race pipeline",
+    "pub_date":  "2026-12-22T15:03:28Z",
+    "url":  "files/Hub-0.110.27.apk"
 }
