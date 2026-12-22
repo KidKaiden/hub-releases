@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.22",
-    "notes":  "Finance opens like the other apps: one page fade, no cards fading in one by one, and the chart under them is drawn after the page shows.",
-    "pub_date":  "2026-12-22T00:33:29Z",
+    "version":  "0.110.23",
+    "notes":  "Chat Room: your message can interrupt the reply that is running (Send now in the waiting tray, or Ctrl+Enter)",
+    "pub_date":  "2026-12-22T00:33:48Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WlBVcE1xRDdYNnlIU0s3SExEa24vL3E1ZE5FV1hVeFdRM1Nkd3l3VFdlRGxZTDFwaU5ZT0xQc21EVFlkUFBWY3BJYWRKVU5zVTQzT2l3TlE4ZzdoQ2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODk5NzUzCWZpbGU6SHViXzAuMTEwLjIyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4yMgpzMWZMK09uYmU4TGczVUVTQStyNTViZlQyc2VUVUlmaGtZQjNwZWpUWmUyMGRQbjRPaGp6dndyZWZ4dzlFVjdZbnFVT2o4TFJvRlN1dWdFMkxsYnhCdz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.22_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk96VG5oMHdMalBvLzBzSk9rbjNlV1BqWHk3bmlNNmNQZkI1UHBDazVYSnVCdXlhdVBuUE4ySVdEMkNwSEZndk1RZ1NJQ0JLUjJwR1JWTEFGOHBSMVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODk5OTg5CWZpbGU6SHViXzAuMTEwLjIzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4yMwpYRm1pcWl2WlZxdnV0ZkJDdW9WaHFIUW9mNzE5c0k5Zm5SNXJXRHd1b04vK0JjZ283ckhZUmYySTR6cmZQWWJBL0dDS0tkL3dENU9GVGVESm5CSENBZz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.23_x64-setup.exe"
                                          }
                   }
 }
