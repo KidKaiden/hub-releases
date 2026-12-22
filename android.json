@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.27",
-    "notes":  "Full Race HD: scenery kept off the road, dead code removed from the race pipeline",
-    "pub_date":  "2026-12-22T15:03:28Z",
-    "url":  "files/Hub-0.110.27.apk"
+    "version":  "0.110.28",
+    "notes":  "Chat Room: edit a message in place (replies after it are removed, agents answer the edited one), the preview follows each chat, pin/react/branch, undo, pause/resume, notes and pinned files, send later, export menu, time and cost per reply",
+    "pub_date":  "2026-12-22T15:12:43Z",
+    "url":  "files/Hub-0.110.28.apk"
 }

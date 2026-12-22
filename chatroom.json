@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.19",
-    "notes":  "Full Race HD: scenery kept off the road, dead code removed from the race pipeline",
-    "pub_date":  "2026-12-22T15:09:33Z",
+    "version":  "1.0.20",
+    "notes":  "Chat Room: edit a message in place (replies after it are removed, agents answer the edited one), the preview follows each chat, pin/react/branch, undo, pause/resume, notes and pinned files, send later, export menu, time and cost per reply",
+    "pub_date":  "2026-12-22T15:18:16Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wkk2TnAvYVBIS2pQSG5tc01GcFlXTExwT3NEdzkrTTVra1pKYXUvQ3Voa29GZzFkK1huUi9WTTYrUVAybm1XS3dVdHU2aWpLNUEyTXUrUFYyczdNRkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTUyMTczCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMTlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xOQpramN4RlhvUmFYbktUNlFSalBDa1VVQ1owZHU4TE9QelRCTjFNNXdEQTBHUk9UWFFqT1RtRVV6aUliajN5cmxJemNJajJlaEdrMFlYaTFkWk9HZTBDQT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.19_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wkh1OTN5TVZkZDR2YXJaMXN6anhTblFaYkNCbnIzNzlyT3ZzY29XVGZ1OTZMdmIrU0tkY3dOS1pmdzJJSm5rR3NpZzJJbjNVck50c1pxQWsyelRQa3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTUyNjk2CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4yMApRWm4vMDlWQnZLMGRLNWlZWkUwK3d5RUdPMVNDN3VxRG1UbWt4TWdaN1J1YitqR202dGZGU3N5eWZhWFhjV1V2WkUwODc3ckhVdllhcjZLQndZa1hEUT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.20_x64-setup.exe"
                                          }
                   }
 }

@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.27",
-    "notes":  "Full Race HD: scenery kept off the road, dead code removed from the race pipeline",
-    "pub_date":  "2026-12-22T15:03:28Z",
+    "version":  "0.110.28",
+    "notes":  "Chat Room: edit a message in place (replies after it are removed, agents answer the edited one), the preview follows each chat, pin/react/branch, undo, pause/resume, notes and pinned files, send later, export menu, time and cost per reply",
+    "pub_date":  "2026-12-22T15:12:43Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkF4aCtmb0pCU0c1QW05M2NLeGExdEVLbkFrRE04OVc4cjVlNjFPNHlvMmVmNi9acHRxalhWUHU3bkR1Q3duTEk1NnlMV0Vid2J3aVluOEE5L3ZBSXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTUxOTU4CWZpbGU6SHViXzAuMTEwLjI3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4yNwphdnIxU3ZpZktlTGZQT2VQVjI3a2pWTmczOTNYcVZUZFo1RkFRRFRFUks4c0psT25iUDdsTG1TMHdma3lCZ2d3QzRtREI0dE1yTFpLKzdTeldPaXBDZz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.27_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WlAwaERYaGxCRHQ4NGdzM2MvbUg1a0VJd2dGRWxaaFJUVkhkNG80MDk3K1I3T1k2RFBrajRuTnBrNSsrSW9RTFRZcVQ5ak1oQ2RscFVsUkJrb2IxQWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTUyNTA4CWZpbGU6SHViXzAuMTEwLjI4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4yOApHVTJyRUZKZzVZZE1iRDQ0UjJjaEk3RTVKYXlyL1A1N1RjMzl1T0hGZnZlelcvRWx4Vlg4SWNEQ2hsQUMwbEtpS25mRndhdVFjVkc2TXNuMjFWQ3pEdz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.28_x64-setup.exe"
                                          }
                   }
 }
