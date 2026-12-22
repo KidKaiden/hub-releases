@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.29",
-    "notes":  "Chat Room from phone or Chromebook: all the newer controls (waiting tray, edit, pause, undo, notes) now get through the Hub",
-    "pub_date":  "2026-12-22T18:55:12Z",
+    "version":  "0.110.30",
+    "notes":  "Chat Room: live messages, lead, edit in place, waiting tray, pause/resume, undo, notes, fit preview that follows each chat, phone and Chromebook support for all of it",
+    "pub_date":  "2026-12-22T19:00:11Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wklwbkg0bC83c3NWaitWS2k1T1NkUkY5Y2NNU2lCdXdiNDIvMTJCdFVzUVlaWUhIMnVYUm50UWt1SWdQLzlqRjJxREN1dzdUV1dmWVhTL2VSVFZqU3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY1ODczCWZpbGU6SHViXzAuMTEwLjI5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4yOQpSVTZjbXgyc2dKTXZOQTQrbTl5ODlhSWNDR2RxKzJZbkZSdEZvTGE3Q1NjdzZVZFdqRkJUWG9qMTBhY0NWZ1VQcUdVdkxpcDAwM3ppS0tybDQ0ZkNDZz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.29_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WktEUHhNeE96ZEtUR0xBZ05KSHA1eU84Y2dqOGdKYjFid25HbS9BQ3A1bEI0R3NLQVUrV2pWWFk2Rlc5ZHFQK2RpTTlKVFVGVlpLbE1CbUhjTXh6S2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY2MTQ3CWZpbGU6SHViXzAuMTEwLjMwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4zMApnY0JqL2k0Q0hpN3NDcnpBWXNvaWsrb1NIaTNUbXlsNkM4RExnVlVkWE8rT1Vacnk3QkVJc2U1RzdLTitVaVdFc2Z0UkNQbTZXMjNaekkvZ3lXY21DUT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.30_x64-setup.exe"
                                          }
                   }
 }
