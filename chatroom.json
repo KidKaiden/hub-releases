@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.26",
-    "notes":  "Chat Room: faster hand-over, smoother long replies, agents get the Hub rules",
-    "pub_date":  "2026-12-22T21:02:22Z",
+    "version":  "1.0.27",
+    "notes":  "Full Race HD trails: dark parts of trails (smoke, ghost arrows, cooled embers) darken the road like the original",
+    "pub_date":  "2026-12-22T21:36:19Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wks0aTNrd1grbVdKUnlYcDAxTnJhSW1VYkJQWHdRbCtaYWV1QjIvR0k4SW1MREE0aU5CYTlsVkh6Z3pDek1yOC9XdmltWEw2elk5WjBLQ0Y4SkVuc2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTczMzQyCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4yNgphbjIzZzBuWGdpMHg2U0tmRGcxUXZwWkNvbkdPZDBMRFJDM3ZuYzd3cTRTUUQxOSsrV0lDUmFxZDJ0UkgybzdJUWdwdHFmNUpobGJYZ3J3NDgxTldBdz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.26_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkVSeW1pY25rdDVjR3Y5TU5FcFU4Z0tLRENNZzE3MlozMEswc2MwWHF3YXlwMnZ3bjFjeU5QeGFKVjhqSVMrbXUyeGNQblkzRVBJc3JVZEt1OTE5WXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTc1Mzc5CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4yNwo4c3F4Z2gwTmlqckZaSksyS29UVmprU0ZHVmVhUnBCaFVnMVkwanVpd0dSa3U5V1o5RTFVUnNENTU0eEpkR1JkNDFWaWVCb2RIM1dDSlZ2a3I3TWlEdz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.27_x64-setup.exe"
                                          }
                   }
 }

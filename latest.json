@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.39",
-    "notes":  "Full Race HD trails: smooth reading keeps thin lines whole, colours no longer wash to white, darker road under trails (batch 1 arrows)",
-    "pub_date":  "2026-12-22T21:22:09Z",
+    "version":  "0.110.40",
+    "notes":  "Full Race HD trails: dark parts of trails (smoke, ghost arrows, cooled embers) darken the road like the original",
+    "pub_date":  "2026-12-22T21:31:34Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkRFdUwrRGFpbXZYdktXaEZlT1UzWEdvNU1MamlLYWphT0xKZUsvMnR0SkxpRy94WmZqeEg1Y0dMaVZ0bUdKNkNZS2ZiNk5JZG1nVFJKcU9uR3FjMEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTc0NjQ5CWZpbGU6SHViXzAuMTEwLjM5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4zOQpRMkp6WkdqSS9yMWZPdGY1SDdHV3lJVFBkVkxFdUVjQW80R2ZCTVNnbzNGQ3FhN2N3K3ozRUNCSENRc2o4MU9nQTYvUFM5WlNzK0h6Y1B3ZWdSUTBEQT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.39_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkxxcFhQY3B4WWdqV25idVJxMW1nMzZXajBZVm9ySk9KMVVjWXBRcVlOS05YZ1dFYnd6ZWJ4SmlZTEpiUmpQN2JxS3FCSVd1UXZOb2tzdVh1U1lFdVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTc1MjEyCWZpbGU6SHViXzAuMTEwLjQwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC40MAoyYVl0Wk0zaVpXd0lRY3FzNVZMYmhsWStDQTNsYmZ0RlBPQjRnVGJKbUh3d3lFTTlnSWoycldrNnhBbHpWVDN4RkdKaHBRdjg5a3VMZDQzeXNiU0hEZz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.40_x64-setup.exe"
                                          }
                   }
 }
