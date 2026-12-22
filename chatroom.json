@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.17",
-    "notes":  "Chat Room: messages you send while Sam or Jean work go straight into their current reply as new information, nothing is stopped; unaddressed messages reach whoever is working",
-    "pub_date":  "2026-12-22T14:31:09Z",
+    "version":  "1.0.18",
+    "notes":  "Full Race HD: scenery kept clear of the race track on all maps",
+    "pub_date":  "2026-12-22T14:54:14Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk9YTXNXWWEydWdyWjU1cklqaDdjblhPaW9NdklBR3kveHVOTjBNVXhZbmxTYnhtT1YvQ055NXpIWExJOFpkeVExUGU5cUNiUmp0QnVscFQxaWVwMkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTQ5ODY5CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNwoyV05HYjlRcjdYQzJBbGdyaWNLcmhxbmtOTm9IQWoxR3BuSGhiNitEMXJZd1A4T0tKV3N5blJ4dVd2R1krYzR3OWIxbVNGRzZYcVFjWlhYakh6ME5Bdz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.17_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkRaUGovN1pNSDF0aTBZVmtDdWZhZm1jZFV1eEgxREdJMDN1SnQ5VUVrQ0JxQXNiWCtXbHFsVWZ4U0VSMXJpQnpYRjlUaW9jODJkVEtzVjkyME1iV1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTUxMjU0CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMThfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xOApINVhkeG0zSWVEcWFyVExWbVR4azlJRmp1Vm1sV2U3cFlielB6YVlCb0Q0V2I5MGhZUUtOclFYYnJ4ZFI5L0NySGQzREdpY2haTFBOSEU0cE5TUS9DZz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.18_x64-setup.exe"
                                          }
                   }
 }
