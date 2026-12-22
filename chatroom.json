@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.9",
-    "notes":  "Chat Room: waiting-messages tray, message buttons clickable, no turn limit, you choose who leads (only the lead answers), Esc needs two presses to stop",
-    "pub_date":  "2026-12-21T23:53:11Z",
+    "version":  "1.0.10",
+    "notes":  "Full Race HD: fixes missing scenery on Water and a top-left corner patch on Heaven; all 13 maps checked against the originals",
+    "pub_date":  "2026-12-22T00:02:55Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkV4cThBTFY5Q1FOWVdnTmhLYWtTZUh2SmYydWZWTno3alZQMUFPSWwxZmZaNUxkY3R0bEJIZUsrZHBZYllIalNoVnlKU3pNaWRaQWpITlBKVTc1Y3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODk3MTkxCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjkKdFhQQURkYzd4U3AyazF3dkMrTXl3UExCWGhXK0w2dG1zSzZla2hNeS9PQWxDaTNqTm9tc2ZlUCtSczF1QnVnOXdJb3hnbXlsdldZNTFPQlB0dDAvQWc9PQo=",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.9_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkUwUEpTN3VLNnBlSXRCOGt1OEo5NmRGbzJhTmUzN01TNERIR3VObTFxRjBUMkpYMnhPUFdjMnlMYllNS3RyajlVVmV5bmRHdHVuaXFCSmJYR05VcFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODk3Nzc0CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMAo1N05qMEpTb2VVOUI2bXFPRGRQZUlZdVNZZlc2b0dmOFN5d0pvY2R1blJMU0pUd0g3YXAzK05YeGtwYlptdi9FbmNnUWNveEpxSDY1SitsVU0wcTlDUT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.10_x64-setup.exe"
                                          }
                   }
 }
