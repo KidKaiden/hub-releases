@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.25",
-    "notes":  "Chat Room: files written outside the shared folder now show and preview",
-    "pub_date":  "2026-12-22T19:55:43Z",
+    "version":  "1.0.26",
+    "notes":  "Chat Room: faster hand-over, smoother long replies, agents get the Hub rules",
+    "pub_date":  "2026-12-22T21:02:22Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wkx6eXYvZjJMSlM5dVNIYXBpNFRwOWkzR2lNNURJM01XQ1cxU2QxRjFBd2dwYmxmWHBacE5YY3pnZ1E4SGJZRmx1M2cycmhPa0YwS1ViRU45cWFoWEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY5MzQyCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4yNQpjTEgyTm03d0VVazRqWVRWY1VRNVNVanhCY1VicnVkeUphbFNSdE5NVHJudG42L0NhTmxTZlZjeUsrbjRDZUNLWXV2UTFkOXV1MUVaZ0JaTk1XWElBdz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.25_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wks0aTNrd1grbVdKUnlYcDAxTnJhSW1VYkJQWHdRbCtaYWV1QjIvR0k4SW1MREE0aU5CYTlsVkh6Z3pDek1yOC9XdmltWEw2elk5WjBLQ0Y4SkVuc2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTczMzQyCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4yNgphbjIzZzBuWGdpMHg2U0tmRGcxUXZwWkNvbkdPZDBMRFJDM3ZuYzd3cTRTUUQxOSsrV0lDUmFxZDJ0UkgybzdJUWdwdHFmNUpobGJYZ3J3NDgxTldBdz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.26_x64-setup.exe"
                                          }
                   }
 }
