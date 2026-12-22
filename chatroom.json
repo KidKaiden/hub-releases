@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.10",
-    "notes":  "Full Race HD: fixes missing scenery on Water and a top-left corner patch on Heaven; all 13 maps checked against the originals",
-    "pub_date":  "2026-12-22T00:02:55Z",
+    "version":  "1.0.11",
+    "notes":  "Chat Room: clear working line with timer and current step, Install now button while replies run, shell commands no longer left in the background",
+    "pub_date":  "2026-12-22T00:09:27Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkUwUEpTN3VLNnBlSXRCOGt1OEo5NmRGbzJhTmUzN01TNERIR3VObTFxRjBUMkpYMnhPUFdjMnlMYllNS3RyajlVVmV5bmRHdHVuaXFCSmJYR05VcFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODk3Nzc0CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMAo1N05qMEpTb2VVOUI2bXFPRGRQZUlZdVNZZlc2b0dmOFN5d0pvY2R1blJMU0pUd0g3YXAzK05YeGtwYlptdi9FbmNnUWNveEpxSDY1SitsVU0wcTlDUT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.10_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk1NdGU4Ym5obkpGK3J1ZE1JV0ZLaHdZYm5pNjR1dzMvTDlTWnZpVG0wQTBhK0ZJVW5qLzB5T0JGazI5dDcvTVRpcG92eTdqaEpLanIrOC96cUZESWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODk4MTY3CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMQoydDJFUjRjNzlHQ1pUNS9TMEZUYk1WL2U1MElyb3lyOEM4dmNJQ1RKdW5FcHBlUkdZZjJ6UXl6dnJRbXJyZGhBT1RXNHU5WkQzb20zWVBycG9LUlJBZz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.11_x64-setup.exe"
                                          }
                   }
 }

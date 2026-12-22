@@ -1,5 +1,5 @@
 {
- "version": "0.110.18",
- "built": "2026-12-21T23:59:56.057Z",
- "notes": "Full Race HD: fixes missing scenery on Water and a top-left corner patch on Heaven; all 13 maps checked against the originals"
+ "version": "0.110.19",
+ "built": "2026-12-22T00:06:42.816Z",
+ "notes": "Chat Room: clear working line with timer and current step, Install now button while replies run, shell commands no longer left in the background"
 }

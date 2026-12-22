@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.18",
-    "notes":  "Full Race HD: fixes missing scenery on Water and a top-left corner patch on Heaven; all 13 maps checked against the originals",
-    "pub_date":  "2026-12-21T23:57:45Z",
-    "url":  "files/Hub-0.110.18.apk"
+    "version":  "0.110.19",
+    "notes":  "Chat Room: clear working line with timer and current step, Install now button while replies run, shell commands no longer left in the background",
+    "pub_date":  "2026-12-21T23:58:59Z",
+    "url":  "files/Hub-0.110.19.apk"
 }
