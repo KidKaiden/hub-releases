@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.21",
-    "notes":  "Chat Room: update the app while Sam and Jean are working; they pause and carry on by themselves after the restart",
-    "pub_date":  "2026-12-22T00:15:03Z",
+    "version":  "0.110.22",
+    "notes":  "Finance opens like the other apps: one page fade, no cards fading in one by one, and the chart under them is drawn after the page shows.",
+    "pub_date":  "2026-12-22T00:33:29Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkE1QXY5bTF5TGhmRnBTTUlBT1BEa2dYTDE1OS9Pa1Y2R2VsRFNzUU9lOEJLQ3JDdHpNc1VibHJ6QVQza0UrRi9KTkoya2Nvc3d5TlVvN1h5SzZxNEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODk4NjY2CWZpbGU6SHViXzAuMTEwLjIxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4yMQpqREdLNitOWUYxZWNRK3Fwa1NwT3crVU9LQ3hqOFZYWmlOZGdrZGFpczhGTDRvSEZBdE9tNTFFNEU3UUd6ZGZNWXgvZEtwU3JlemdFMnd3dkd5eDlDdz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.21_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WlBVcE1xRDdYNnlIU0s3SExEa24vL3E1ZE5FV1hVeFdRM1Nkd3l3VFdlRGxZTDFwaU5ZT0xQc21EVFlkUFBWY3BJYWRKVU5zVTQzT2l3TlE4ZzdoQ2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODk5NzUzCWZpbGU6SHViXzAuMTEwLjIyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4yMgpzMWZMK09uYmU4TGczVUVTQStyNTViZlQyc2VUVUlmaGtZQjNwZWpUWmUyMGRQbjRPaGp6dndyZWZ4dzlFVjdZbnFVT2o4TFJvRlN1dWdFMkxsYnhCdz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.22_x64-setup.exe"
                                          }
                   }
 }

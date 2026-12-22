@@ -1,5 +1,5 @@
 {
- "version": "0.110.21",
- "built": "2026-12-22T00:17:48.157Z",
- "notes": "Chat Room: update the app while Sam and Jean are working; they pause and carry on by themselves after the restart"
+ "version": "0.110.22",
+ "built": "2026-12-22T00:35:55.609Z",
+ "notes": "Finance opens like the other apps: one page fade, no cards fading in one by one, and the chart under them is drawn after the page shows."
 }
