@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.27",
-    "notes":  "Full Race HD trails: dark parts of trails (smoke, ghost arrows, cooled embers) darken the road like the original",
-    "pub_date":  "2026-12-22T21:36:19Z",
+    "version":  "1.0.28",
+    "notes":  "Chat Room: Open on your phone on the download page and in Hub \u003e AI \u003e Chat Room, with a home-screen install on Android and iPhone",
+    "pub_date":  "2026-12-22T23:22:54Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkVSeW1pY25rdDVjR3Y5TU5FcFU4Z0tLRENNZzE3MlozMEswc2MwWHF3YXlwMnZ3bjFjeU5QeGFKVjhqSVMrbXUyeGNQblkzRVBJc3JVZEt1OTE5WXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTc1Mzc5CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4yNwo4c3F4Z2gwTmlqckZaSksyS29UVmprU0ZHVmVhUnBCaFVnMVkwanVpd0dSa3U5V1o5RTFVUnNENTU0eEpkR1JkNDFWaWVCb2RIM1dDSlZ2a3I3TWlEdz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.27_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkdSUjdhUEx0RnZHdVppbHlXMzVyVHpDMGdMbzZBOXk4TTcvSDNabU9vTEc4RitNRjJEZ0lWVVlYMHpUeDl4MWd0c3NKUEloOWphRGRJK1hMZGdCYndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTgxNzc0CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4yOApsS0xJLzI3Sk4wRDUyK0kyZWNhODhPTGFPWXlld1VBbVcyeVpyKzFCZHAwSWdtUGFyTWVWc3AxU1JzMEFrbmFqUWFCRE54aWc5c2tjbG9YL3Mwc1BEdz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.28_x64-setup.exe"
                                          }
                   }
 }
