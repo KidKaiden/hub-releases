@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.35",
-    "notes":  "Chat Room: files written outside the shared folder now show and preview",
-    "pub_date":  "2026-12-22T19:50:55Z",
+    "version":  "0.110.36",
+    "notes":  "Full Race HD: finer-pixel trail experiment taken out",
+    "pub_date":  "2026-12-22T20:08:26Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkNDdE8xRVZOQnRLVU10M21Sc0JDdnhRak1kdElIbW8wTG1oYmxOMnBBaHJKR1JzV25zdVNzdS9GQVN2dTRYQ0N1NjNOdnlCd2NHK3N3di9mNit4b2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY5MTc0CWZpbGU6SHViXzAuMTEwLjM1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4zNQorZVg4bnJBV2lZTHB6R3NGL1doR0RjVG9maWwxTHcwQ1hQRi95VGVnTnVlcDhGUHZTVGRpQXhLa0hsRzkrR2RvS2V3MEhralkvMTU2dDBSZDVSNGdEZz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.35_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WklCQ25qUXUrYkRVMm9IaS9QRFFBdEF5bGFpcTMwUloxUjZtbUZLSzUzSGNKOWdpbWpvZlRUd0l5a2RXVG04cHlxRU01TFhyMlYwb1pVK084QkxNVGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTcwMjI0CWZpbGU6SHViXzAuMTEwLjM2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4zNgo1ODdiNEJGQ3gwZjhTRER5N1J2QThNMG0xRzFGTE4yVE1yTjZmL1lpYjVoWktEZHRvM2RraXU2OUVuZkJiNWFJQ1hvcC91UXlUK0Zhb3IvM2FvcEVBQT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.36_x64-setup.exe"
                                          }
                   }
 }
