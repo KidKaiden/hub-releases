@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.30",
-    "notes":  "Chat Room: live messages, lead, edit in place, waiting tray, pause/resume, undo, notes, fit preview that follows each chat, phone and Chromebook support for all of it",
-    "pub_date":  "2026-12-22T19:00:11Z",
+    "version":  "0.110.31",
+    "notes":  "Full Race HD: solid trails and sprites drawn on the graphics card",
+    "pub_date":  "2026-12-22T19:09:37Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WktEUHhNeE96ZEtUR0xBZ05KSHA1eU84Y2dqOGdKYjFid25HbS9BQ3A1bEI0R3NLQVUrV2pWWFk2Rlc5ZHFQK2RpTTlKVFVGVlpLbE1CbUhjTXh6S2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY2MTQ3CWZpbGU6SHViXzAuMTEwLjMwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4zMApnY0JqL2k0Q0hpN3NDcnpBWXNvaWsrb1NIaTNUbXlsNkM4RExnVlVkWE8rT1Vacnk3QkVJc2U1RzdLTitVaVdFc2Z0UkNQbTZXMjNaekkvZ3lXY21DUT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.30_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wks2ZEM3Q011bTZON1NVSTVERjdUZkF2bWhDS2ZkM2p3WmJrY1hmYldIUk4xbW12Q3JhQ0tZNHdvR214OWNlZGxKNndnRVJ1Z1AxelpuTGhWOXZ1SWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY2NzA4CWZpbGU6SHViXzAuMTEwLjMxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4zMQpvZE1mZWlvSnBTNm9zWGZOZWx4blNLL0RUTTYvVzRqSVY1Wmh3eThpM0tSaWVKdkVVelFvZmlsYUprbkt2aVdHSmN2c3o3UlA2cmFKMVJzaEtNd29Bdz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.31_x64-setup.exe"
                                          }
                   }
 }

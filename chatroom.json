@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.21",
-    "notes":  "Chat Room: dragging the preview all the way left no longer squeezes the chat column; narrow layout; markdown preview readable in dark theme",
-    "pub_date":  "2026-12-22T15:35:47Z",
+    "version":  "1.0.22",
+    "notes":  "Full Race HD: solid trails and sprites drawn on the graphics card",
+    "pub_date":  "2026-12-22T19:14:48Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk1zZGRmVU5RWDRiU0hqa3lydDJMbmpTVTRsTEVTaURHL2pqRDRvZ0dRTnNqQ20zWTZCMHVOMWJyeTF2a3VRUUxHR3o5RWNPTWFhWWE5dTlUWE0zUEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTUzNzQ3CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4yMQpyQWxwYVdxY1NHS0dmR0Z5K0ZGL1FPTlMyK3dmZDdFdjY1UjFYOFRIVzgyRm0ybFBJL2R3VHlCdDFUbE9lWGdwdjN6SGNaQldDQy92alB1aW1kMEdEQT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.21_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkpyR3VaejdvRHRVYWhlb0ErV2VGQjEyRXg5R3ZLVFVuU3VZcmRFNTBuaTIrMVdhRklRMHlWcUozcGFpQTVTcXNBUEJSOGVZZjhoWTZ5Y25CdzNUQ2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY2ODg4CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4yMgptbnhDT0ZwSmVLVHlxSVlEaXRvSnZRVWZiVXlHbW4ya0pqYXpaaG5FV2NHbG92Ull6U1AzOVo5RUhLSGkwWDd6a2NraEZsWlVuOFlrc2dna1NERzZEQT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.22_x64-setup.exe"
                                          }
                   }
 }
