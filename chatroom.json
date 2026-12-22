@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.23",
-    "notes":  "Chat Room: files a step makes show as their own name (picture for images) on the line and on the folded Worked line; click opens the preview",
-    "pub_date":  "2026-12-22T19:20:37Z",
+    "version":  "1.0.24",
+    "notes":  "Full Race HD: pixel-art trails with finer detail, soft version removed",
+    "pub_date":  "2026-12-22T19:48:48Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkZ6aEtURndHbVpxeE5pUWIxYmt3NnRvRWcyWDcvR0pud2VZUXFvUHNBWmR6VUE5Tmd3RGlTc0pya1FURXBQdEx2NXN3cTljOXVqUERtbVhXVzBjRndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY3MjM3CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4yMworOEw0TUs5akhWR0J0UkwzRC9RSGg0UDlEeHMxV2ZlVHFRZndhc0srSEo1LzNKQWhnckQrYU9vdTNjR2NIU3FLMEhXanFEb3R1MlB6N0E1d29la2xCUT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.23_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkxDN240RFJqRHdzRHZuaktVdnptcDhtUVhzNjl2b3lidzhFYnJnMzFvRXY3VngwUVQxM2Q1ZlEraFJsYlJCTU81dUFjMzJZUi90bGpmbVhIMFVwaVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY4OTI4CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4yNAo0MXRwVmxjYXloNEFmQjNuRGo0bDcyQng2TU5ISHFvblNLQmM2TlVOYUttbEhwTDY4NFRnbmFxUEl3VU40S1kyRmVSc3NCUllSYlk4aXcrTS9QWkxEUT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.24_x64-setup.exe"
                                          }
                   }
 }

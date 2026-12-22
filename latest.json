@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.33",
-    "notes":  "Full Race HD: sparks and trails drawn in HD",
-    "pub_date":  "2026-12-22T19:29:16Z",
+    "version":  "0.110.34",
+    "notes":  "Full Race HD: pixel-art trails with finer detail, soft version removed",
+    "pub_date":  "2026-12-22T19:43:54Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkVBazlZVlQwSjRhQ29TcHBQSFRzVnBReVdPV2xJRjVKbE5LNHc1QWNPZmJucWFmM3VsZmY3aEFHT1lzOUVCRnBnQVp0UldEVHoxM3gzbVpkS3dZYXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY3ODc3CWZpbGU6SHViXzAuMTEwLjMzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4zMwpGOFUvZHFFRkZsVEZDazUvcEphNE5kd0Z3c0VzcTNGUWZSTktRYmNpM0JsaGp0SE0yY2UvZlAvWVZDMm1JY3gzWXlIYThvWVdPUFdPRERHWjNpMGRBQT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.33_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkQyQ1BjbjNGN0VmR2dLK0EyWlVJTTRkbm1oTDhKVEw0c2E1aC8wQ1k2dllzZnh0bWJNYWp5M2plZTdCcWQxTnA5aUNSczVSekZ3b2sxSlEyV01sdkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY4NzU3CWZpbGU6SHViXzAuMTEwLjM0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4zNAorOXV1Zzlva0cxRG00Q3ZSc1dhcXBibXFxOEtibm5YNitjLzFKQlFUNTZMakNKMzFPTnRKNnBaR1AwaUR5R2FUR2Q3dW5BaElZRElDQ2VrWTU3SnJDdz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.34_x64-setup.exe"
                                          }
                   }
 }
