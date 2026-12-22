@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.20",
-    "notes":  "Finance: Home no longer shows the Bills calendar block, and Banking, Tracking and Savings line up at the same height. Settings fills wide PC screens in balanced columns.",
-    "pub_date":  "2026-12-22T00:05:44Z",
+    "version":  "0.110.21",
+    "notes":  "Chat Room: update the app while Sam and Jean are working; they pause and carry on by themselves after the restart",
+    "pub_date":  "2026-12-22T00:15:03Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkY5ZWg0WGIxUUwzbm1MckdMcG5FWTdLUERWWTY5cDZRcmFzTUNidEhmU0ZQUjlubElYWVMxRjM0cFYyc1BOSnVoNFNCR3IvNi9WQ1ZsTUpTK0RweGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODk4MzQ0CWZpbGU6SHViXzAuMTEwLjIwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4yMAoyN1pNNzRyZ3FFRXkyRlo3T01VUTlZelNhcmgwNmhNemNEclV1UzRiZllPMHRJV0tuNjhhWFQxZTZ4MnFnY1lRUjRXTzdvRkZOOFBtN2FNQWxhdEdDdz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.20_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkE1QXY5bTF5TGhmRnBTTUlBT1BEa2dYTDE1OS9Pa1Y2R2VsRFNzUU9lOEJLQ3JDdHpNc1VibHJ6QVQza0UrRi9KTkoya2Nvc3d5TlVvN1h5SzZxNEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODk4NjY2CWZpbGU6SHViXzAuMTEwLjIxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC4yMQpqREdLNitOWUYxZWNRK3Fwa1NwT3crVU9LQ3hqOFZYWmlOZGdrZGFpczhGTDRvSEZBdE9tNTFFNEU3UUd6ZGZNWXgvZEtwU3JlemdFMnd3dkd5eDlDdz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.21_x64-setup.exe"
                                          }
                   }
 }

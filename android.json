@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.20",
-    "notes":  "Finance: Home no longer shows the Bills calendar block, and Banking, Tracking and Savings line up at the same height. Settings fills wide PC screens in balanced columns.",
-    "pub_date":  "2026-12-22T00:05:44Z",
-    "url":  "files/Hub-0.110.20.apk"
+    "version":  "0.110.21",
+    "notes":  "Chat Room: update the app while Sam and Jean are working; they pause and carry on by themselves after the restart",
+    "pub_date":  "2026-12-22T00:15:03Z",
+    "url":  "files/Hub-0.110.21.apk"
 }
