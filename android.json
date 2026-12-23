@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.51",
-    "notes":  "New: The Chat Room Android app now updates itself from the Hub, like the PC one. Install this version once by hand; after that new versions arrive on their own.",
-    "pub_date":  "2026-12-23T03:37:15Z",
-    "url":  "files/Hub-0.110.51.apk"
+    "version":  "0.110.52",
+    "notes":  "Chat Room PC: clear message when dictation does not start; Notes: 0.110.51",
+    "pub_date":  "2026-12-23T03:50:16Z",
+    "url":  "files/Hub-0.110.52.apk"
 }

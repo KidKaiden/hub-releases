@@ -1,5 +1,5 @@
 {
- "version": "0.110.51",
- "built": "2026-12-23T03:39:11.743Z",
- "notes": "New: The Chat Room Android app now updates itself from the Hub, like the PC one. Install this version once by hand; after that new versions arrive on their own."
+ "version": "0.110.52",
+ "built": "2026-12-23T03:52:14.715Z",
+ "notes": "Chat Room PC: clear message when dictation does not start; Notes: 0.110.51"
 }
