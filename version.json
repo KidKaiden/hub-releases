@@ -1,5 +1,5 @@
 {
- "version": "0.110.49",
- "built": "2026-12-23T02:58:41.627Z",
- "notes": "New: World Link: a steady 60 pictures a second (it was 58 with small stalls), a sharper picture on moving video, and a new Settings choice, Maximum quality on mobile data: Normal about 3.6 GB an hour, High about 5 (the default), Max about 6.4. On a weak signal it drops one step at a time by itself.; Chat Room: the download page now has an Open on your phone button with the steps to add it to the Home screen, and the Hub's Chat Room page has a Phone button."
+ "version": "0.110.50",
+ "built": "2026-12-23T03:27:53.173Z",
+ "notes": "Changelog: Chat Room phone fixes; Chat Room phone: the message box gets the full width; Chat Room Android app: the keyboard no longer hides the message box; Chat Room phone: settings, Tasks, Notes and models reachable again"
 }

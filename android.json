@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.49",
-    "notes":  "New: World Link: a steady 60 pictures a second (it was 58 with small stalls), a sharper picture on moving video, and a new Settings choice, Maximum quality on mobile data: Normal about 3.6 GB an hour, High about 5 (the default), Max about 6.4. On a weak signal it drops one step at a time by itself.; Chat Room: the download page now has an Open on your phone button with the steps to add it to the Home screen, and the Hub\u0027s Chat Room page has a Phone button.",
-    "pub_date":  "2026-12-23T02:56:43Z",
-    "url":  "files/Hub-0.110.49.apk"
+    "version":  "0.110.50",
+    "notes":  "Changelog: Chat Room phone fixes; Chat Room phone: the message box gets the full width; Chat Room Android app: the keyboard no longer hides the message box; Chat Room phone: settings, Tasks, Notes and models reachable again",
+    "pub_date":  "2026-12-23T03:25:54Z",
+    "url":  "files/Hub-0.110.50.apk"
 }
