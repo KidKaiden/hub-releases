@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.43",
-    "notes":  "Claude Chat Room now has a real Android app: download it from the Chat Room page, open it from Hub \u003e AI \u003e Chat Room, it remembers your Hub and opens full screen.",
-    "pub_date":  "2026-12-23T00:23:22Z",
-    "url":  "files/Hub-0.110.43.apk"
+    "version":  "0.110.44",
+    "notes":  "YouTube: a video whose upload window closed after Publish now counts as sent when Studio changes its wording, so Retry no longer posts it twice",
+    "pub_date":  "2026-12-23T00:31:56Z",
+    "url":  "files/Hub-0.110.44.apk"
 }

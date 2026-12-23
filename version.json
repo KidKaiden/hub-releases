@@ -1,5 +1,5 @@
 {
- "version": "0.110.43",
- "built": "2026-12-23T00:25:16.136Z",
- "notes": "Claude Chat Room now has a real Android app: download it from the Chat Room page, open it from Hub > AI > Chat Room, it remembers your Hub and opens full screen."
+ "version": "0.110.44",
+ "built": "2026-12-23T00:33:53.777Z",
+ "notes": "YouTube: a video whose upload window closed after Publish now counts as sent when Studio changes its wording, so Retry no longer posts it twice"
 }
