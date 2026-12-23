@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.58",
-    "notes":  "Full Race HD: the Singularity trail now bends pads and gates like the original",
-    "pub_date":  "2026-12-23T06:18:04Z",
+    "version":  "0.110.59",
+    "notes":  "Notes: 0.110.58",
+    "pub_date":  "2026-12-23T06:21:24Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkJaNFNCdFBVamRsTS9hTWZCL0x2NGh4eWpZS0RFUVNQR1NBNWpackkvSklKYURUOUhITEZreXFJRHB0aHVaSTJoaW05aWFjSENzUlVGRmZIZ093OUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA2Nzk5CWZpbGU6SHViXzAuMTEwLjU4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC41OApTV2xVR3VLUlpuQWZIYWIzTC9LSVNGa3BOYzJza0RaL2hlckVqaTZiSmFBWWlxcjlOZ1JFc3BDOGNiOWdCSVg3ay9ObTg5S08vMEpLTmFIWUtneWpCQT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.58_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkJlVHJiaFQ4d0FGbGVqU1BENGxJdTQ0YU9CbTE3cE9yRzJmaU5Zem8xL3JBemFuVkdOYXlZR0JSVG1TL3ZFZFV0SWpWTFBmZWpTTDlFS2VWYkhoWkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA3MTA2CWZpbGU6SHViXzAuMTEwLjU5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC41OQpPRXJXc0hMMWxkZHNtc1FQYitmbkJZMGtydmNJWDdEdGN3MlhxYnRYRXR6ZWREbXZILzdDdU9tMDNMbkhmRG5UMWRVSWwwZWcwcTNZNk1NRGlEdlNCQT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.59_x64-setup.exe"
                                          }
                   }
 }
