@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.60",
-    "notes":  "Chat Room: phone Preview panel, settings fixes, clipping fixes, real account names",
-    "pub_date":  "2026-12-23T06:32:12Z",
+    "version":  "0.110.61",
+    "notes":  "Chat Room phone: never show a stale page (cache-busted launcher, WebView cache cleared on start)",
+    "pub_date":  "2026-12-23T06:48:49Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk5MTHNEc0Y3eXRpVDQreFY5Q0tlZWx5MkMrSGdVTHErVzJsbitmd1NmVXlIcHo4bFVOaXVuZlFLbUY1K1MwZmhXZ3pGTlJMTHgyNG42enNsWkt2RlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA3NjQzCWZpbGU6SHViXzAuMTEwLjYwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC42MApSdjZLSThQTUpQRkx4Q2VIWlFPekhTSC8wa2xxcCtKKzF2eWNvUFFRQXJQNjdISGF2MWNGVGV0ZWdpNEw0cHA4N0gwWVhSYkd2M0cyWkU5eFdOTmxEdz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.60_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkJkcjFIZkUwakFFdElMc05uUFIrWXdxNmIvM2JidkxYa2dQb1lrNnVhQ01BMUs2aGJtQVZDSDN6Z3c4SnlNNmV3aWFUdVZDZHQ2Y0FER2d6MGtyNVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA4NjQwCWZpbGU6SHViXzAuMTEwLjYxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC42MQpva0F5Z21laDlOTHl6ejVkMWFsUG11MjQ5WXFrZFMwUjA4b0lyQmd0b0owRXUyRG5YNlRSd0NrbU8zUGhYbG1XZDFQdFlFM2cxUWpIWjlIdmNMekpEdz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.61_x64-setup.exe"
                                          }
                   }
 }
