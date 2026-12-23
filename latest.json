@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.47",
-    "notes":  "Chat Room Android app: the sign-in box fits the screen, the keyboard no longer squashes the chat, and the microphone button now dictates (the app asks for the microphone the first time).",
-    "pub_date":  "2026-12-23T01:21:37Z",
+    "version":  "0.110.48",
+    "notes":  "Chat Room: settings hints now say this device instead of this PC, so they read right on the phone.",
+    "pub_date":  "2026-12-23T01:43:28Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkxpbUY2dmRHTG5SV1ZTbEI4aW9WVWtVUzNKZHcvWDJlcHoyUFhSNW9vWUZEeGxVcjRROTkrN2I5LzdoSi9CQXE5S3ZBUkh2dHdSZm5na2R6Qi9NeVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg5MDEwCWZpbGU6SHViXzAuMTEwLjQ3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC40NwpyWk9ibzVtbzh4YXF3OE5OL2QyUUNPc2JlTnNFdlhsS2NsUHpCWmVEbG52Y0g1WVk4ZW1yYlZxMlNycjJ0bzBDeEhpMHJwOFpCTEdYM1d2VnNtTWJCdz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.47_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wkt6VGlMMzQzYlVTeUI1N2x5bkxrUlNNY0xYcVhzb1ZvM1VRNUh0akRmV3B3UUdIeGNYei9QU2NFR0NEbmR6Q2JIbHJNdmNZR3V2STRSZFl1Yzg0VmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTkwNDIyCWZpbGU6SHViXzAuMTEwLjQ4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC40OApwaVNGdVAvSldDelhOeklsakk4a0JOMmVsaUZXT0tqa2U4aTZrdlFUYk9Na1FrWHZSZmMzWTkxWk42Yit0VUNaOHdUN01LQ3A5MkpsSjlUV0o5UmREQT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.48_x64-setup.exe"
                                          }
                   }
 }

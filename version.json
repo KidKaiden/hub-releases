@@ -1,5 +1,5 @@
 {
- "version": "0.110.47",
- "built": "2026-12-23T01:23:31.887Z",
- "notes": "Chat Room Android app: the sign-in box fits the screen, the keyboard no longer squashes the chat, and the microphone button now dictates (the app asks for the microphone the first time)."
+ "version": "0.110.48",
+ "built": "2026-12-23T01:47:06.517Z",
+ "notes": "Chat Room: settings hints now say this device instead of this PC, so they read right on the phone."
 }

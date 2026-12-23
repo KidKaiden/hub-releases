@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.47",
-    "notes":  "Chat Room Android app: the sign-in box fits the screen, the keyboard no longer squashes the chat, and the microphone button now dictates (the app asks for the microphone the first time).",
-    "pub_date":  "2026-12-23T01:21:37Z",
-    "url":  "files/Hub-0.110.47.apk"
+    "version":  "0.110.48",
+    "notes":  "Chat Room: settings hints now say this device instead of this PC, so they read right on the phone.",
+    "pub_date":  "2026-12-23T01:43:28Z",
+    "url":  "files/Hub-0.110.48.apk"
 }
