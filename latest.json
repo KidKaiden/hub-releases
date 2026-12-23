@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.54",
-    "notes":  "",
-    "pub_date":  "2026-12-23T04:31:34Z",
+    "version":  "0.110.55",
+    "notes":  "Chat Room: phone Check now updates the phone app; Chromebook option on the download page",
+    "pub_date":  "2026-12-23T05:18:27Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wkt2VlFlRGFiRERJZjJ0TlpmU3c1eThUU3RFcFRabXNJRTM2MVMwOHZMODNqcC9TVnBVM2xDMTh6bHE3Sm5ldHJiSEJxVzBnd1FjdDhlS3N5ZHl2L0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDAwNzUwCWZpbGU6SHViXzAuMTEwLjU0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC41NApmRXJ6NmhYb01zVGE5WGNQV0xza0RaUFRIQzBBMWFXa0FzYU5KSXlNQWE3YmtJY2UwNWRVOVpwUVhCMFM0UFhoR1pybDZyMmJoTHNEeVdibEpzYWRCdz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.54_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkVHeUVpRjZmb2tGRkhWNWFuMnpYVGlkb3BWTXc4aUYwdWcwRjZ0Rk1rYXMvWU1BYnZycFJ5Vm45WlpobG9DYlJGTHgzcTZsZndZN0d1Z1BqNDdpb1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDAzMjU0CWZpbGU6SHViXzAuMTEwLjU1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC41NQpjK2RrbEdQYXVvR0lWOElvd1V3VWVRTHJZbmxVeVFKUXl3ZFpJOEIwYnUwZStUbDdBRGlvcGFlMFdYZlg4MEs3K3lKR2pPNGt0TmFCbXJtNzU1YnhDQT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.55_x64-setup.exe"
                                          }
                   }
 }

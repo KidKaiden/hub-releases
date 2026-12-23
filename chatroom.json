@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.37",
-    "notes":  "",
-    "pub_date":  "2026-12-23T04:41:49Z",
+    "version":  "1.0.38",
+    "notes":  "Chat Room: phone Check now updates the phone app; Chromebook option on the download page",
+    "pub_date":  "2026-12-23T05:24:02Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wkd6Mzk3UCthMUw1R0o1SFFYRjNoMEdzT2VmQjBQQ3QrMTZKWmV6TG90U04reEU3bG0reHRwMGtydDFJWlp4bUp5MVNpTEJoU2cvby9XZFpOeGFHNmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDAwOTA5CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMzdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4zNwpnR1d4eStVSXFwenEzODBqbzVYNExjUDdvMENycnh0d0MrVTI3TXpSdCtOTGpxd1ZFbHBCV2o4eWlhQnFzVEI2SXpJbkZpQ3NqSm5xQW1NYmJyR2FCUT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.37_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkppamZaQjZqbmliQktKMEUvdUxJQi8vODZCRUN4VGtuOWtYdFpkU1FycnFBc0RJa3lFWWlueVo5aVdIMFlKWlJrUE1XOENSY1ZJY3kwdmVQaUZlcWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDAzNDQyCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMzhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4zOApDSGZpdnpkMDJwOFlpQzdRaS9MR05HZ041NFFZSWl3TUM1dGltUjl4RnJnNEp5U0F6d29oNVFHaEpobi9Gc2hHSk9qR013WDV6TTVXcjJ3NFNrOFFBQT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.38_x64-setup.exe"
                                          }
                   }
 }
