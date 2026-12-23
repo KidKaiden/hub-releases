@@ -1,5 +1,5 @@
 {
- "version": "0.110.56",
- "built": "2026-12-23T05:46:13.629Z",
- "notes": "Chat Room Android app: keep the page above the keyboard by watching it while a text box has focus"
+ "version": "0.110.57",
+ "built": "2026-12-23T06:04:16.832Z",
+ "notes": "Chat Room Android app: claudechatroom://update checks for and installs a newer app"
 }

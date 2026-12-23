@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.56",
-    "notes":  "Chat Room Android app: keep the page above the keyboard by watching it while a text box has focus",
-    "pub_date":  "2026-12-23T05:44:18Z",
-    "url":  "files/Hub-0.110.56.apk"
+    "version":  "0.110.57",
+    "notes":  "Chat Room Android app: claudechatroom://update checks for and installs a newer app",
+    "pub_date":  "2026-12-23T06:02:20Z",
+    "url":  "files/Hub-0.110.57.apk"
 }
