@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.44",
-    "notes":  "YouTube: a video whose upload window closed after Publish now counts as sent when Studio changes its wording, so Retry no longer posts it twice",
-    "pub_date":  "2026-12-23T00:31:56Z",
+    "version":  "0.110.45",
+    "notes":  "Simulator Accounts: a plus under each platform adds an account, and add, rename and remove now work on the phone too",
+    "pub_date":  "2026-12-23T00:54:06Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wkxhb2VSZ3Y1Yjhvcm91cE1rYVhNUzB6d2E2RzRUdUZsZDJ5akVYVjM4cHY1QS9zM3NERUI5ci8rT2ZSeVFHZmZZZ0tndCtsRStNMEtPRkp0NGZ3WWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg2MDMxCWZpbGU6SHViXzAuMTEwLjQ0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC40NApnYnFBeXlvMXNPVDZCbDBnU1Y4cUlwTmUrV2h2cU9DU0tvRDljNTlvTDJrQkFxV1Nod0w1MGVzd0syUzBBV0hEczBBa2RMWTVHVlJROUxHNzlSNXlBUT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.44_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WlBoWktab0VEVHhJQjFwM0dFb0dWczQ0cDZOWVBEeFRtSmh6Z2pqRGlCUW5RTEdIaWE5eXVERGhYcklqTWphTTk5ZDl0Rk8rVldxVzFqRlpGTmxMZmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg3MzYxCWZpbGU6SHViXzAuMTEwLjQ1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC40NQozTEd1Q1o1OWlYMG1lc3RSQXE4TTVmTHpJNTBsaFRTdUFWcDNOOVZtUUdXcjlKdzlLLzhtaUlCZ0NIMnpibGdweVJXelQyVzByVldRTkhsNmx4bmVCQT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.45_x64-setup.exe"
                                          }
                   }
 }

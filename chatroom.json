@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.29",
-    "notes":  "Claude Chat Room now has a real Android app: download it from the Chat Room page, open it from Hub \u003e AI \u003e Chat Room, it remembers your Hub and opens full screen.",
-    "pub_date":  "2026-12-23T00:27:50Z",
+    "version":  "1.0.30",
+    "notes":  "Simulator Accounts: a plus under each platform adds an account, and add, rename and remove now work on the phone too",
+    "pub_date":  "2026-12-23T00:58:37Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk90bGRxL1pybFN2RWgzTzNQQmU4SENIaThBbUlpdDR2T21PUjVxUXdBRXVRQUJDVjF5NE9yNWxSYmpqS01ranp2NFhNWERrYmRaMnNLOHFROFNSdkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg1NjcwCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4yOQpRWTlLZTV5UXFNSGZNSVBMRVVQZlMrcTMwajd2ZFF0WFFuS0NwdlZ3ZFlzeGtnT1hvUnhhRGVHdWYycFVYY1JlOWx3Y2FjK1pwMFArSG9vTTI2RXJCdz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.29_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk1PRkc1Tm90c1VkTW9uTkhmNFdFTEMrb2ZkOHgxK2d2aGRTOEQ0eWMrQlR2NTJiWm1vMkdoVzQ1NlVMTlZpY1VGaWpJcjlBdWl4RitOVWdvcUl1UUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg3NTE3CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMzBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4zMAp6TitOdHhiUkZBSXBqclZUMml0YXlvVHBtbk4yMmpaaldCNE5Uem5CNWdUVE1XOW5sSndIekxhanBGV05BOE1POExXREhIenJ5TWJFMHQ4bEY1WGVDQT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.30_x64-setup.exe"
                                          }
                   }
 }

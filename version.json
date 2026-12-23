@@ -1,5 +1,5 @@
 {
- "version": "0.110.44",
- "built": "2026-12-23T00:33:53.777Z",
- "notes": "YouTube: a video whose upload window closed after Publish now counts as sent when Studio changes its wording, so Retry no longer posts it twice"
+ "version": "0.110.45",
+ "built": "2026-12-23T00:56:02.903Z",
+ "notes": "Simulator Accounts: a plus under each platform adds an account, and add, rename and remove now work on the phone too"
 }
