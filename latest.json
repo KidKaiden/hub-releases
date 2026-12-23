@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.42",
-    "notes":  "Business: the price you type for a sale is no longer swapped for the item usual price when data updates",
-    "pub_date":  "2026-12-22T23:42:23Z",
+    "version":  "0.110.43",
+    "notes":  "Claude Chat Room now has a real Android app: download it from the Chat Room page, open it from Hub \u003e AI \u003e Chat Room, it remembers your Hub and opens full screen.",
+    "pub_date":  "2026-12-23T00:23:22Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkdsZVVOSGVEL1UxVjE5elluWTh3N3J5NCtLMDFXZXd5c3l3QjdxNkJ6MmYwUmlVMUhBWHFMdisrWlQ1NiswUzd1TzUrTzdYSXhnM0RCTHFoY3grdUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTgzMDU1CWZpbGU6SHViXzAuMTEwLjQyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC40Mgp6bGZGanBjNkRueEFub1NJemVnZXlmaTBmUHpEQkFUSzZtZDdIMm8vYnJ1TlBEdTQ1NFg2SE5vVGJ1S2RPZUJ0UWhSYTEwQ0FmNHVTZmlPMU5Sa2VEZz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.42_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WktxTUNaTWhkNFRaZnlKQ3VGNjV3VXFSMG1IUXBwQ3YrYW91MHhpcmRKemMra0Y0UUhJSlkrellxS3FxVjNCditmOGUrQ041aUN3UC92RFVRWFhscXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg1NTE0CWZpbGU6SHViXzAuMTEwLjQzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC40MwpzYys3cEJRL3lsb1ZVQm5tRllETXZmbEJQWGRZZ2tCd3dHeGxjM3BkZDdCU1hMMENkVXRvZWEvbGl4eDUrMDFRdW9WTjh6RGtDc01raDRpS01lMlRDUT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.43_x64-setup.exe"
                                          }
                   }
 }
