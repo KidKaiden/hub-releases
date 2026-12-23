@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.45",
-    "notes":  "New: Chat Room phone: any file opens now. Files stream straight from the PC as raw bytes (no more base64 pieces), text is squeezed on the way, a file you opened before comes back at once, and pictures load three at a time as you scroll. The Preview shows pages, pictures, Markdown, text and code, video, sound and PDFs; anything else gets a Save button (the Android app saves to Downloads, any size). Needs the new PC Chat Room; an older one keeps working the slow way.",
-    "pub_date":  "2026-12-23T10:42:43Z",
+    "version":  "1.0.46",
+    "notes":  "Chat Room: the two accounts share context (catch-up, recap after a lost session, handover rules, what-each-knows panel)",
+    "pub_date":  "2026-12-23T12:37:21Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk04NGhrY3UwcE16aHhtQ3poaFVMN0I5U01UYmcrMTVIOG56aVVBVUI0Rkt1M2dKOGl2ckszcms2UkcrczFqTWswMk5FbWd1VjlNc0lONkhGRlo5YXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDIyNTYzCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNDVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC40NQpxV3JlU2F4RHp3VlNJbmRrZFYzcnVkdkNKU2pYYUdpVHJGaExhUEh2TVZwN2liL1Q1NzVqK2pvYVNlN0w5c3labUJ6ekpmQ29FWUpIZUx5OEZ3TStBUT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.45_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkZnQ1dyRzViRXBnU2JJOFhadUJSbHoyVkpLTy96U3U0eWoxSDlIZmpMZy9hNTZRMHNPY1g1cDRUdERjbXF6Z01nb3BadVdteVB0YWhrd0FUNFZKU0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI5NDQxCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNDZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC40Ngo4d2gxQ2VXN1RDckpPcDJ3bmxKbnBXZzV4bnVDUDBTcDVvcDFNOWlPSnZGL2hJRUw3U2FIcDd6LzVJUmtCd2JJSWlRelJNYXlqcEV2QTdSZVloVVFDUT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.46_x64-setup.exe"
                                          }
                   }
 }
