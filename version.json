@@ -1,5 +1,5 @@
 {
- "version": "0.110.65",
- "built": "2026-12-23T12:34:43.944Z",
- "notes": "Chat Room: the two accounts share context (catch-up, recap after a lost session, handover rules, what-each-knows panel)"
+ "version": "0.110.66",
+ "built": "2026-12-23T18:05:18.605Z",
+ "notes": "Chat Room phone: opens and waits while the PC is off instead of showing No connection over the sign-in box"
 }

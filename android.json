@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.65",
-    "notes":  "Chat Room: the two accounts share context (catch-up, recap after a lost session, handover rules, what-each-knows panel)",
-    "pub_date":  "2026-12-23T12:32:46Z",
-    "url":  "files/Hub-0.110.65.apk"
+    "version":  "0.110.66",
+    "notes":  "Chat Room phone: opens and waits while the PC is off instead of showing No connection over the sign-in box",
+    "pub_date":  "2026-12-23T18:03:20Z",
+    "url":  "files/Hub-0.110.66.apk"
 }

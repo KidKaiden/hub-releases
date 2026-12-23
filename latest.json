@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.65",
-    "notes":  "Chat Room: the two accounts share context (catch-up, recap after a lost session, handover rules, what-each-knows panel)",
-    "pub_date":  "2026-12-23T12:32:46Z",
+    "version":  "0.110.66",
+    "notes":  "Chat Room phone: opens and waits while the PC is off instead of showing No connection over the sign-in box",
+    "pub_date":  "2026-12-23T18:03:20Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk83TmppaSt4LzNLQlVUUk1BWVdRa0MyUmtwNW0zb0dobnY5YnhSdTFNeHVNNUpGWDU4aEZjREQ5ejAyNTlKTG5IK25lN0FCL0tmbmVkM3d1eUc1a0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI5MjgyCWZpbGU6SHViXzAuMTEwLjY1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC42NQo0RWZjM216Wkcxa1U3MWh2TEZSWHAxcEF3emh0NUJJUk9uZlBrQXdKUjlDWHplRGh3UWsxSndFL0dhaG0wcnJycTBQYWFac3k4L3p0dy9hL0Q2aDNBUT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.65_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkV5V1hadnEwOFhBRWdYaGhLRjAvWXpXQmFBcDF3NFEyN0FlY3JBazNXSm9TY2c0M0VqY0czbExNYXNhN0drQm5MSm5yTFl3b1hFRTRldjFhcDZDQWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ5MTE3CWZpbGU6SHViXzAuMTEwLjY2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC42NgpwQU1qL08yV3hqL1BpSGZFSWlPQmZWZjIyT0dGYnByajBFUmRpQlNadk1HaDhzQ1pZcGdrSVNjVzU5akVabWVKY3JpcXpGMkFDS3FRaGZ2UXNQd0dEUT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.66_x64-setup.exe"
                                          }
                   }
 }
