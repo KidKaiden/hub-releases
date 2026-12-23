@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.45",
-    "notes":  "Simulator Accounts: a plus under each platform adds an account, and add, rename and remove now work on the phone too",
-    "pub_date":  "2026-12-23T00:54:06Z",
-    "url":  "files/Hub-0.110.45.apk"
+    "version":  "0.110.46",
+    "notes":  "Chat Room Android app: sign-in now follows a secure-only Hub to its https address and says plainly what is wrong if it cannot connect.",
+    "pub_date":  "2026-12-23T00:59:36Z",
+    "url":  "files/Hub-0.110.46.apk"
 }

@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.45",
-    "notes":  "Simulator Accounts: a plus under each platform adds an account, and add, rename and remove now work on the phone too",
-    "pub_date":  "2026-12-23T00:54:06Z",
+    "version":  "0.110.46",
+    "notes":  "Chat Room Android app: sign-in now follows a secure-only Hub to its https address and says plainly what is wrong if it cannot connect.",
+    "pub_date":  "2026-12-23T00:59:36Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WlBoWktab0VEVHhJQjFwM0dFb0dWczQ0cDZOWVBEeFRtSmh6Z2pqRGlCUW5RTEdIaWE5eXVERGhYcklqTWphTTk5ZDl0Rk8rVldxVzFqRlpGTmxMZmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg3MzYxCWZpbGU6SHViXzAuMTEwLjQ1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC40NQozTEd1Q1o1OWlYMG1lc3RSQXE4TTVmTHpJNTBsaFRTdUFWcDNOOVZtUUdXcjlKdzlLLzhtaUlCZ0NIMnpibGdweVJXelQyVzByVldRTkhsNmx4bmVCQT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.45_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WlAycGV1WXdXQjE1aURlanEzazRQcE1sc0R4enVOMGQzQnNRU0Y0bUVLZ0pKVVJHSk5XRUtBZVlmWGRVdnpTZGpaUXlGUk1mVDhCZVNFM0JSQTlqV3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg3Njg3CWZpbGU6SHViXzAuMTEwLjQ2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC40NgpaMDhXbEI0Qkc1ZkR5SUxkczg4Wk5DYWdxRU1wSVRkMHA4L1FTNHBhTHFRa3J6Nng1S0t6bzVIUEs2VGtDY2lpSkJoaWtlZU44V1VKU0hKT1ptc0ZEZz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.46_x64-setup.exe"
                                          }
                   }
 }
