@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.48",
-    "notes":  "Chat Room: settings hints now say this device instead of this PC, so they read right on the phone.",
-    "pub_date":  "2026-12-23T01:43:28Z",
+    "version":  "0.110.49",
+    "notes":  "New: World Link: a steady 60 pictures a second (it was 58 with small stalls), a sharper picture on moving video, and a new Settings choice, Maximum quality on mobile data: Normal about 3.6 GB an hour, High about 5 (the default), Max about 6.4. On a weak signal it drops one step at a time by itself.; Chat Room: the download page now has an Open on your phone button with the steps to add it to the Home screen, and the Hub\u0027s Chat Room page has a Phone button.",
+    "pub_date":  "2026-12-23T02:56:43Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wkt6VGlMMzQzYlVTeUI1N2x5bkxrUlNNY0xYcVhzb1ZvM1VRNUh0akRmV3B3UUdIeGNYei9QU2NFR0NEbmR6Q2JIbHJNdmNZR3V2STRSZFl1Yzg0VmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTkwNDIyCWZpbGU6SHViXzAuMTEwLjQ4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC40OApwaVNGdVAvSldDelhOeklsakk4a0JOMmVsaUZXT0tqa2U4aTZrdlFUYk9Na1FrWHZSZmMzWTkxWk42Yit0VUNaOHdUN01LQ3A5MkpsSjlUV0o5UmREQT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.48_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkFpbWxlbHAwK0krSHdQWU95eEtGUVdpS0pxd3VyM29FZldnMXVtK0RON3ltcFVaTEp6c091Vjk5czhkcHpxa2dtUHl1ZDRQTllpMGZUVTdTKzY2TVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTk0NzIwCWZpbGU6SHViXzAuMTEwLjQ5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC40OQpkS1F6YVV4bldXUXpkTHhTK1V3UlFWL0VuWFZkeHdtMWN3V3ZXWTZCdFhHMXBzb0FUQ25Kb0JQeXYxREQyREpTNmczKytOemVxV3pDckhZZVgzVFhCdz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.49_x64-setup.exe"
                                          }
                   }
 }
