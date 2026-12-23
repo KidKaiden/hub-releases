@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.55",
-    "notes":  "Chat Room: phone Check now updates the phone app; Chromebook option on the download page",
-    "pub_date":  "2026-12-23T05:18:27Z",
+    "version":  "0.110.56",
+    "notes":  "Chat Room Android app: keep the page above the keyboard by watching it while a text box has focus",
+    "pub_date":  "2026-12-23T05:44:18Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkVHeUVpRjZmb2tGRkhWNWFuMnpYVGlkb3BWTXc4aUYwdWcwRjZ0Rk1rYXMvWU1BYnZycFJ5Vm45WlpobG9DYlJGTHgzcTZsZndZN0d1Z1BqNDdpb1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDAzMjU0CWZpbGU6SHViXzAuMTEwLjU1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC41NQpjK2RrbEdQYXVvR0lWOElvd1V3VWVRTHJZbmxVeVFKUXl3ZFpJOEIwYnUwZStUbDdBRGlvcGFlMFdYZlg4MEs3K3lKR2pPNGt0TmFCbXJtNzU1YnhDQT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.55_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk0vZUk3RGN3UWFwSWovTEtkbVIzQmkxaWpsdHdlTktHQlFIaU9UQ1lTZEFFblY4aGpPM2RHTDluV2V3bHhYVlJ1TGZ5ZmRueGJ5NERNc2xzRUNTTUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA0NzcxCWZpbGU6SHViXzAuMTEwLjU2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC41NgozY1pTWjF5cTVld2NVWDZPUEdOdG9UdXhBTEY5dHNmZ01JcDUrY3NPNzZKRzVISjlsT25BYUM3bUNTSkVBMUtwR0JyK3hwWmx1QjlsN3V0SFFpK2lBdz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.56_x64-setup.exe"
                                          }
                   }
 }

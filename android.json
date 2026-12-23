@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.55",
-    "notes":  "Chat Room: phone Check now updates the phone app; Chromebook option on the download page",
-    "pub_date":  "2026-12-23T05:18:27Z",
-    "url":  "files/Hub-0.110.55.apk"
+    "version":  "0.110.56",
+    "notes":  "Chat Room Android app: keep the page above the keyboard by watching it while a text box has focus",
+    "pub_date":  "2026-12-23T05:44:18Z",
+    "url":  "files/Hub-0.110.56.apk"
 }
