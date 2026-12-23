@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.66",
-    "notes":  "Chat Room phone: opens and waits while the PC is off instead of showing No connection over the sign-in box",
-    "pub_date":  "2026-12-23T18:03:20Z",
+    "version":  "0.110.67",
+    "notes":  "New: Chat Room phone: it now works straight to your PC, with no Hub. On the PC: Settings \u003e Phone, straight to this PC: pick a username and password, then Turn on private address. On the phone (Tailscale on) the app opens it by itself; the Hub is only a fallback. The PC Chat Room now keeps running in the tray when you close its window (Open / Quit) and starts with Windows, so the phone works whenever the PC is on. Needs the new PC Chat Room and the new Android app.",
+    "pub_date":  "2026-12-23T18:54:37Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkV5V1hadnEwOFhBRWdYaGhLRjAvWXpXQmFBcDF3NFEyN0FlY3JBazNXSm9TY2c0M0VqY0czbExNYXNhN0drQm5MSm5yTFl3b1hFRTRldjFhcDZDQWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ5MTE3CWZpbGU6SHViXzAuMTEwLjY2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC42NgpwQU1qL08yV3hqL1BpSGZFSWlPQmZWZjIyT0dGYnByajBFUmRpQlNadk1HaDhzQ1pZcGdrSVNjVzU5akVabWVKY3JpcXpGMkFDS3FRaGZ2UXNQd0dEUT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.66_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkQvU1l5aXVPK21ScHhhdzR0TDBDTWQrRWM1elZwQ1cxRE0vclRZOXJDKzNCWGEraHpLQW05N2FGcnQxS1Q1VlBSYUpGVStRSkhXUGtKekJKWTJUWVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDUyMjQ4CWZpbGU6SHViXzAuMTEwLjY3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC42NwpyWWtmNktycHYrSm1wNjlmTUFxY2JUU001RzhjeXJVSkw2Sm9IVHlGbEVDMW1NOFhLZ3JSNjk1Wmo3MUZvWkZQL0JIUGFDbHFWY2loS3JhTWJFZHhDQT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.67_x64-setup.exe"
                                          }
                   }
 }

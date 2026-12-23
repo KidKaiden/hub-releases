@@ -1,5 +1,5 @@
 {
- "version": "0.110.66",
- "built": "2026-12-23T18:05:18.605Z",
- "notes": "Chat Room phone: opens and waits while the PC is off instead of showing No connection over the sign-in box"
+ "version": "0.110.67",
+ "built": "2026-12-23T18:57:30.664Z",
+ "notes": "New: Chat Room phone: it now works straight to your PC, with no Hub. On the PC: Settings > Phone, straight to this PC: pick a username and password, then Turn on private address. On the phone (Tailscale on) the app opens it by itself; the Hub is only a fallback. The PC Chat Room now keeps running in the tray when you close its window (Open / Quit) and starts with Windows, so the phone works whenever the PC is on. Needs the new PC Chat Room and the new Android app."
 }

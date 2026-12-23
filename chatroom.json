@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.47",
-    "notes":  "Chat Room phone: opens and waits while the PC is off instead of showing No connection over the sign-in box",
-    "pub_date":  "2026-12-23T18:07:57Z",
+    "version":  "1.0.48",
+    "notes":  "New: Chat Room phone: it now works straight to your PC, with no Hub. On the PC: Settings \u003e Phone, straight to this PC: pick a username and password, then Turn on private address. On the phone (Tailscale on) the app opens it by itself; the Hub is only a fallback. The PC Chat Room now keeps running in the tray when you close its window (Open / Quit) and starts with Windows, so the phone works whenever the PC is on. Needs the new PC Chat Room and the new Android app.",
+    "pub_date":  "2026-12-23T19:01:50Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkJxelc0VTBVaGlPSSt1Z2dUUjRpdVFKeFJEUEZ5dllpNEZ2cjAvWFZaTlZ2ckx3TmdrYURwdkJRczNmQUFEajBMNUlUbjlCK1ZsZnV1VXNDeWwrRmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ5Mjc3CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNDdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC40NwpqcElnSGxyYmtDN2hvbHFWY2hsdU83V0xBQ1JSREVCMy9GcUFVNFg0TmhCZTVLQ2tKUXFwYnQyaG4yRjRra1ZWM0laQmZlWWltV2hwZ1RtR3htSW9Cdz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.47_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkU5TXZMRjVFTnVEQkNGL1VSbyt4UENSanVzdGsrNUk5NjlrZ0JmUGJ4ZVBFdm1MaEpqT2RSM0ZGVFBBQlVwSHBQbDRjbTBlLytidWhiM01iN2ZSNlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDUyNTEwCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNDhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC40OApybmdQWEh1TEprOVBmN2N4MnMvNWZGTktzckc1Y2xCOHFzc2g5dStpQmIycHZHdUFralU3L1RNbTd0dkNzUEtFZGVsS0pTZkRsMkVCakczcEtvVmZBdz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.48_x64-setup.exe"
                                          }
                   }
 }
