@@ -1,5 +1,5 @@
 {
- "version": "0.110.62",
- "built": "2026-12-23T07:46:43.752Z",
- "notes": "Chat Room phone: say plainly when the PC Chat Room is older"
+ "version": "0.110.63",
+ "built": "2026-12-23T10:10:24.477Z",
+ "notes": "Chat Room phone: open big files in the Preview in pieces, say plainly when too big"
 }

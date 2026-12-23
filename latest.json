@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.62",
-    "notes":  "Chat Room phone: say plainly when the PC Chat Room is older",
-    "pub_date":  "2026-12-23T07:44:51Z",
+    "version":  "0.110.63",
+    "notes":  "Chat Room phone: open big files in the Preview in pieces, say plainly when too big",
+    "pub_date":  "2026-12-23T10:08:28Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkJMSkFkM0c2SDV5a1djcGF4Zno3cTlZOEs4cGlVRjNFNlhPOFhHK0FGd1dycFppamN5dnFPUGVNbklCMkVJVCt5aHlEd2ZXTy9tVGppK2k3VHlTTGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDEyMDAyCWZpbGU6SHViXzAuMTEwLjYyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC42Mgp3RDdMRU0wdFhrZEF2UysxWlFCUHFFOXpEdVJqSlREcVV3b0JQM1F6TlVnRHYvcVhTYjliYXdiYkxyaHJoWUFScUZNNzZuaEN1akNRUnV1ai80a2dBUT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.62_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk0xSjFQa2k0SlBheXlqRGR6ZVlmdVcrbkV3Z1EwSXBxTW53WkhrODN6eUQ2Q2FrY1p3SG1HRFZCYlc4aXppcTlDa1JJbmFTVGJOeFB2S3VCQjRZandnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDIwNjIyCWZpbGU6SHViXzAuMTEwLjYzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC42MwpCM0xncnJUOU55ZWcyWE5qcGpielRyU2o3NTd0OXlMbHJ0aFNmZ01VdmRydG5TMzJLYTBQdlpXd05ET1ArYjJ1dnJyR1hrWVhhUFZxUVFEbjNvSE9Ddz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.63_x64-setup.exe"
                                          }
                   }
 }

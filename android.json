@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.62",
-    "notes":  "Chat Room phone: say plainly when the PC Chat Room is older",
-    "pub_date":  "2026-12-23T07:44:51Z",
-    "url":  "files/Hub-0.110.62.apk"
+    "version":  "0.110.63",
+    "notes":  "Chat Room phone: open big files in the Preview in pieces, say plainly when too big",
+    "pub_date":  "2026-12-23T10:08:28Z",
+    "url":  "files/Hub-0.110.63.apk"
 }
