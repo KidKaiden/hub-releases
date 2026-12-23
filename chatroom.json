@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.40",
-    "notes":  "Chat Room Android app: claudechatroom://update checks for and installs a newer app",
-    "pub_date":  "2026-12-23T06:07:11Z",
+    "version":  "1.0.41",
+    "notes":  "Full Race HD: the Singularity trail now bends pads and gates like the original",
+    "pub_date":  "2026-12-23T06:22:43Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkUyVVFyZjE2alRVUkdITFMxaXBzbzJXQ210YnFUVXRPSXB2WXBoZU1TdlJ4MTJEeWVqNk9oYnN6M2tEVnVqNmVjZTNzOEhMOFYyMHQ1ZnZqY1EwV2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA2MDMxCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNDBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC40MAprRTZDa05iVG8xbjI0N1FlRWZDUzR3MTZhR2pqcmh1UG03Z0JpT1RwT1ozdmQ2SDVDbmNDZ3Y2OEVucFZ5a3FnTDdmZkNYOVlFZmMrNGQ2UlNCeXRDZz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.40_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkVJQVNyeWJQYXhaTjNZMDdUT3lKcmNnSjJNby9TdUF3M0syRmJ0Ri9LZGd4M08vdElIRWpoR04xeHhyY1ZSK1FTL2ljSXdCbCt5R2R6WjBYbDdBWUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA2OTYzCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNDFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC40MQpDbW44OEtyOURQVjlDdmFUNTRXWHdRZEhMZ2VsUTgzejg2bXhlZUtaYXV3VWdTTkw0dzMxVE9vQXB1ZWo2SmRabENpUHhKaW1EVVhLQTNKY3BQdHNCUT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.41_x64-setup.exe"
                                          }
                   }
 }
