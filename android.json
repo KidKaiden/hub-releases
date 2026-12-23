@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.63",
-    "notes":  "Chat Room phone: open big files in the Preview in pieces, say plainly when too big",
-    "pub_date":  "2026-12-23T10:08:28Z",
-    "url":  "files/Hub-0.110.63.apk"
+    "version":  "0.110.64",
+    "notes":  "New: Chat Room phone: any file opens now. Files stream straight from the PC as raw bytes (no more base64 pieces), text is squeezed on the way, a file you opened before comes back at once, and pictures load three at a time as you scroll. The Preview shows pages, pictures, Markdown, text and code, video, sound and PDFs; anything else gets a Save button (the Android app saves to Downloads, any size). Needs the new PC Chat Room; an older one keeps working the slow way.",
+    "pub_date":  "2026-12-23T10:38:07Z",
+    "url":  "files/Hub-0.110.64.apk"
 }

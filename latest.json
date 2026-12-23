@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.63",
-    "notes":  "Chat Room phone: open big files in the Preview in pieces, say plainly when too big",
-    "pub_date":  "2026-12-23T10:08:28Z",
+    "version":  "0.110.64",
+    "notes":  "New: Chat Room phone: any file opens now. Files stream straight from the PC as raw bytes (no more base64 pieces), text is squeezed on the way, a file you opened before comes back at once, and pictures load three at a time as you scroll. The Preview shows pages, pictures, Markdown, text and code, video, sound and PDFs; anything else gets a Save button (the Android app saves to Downloads, any size). Needs the new PC Chat Room; an older one keeps working the slow way.",
+    "pub_date":  "2026-12-23T10:38:07Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk0xSjFQa2k0SlBheXlqRGR6ZVlmdVcrbkV3Z1EwSXBxTW53WkhrODN6eUQ2Q2FrY1p3SG1HRFZCYlc4aXppcTlDa1JJbmFTVGJOeFB2S3VCQjRZandnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDIwNjIyCWZpbGU6SHViXzAuMTEwLjYzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC42MwpCM0xncnJUOU55ZWcyWE5qcGpielRyU2o3NTd0OXlMbHJ0aFNmZ01VdmRydG5TMzJLYTBQdlpXd05ET1ArYjJ1dnJyR1hrWVhhUFZxUVFEbjNvSE9Ddz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.63_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk1hQTZtdjV6UTYvQVp0ci9VcEpuaTNGNGcwOGhNQjhlZGJEeWhpanVTcDIyd1U2Tk9lS0ZXdmFuazFneVNZK0Ztbmp5bm5lOEJGbE1CbGdxdTVtTGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDIyNDAxCWZpbGU6SHViXzAuMTEwLjY0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC42NApCZzZRSWRmYjIydDBURHFBallNL1BXMGtjbWt5cDU5VlJ5L3F2RUhvT0RpZ0kxWlJOOFpwVTVqMlEzK3gxRW1ZcXAzeVYvYzdCTGwvdDdkN3N6MDBDdz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.64_x64-setup.exe"
                                          }
                   }
 }
