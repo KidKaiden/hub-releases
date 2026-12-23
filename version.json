@@ -1,5 +1,5 @@
 {
- "version": "0.110.61",
- "built": "2026-12-23T06:50:41.809Z",
- "notes": "Chat Room phone: never show a stale page (cache-busted launcher, WebView cache cleared on start)"
+ "version": "0.110.62",
+ "built": "2026-12-23T07:46:43.752Z",
+ "notes": "Chat Room phone: say plainly when the PC Chat Room is older"
 }

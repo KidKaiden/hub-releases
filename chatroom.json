@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.42",
-    "notes":  "Chat Room: phone Preview panel, settings fixes, clipping fixes, real account names",
-    "pub_date":  "2026-12-23T06:36:37Z",
+    "version":  "1.0.43",
+    "notes":  "Chat Room phone: say plainly when the PC Chat Room is older",
+    "pub_date":  "2026-12-23T07:49:16Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkhiNy9acWxJUnFjVDFGa2VlRzNzSmFmWm9McFdqZklXUEdjMDRnNUdZTFZKRkNKVjkrUzV3V214bk5HOWxhZzBPbXNFVTlCbWtHVWxzSDluNDlOWXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA3Nzk3CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNDJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC40MgpjTjNsQlhqd0FxMHkzWDh0eG1mbUh0SFZYRGtUTEpaVmgxNnZJVENnbU4vSUpRRFl3L0tEUXkzMzhuTlJodDlCNUpoakxkUkpYQzlyL3FsZ3RlMDRBQT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.42_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkRXRG1IaDVZWkdSZGtObkNOT1F2UEdJbXZBY21BQkc2RDJyMXhYRnVBaFpVMUdHMDFXZWVVeXBrMVdtK2xhZEdpY1BaUWYybW5ieWhvYzdMQTNHSHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDEyMTU2CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNDNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC40MwovQmtGcDFMTTBrRU5JN0RzOGJZNEw3dlZDWFVKU3BteUNqV1R3eXh5dnlHWHY1M0FXNlFLUW04MVB2RGNEMW9raVFHUHprWGsrYUpTR0pqM3RxemJBUT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.43_x64-setup.exe"
                                          }
                   }
 }
