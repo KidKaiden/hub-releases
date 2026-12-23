@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.59",
-    "notes":  "Notes: 0.110.58",
-    "pub_date":  "2026-12-23T06:21:24Z",
+    "version":  "0.110.60",
+    "notes":  "Chat Room: phone Preview panel, settings fixes, clipping fixes, real account names",
+    "pub_date":  "2026-12-23T06:32:12Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkJlVHJiaFQ4d0FGbGVqU1BENGxJdTQ0YU9CbTE3cE9yRzJmaU5Zem8xL3JBemFuVkdOYXlZR0JSVG1TL3ZFZFV0SWpWTFBmZWpTTDlFS2VWYkhoWkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA3MTA2CWZpbGU6SHViXzAuMTEwLjU5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC41OQpPRXJXc0hMMWxkZHNtc1FQYitmbkJZMGtydmNJWDdEdGN3MlhxYnRYRXR6ZWREbXZILzdDdU9tMDNMbkhmRG5UMWRVSWwwZWcwcTNZNk1NRGlEdlNCQT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.59_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk5MTHNEc0Y3eXRpVDQreFY5Q0tlZWx5MkMrSGdVTHErVzJsbitmd1NmVXlIcHo4bFVOaXVuZlFLbUY1K1MwZmhXZ3pGTlJMTHgyNG42enNsWkt2RlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA3NjQzCWZpbGU6SHViXzAuMTEwLjYwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC42MApSdjZLSThQTUpQRkx4Q2VIWlFPekhTSC8wa2xxcCtKKzF2eWNvUFFRQXJQNjdISGF2MWNGVGV0ZWdpNEw0cHA4N0gwWVhSYkd2M0cyWkU5eFdOTmxEdz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.60_x64-setup.exe"
                                          }
                   }
 }
