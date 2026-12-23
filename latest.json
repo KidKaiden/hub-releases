@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.52",
-    "notes":  "Chat Room PC: clear message when dictation does not start; Notes: 0.110.51",
-    "pub_date":  "2026-12-23T03:50:16Z",
+    "version":  "0.110.53",
+    "notes":  "Full Race HD trails: small dots stay crisp, dark cores (gravity) are solid",
+    "pub_date":  "2026-12-23T04:31:29Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkxrZFIzU0xxdVVPM2NxVy9lK0tKMHFDaUZuSm1BQTJ1eGhoT2prM0xHUTlVRENsL3IyR3hYUW5WSDJ2KzliVE5Kek8xdGtZb0g0Z05sQkU2NjY1V0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTk3OTMzCWZpbGU6SHViXzAuMTEwLjUyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC41MgpVejdSQXZJaGlScFR4WnUxYmo3bi9SWHc3dVZ0YWM3S1htWFJGN3phUWVhcktaQXkrV0J6ME5kNllNSmdmVXlNcUpBdmFIbHl2eEpJVGFBMGV5N2dCZz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.52_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkhLbzFUcys3ek1vUVBmdlNmcVkrcWNBQzRpWlFYVldwUWFlZ3VPVm03cEZyblhQYlFjakNwTFZFaHNaR2xva2Y2QTdKaEVFYTF3RkRoV20ySVBqTHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDAwNDA3CWZpbGU6SHViXzAuMTEwLjUzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC41MwpjMGJKamRlVDFqOUtjQ09IZ1dBeG5seWduWFVkekgxdllvNTIxemRMNWRoOG5kdGFxa1pzd21YZWRTV0wrZWxhSkZodFppbkN1ZjJUbVVtaGtiUzBEUT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.53_x64-setup.exe"
                                          }
                   }
 }
