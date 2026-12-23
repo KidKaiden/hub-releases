@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.50",
-    "notes":  "Changelog: Chat Room phone fixes; Chat Room phone: the message box gets the full width; Chat Room Android app: the keyboard no longer hides the message box; Chat Room phone: settings, Tasks, Notes and models reachable again",
-    "pub_date":  "2026-12-23T03:25:54Z",
-    "url":  "files/Hub-0.110.50.apk"
+    "version":  "0.110.51",
+    "notes":  "New: The Chat Room Android app now updates itself from the Hub, like the PC one. Install this version once by hand; after that new versions arrive on their own.",
+    "pub_date":  "2026-12-23T03:37:15Z",
+    "url":  "files/Hub-0.110.51.apk"
 }

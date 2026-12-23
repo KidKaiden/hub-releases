@@ -1,5 +1,5 @@
 {
- "version": "0.110.50",
- "built": "2026-12-23T03:27:53.173Z",
- "notes": "Changelog: Chat Room phone fixes; Chat Room phone: the message box gets the full width; Chat Room Android app: the keyboard no longer hides the message box; Chat Room phone: settings, Tasks, Notes and models reachable again"
+ "version": "0.110.51",
+ "built": "2026-12-23T03:39:11.743Z",
+ "notes": "New: The Chat Room Android app now updates itself from the Hub, like the PC one. Install this version once by hand; after that new versions arrive on their own."
 }

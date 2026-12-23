@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.50",
-    "notes":  "Changelog: Chat Room phone fixes; Chat Room phone: the message box gets the full width; Chat Room Android app: the keyboard no longer hides the message box; Chat Room phone: settings, Tasks, Notes and models reachable again",
-    "pub_date":  "2026-12-23T03:25:54Z",
+    "version":  "0.110.51",
+    "notes":  "New: The Chat Room Android app now updates itself from the Hub, like the PC one. Install this version once by hand; after that new versions arrive on their own.",
+    "pub_date":  "2026-12-23T03:37:15Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk92RXRLSWVBbkY5KzdMRFJoUVlPMVFlelZydGJiNyttOWNKdndPUk5FK1JOVmxxUTBZanVmb0RJMTNsNGs1b2hTcXpXVDM2WHpMMEQwK1lsVEt6QVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTk2NDcxCWZpbGU6SHViXzAuMTEwLjUwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC41MApqT3phbFhtMExpRXZMdkZUTTNoTThDMlVQUDR4RmhLaWl2OHM5UnpnU3c3bnovZHZ5ek9Rdk1lN2l4b1lkSEhtZUlZN2FLRmtzUHRMR3V6bFhUVFVCZz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.50_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk1XV0UrOVhnaVRDYmJEUXpyQjFsdEJQKzZrV0s0a0NRamZIOGFlVytIam5nYTZ5cHIvVVZCLzZ6UGs0LzZvMGpJVjBQTWIzeFl6TTcxYk1NL3FxeWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTk3MTUwCWZpbGU6SHViXzAuMTEwLjUxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC41MQo0ZkY0SjdkZEUvejJDN2NPalE4VjVKRlVhdUJoS3JkdHlGNjVDNnVmVzYyRURVUjdHVVhoY3kyTzJuRWRwM3J0UGdtYWNxUXpLSkIvM09LZnpyWVlEZz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.51_x64-setup.exe"
                                          }
                   }
 }
