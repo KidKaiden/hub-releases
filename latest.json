@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.46",
-    "notes":  "Chat Room Android app: sign-in now follows a secure-only Hub to its https address and says plainly what is wrong if it cannot connect.",
-    "pub_date":  "2026-12-23T00:59:36Z",
+    "version":  "0.110.47",
+    "notes":  "Chat Room Android app: the sign-in box fits the screen, the keyboard no longer squashes the chat, and the microphone button now dictates (the app asks for the microphone the first time).",
+    "pub_date":  "2026-12-23T01:21:37Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WlAycGV1WXdXQjE1aURlanEzazRQcE1sc0R4enVOMGQzQnNRU0Y0bUVLZ0pKVVJHSk5XRUtBZVlmWGRVdnpTZGpaUXlGUk1mVDhCZVNFM0JSQTlqV3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg3Njg3CWZpbGU6SHViXzAuMTEwLjQ2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC40NgpaMDhXbEI0Qkc1ZkR5SUxkczg4Wk5DYWdxRU1wSVRkMHA4L1FTNHBhTHFRa3J6Nng1S0t6bzVIUEs2VGtDY2lpSkJoaWtlZU44V1VKU0hKT1ptc0ZEZz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.46_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkxpbUY2dmRHTG5SV1ZTbEI4aW9WVWtVUzNKZHcvWDJlcHoyUFhSNW9vWUZEeGxVcjRROTkrN2I5LzdoSi9CQXE5S3ZBUkh2dHdSZm5na2R6Qi9NeVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg5MDEwCWZpbGU6SHViXzAuMTEwLjQ3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC40NwpyWk9ibzVtbzh4YXF3OE5OL2QyUUNPc2JlTnNFdlhsS2NsUHpCWmVEbG52Y0g1WVk4ZW1yYlZxMlNycjJ0bzBDeEhpMHJwOFpCTEdYM1d2VnNtTWJCdz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.47_x64-setup.exe"
                                          }
                   }
 }

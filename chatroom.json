@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.30",
-    "notes":  "Simulator Accounts: a plus under each platform adds an account, and add, rename and remove now work on the phone too",
-    "pub_date":  "2026-12-23T00:58:37Z",
+    "version":  "1.0.31",
+    "notes":  "Chat Room Android app: the sign-in box fits the screen, the keyboard no longer squashes the chat, and the microphone button now dictates (the app asks for the microphone the first time).",
+    "pub_date":  "2026-12-23T01:26:34Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk1PRkc1Tm90c1VkTW9uTkhmNFdFTEMrb2ZkOHgxK2d2aGRTOEQ0eWMrQlR2NTJiWm1vMkdoVzQ1NlVMTlZpY1VGaWpJcjlBdWl4RitOVWdvcUl1UUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg3NTE3CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMzBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4zMAp6TitOdHhiUkZBSXBqclZUMml0YXlvVHBtbk4yMmpaaldCNE5Uem5CNWdUVE1XOW5sSndIekxhanBGV05BOE1POExXREhIenJ5TWJFMHQ4bEY1WGVDQT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.30_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wkdxd1BTN0JDSkttdDJhYWlDMEtkMlVXQXovMnBuaHZPT1Q4Ni9OWHNPUnFZTDc0QXprRlFwZFRtekM0VWpTMVR1MkhZRU1qRFBoMHlhR0dNUTNXZ1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg5MTk0CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuMzFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4zMQoybGdueW53bG9odEJ6bE8wanJYcXhNc0h0SGdQOWFiekQ0cVlpd01Yb090dVpNSnA4RVpObUxvcnJHZjE5V0xYQ0Zqa3JnN01wZTlSS2ZNcGRHUGNBdz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.31_x64-setup.exe"
                                          }
                   }
 }

@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.46",
-    "notes":  "Chat Room Android app: sign-in now follows a secure-only Hub to its https address and says plainly what is wrong if it cannot connect.",
-    "pub_date":  "2026-12-23T00:59:36Z",
-    "url":  "files/Hub-0.110.46.apk"
+    "version":  "0.110.47",
+    "notes":  "Chat Room Android app: the sign-in box fits the screen, the keyboard no longer squashes the chat, and the microphone button now dictates (the app asks for the microphone the first time).",
+    "pub_date":  "2026-12-23T01:21:37Z",
+    "url":  "files/Hub-0.110.47.apk"
 }
