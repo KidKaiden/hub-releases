@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.75",
-    "notes":  "Chat Room: Think button for the Local AI",
-    "pub_date":  "2026-12-24T09:47:38Z",
+    "version":  "0.110.76",
+    "notes":  "Chat Room Android app: update and Save to Downloads work again",
+    "pub_date":  "2026-12-24T09:55:54Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkVuclpiREk3UEpGTkwwYk9IRTFjM1lxNktCVEFMQm5lWFh0WU45V1FhaG9PZTBKOFR5YXFwamlUL1ByUE04a1VjTStZWmRDWDAwOGJjeUh5L1d0endNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTA1Nzc5CWZpbGU6SHViXzAuMTEwLjc1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC43NQpRT2ZKazBuREFaRTR4cDdxdW5LZml4S2dYMTJBYUM1Z2x2cEZsT0duNVI1QUY0WWg2eS92TVBsRXNGMUF6SWNxOXhNZFdJVHhEdDBsaGNsWmpCd1RDZz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.75_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkNlWVZVRHlUUklpQ2NhMU4rTzFxNVh6YXJ3VmZQMkhTNk01aUtBWFppcHprSElsRm1vZ2RLQUFjOFU5SUgvZ3U1ZWVOVkFVc203eGo4RkF0TlRGSkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTA2Mjc0CWZpbGU6SHViXzAuMTEwLjc2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC43NgpqUUdSL3daazMxUW5LcXIxUVA2T2pPSDBEekN2TFlRRmhzU2wrdE9GQjlwRG02OVRSQk5CcE1xRWhDb3JFS0F5Q2YvV3NoR2tNUURoMHRaME9iZHJCQT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.76_x64-setup.exe"
                                          }
                   }
 }
