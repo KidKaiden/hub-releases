@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.50",
-    "notes":  "Local AI joins the Chat Room and works on its own",
-    "pub_date":  "2026-12-24T08:33:48Z",
+    "version":  "1.0.51",
+    "notes":  "Local AI thinks only when the job needs it",
+    "pub_date":  "2026-12-24T09:00:53Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk5OZ0IyMFBnOGF4cmYzRXd6TVFTcURuNHpwbzZ4Y21kOEpmS0ZTUloxQVNwRlZPR09vSzU3eWRQb0g5eGx5Vnh5K216UW9pOWVXM245YTBHNEJ6blFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTAxMjI3CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC41MAphN1J5K1pzOEVZV1JHb3A4Zm40azgyRkovZXJrc0NKdG83VmE5bkJCZXJHekZ0eGRlMmluSW9WLzNsQmMwLzUzS1R4SHdGYUI3bjlPemtONGpoSTFEUT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.50_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkRhWFhpNE5ReEhMUkEwN3FCeEp4SENRMkd3MUMrbDVJQ2lxT1hwbVRqZU52bzk5K21FamExT2NHcGpwNXUyTHdBSkxINVBhRlI2c24zYlRnMEF2ZXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTAyODUzCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC41MQp0KzlOdTdqTVdIRU83b2UwWkJWYzZzY09DdE9hSjlhaG1wb0NZd0w0aUJ4YXBWYUNwUm14RWMxbDlWNE56NEM0WTQ3TVZ1OVJQeE9DNW1oSEM2VHpEdz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.51_x64-setup.exe"
                                          }
                   }
 }
