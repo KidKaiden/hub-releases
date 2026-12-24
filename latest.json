@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.67",
-    "notes":  "New: Chat Room phone: it now works straight to your PC, with no Hub. On the PC: Settings \u003e Phone, straight to this PC: pick a username and password, then Turn on private address. On the phone (Tailscale on) the app opens it by itself; the Hub is only a fallback. The PC Chat Room now keeps running in the tray when you close its window (Open / Quit) and starts with Windows, so the phone works whenever the PC is on. Needs the new PC Chat Room and the new Android app.",
-    "pub_date":  "2026-12-23T18:54:37Z",
+    "version":  "0.110.68",
+    "notes":  "Full Race HD: Singularity trail redesign (black hole behind the tail, tapered dark crescents, space dust, purple speed lines); Simulator: Finance finish on every page, even spacing, bottom-bar fix; Full Race HD: cheaper scenery modelling (Water under 33 ms on average, same pictures); handover with real playback times; Full Race HD handover: trails on the card, freezes gone, what is left; Full Race HD: ground and scenery are made a little at a time before the camera gets there, so new places no longer freeze (every map compared, same look); Full Race HD: trails, powers, orbs and particle light are drawn by the graphics card (every arrow compared, same look); Full Race HD: scenery is modelled about twice as fast the first time it is seen (same pictures), and the trails measurement; Full Race HD: stop copying the old ground into the layer the card never shows (same picture, Circuit 33 to 24 ms)",
+    "pub_date":  "2026-12-24T00:50:16Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkQvU1l5aXVPK21ScHhhdzR0TDBDTWQrRWM1elZwQ1cxRE0vclRZOXJDKzNCWGEraHpLQW05N2FGcnQxS1Q1VlBSYUpGVStRSkhXUGtKekJKWTJUWVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDUyMjQ4CWZpbGU6SHViXzAuMTEwLjY3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC42NwpyWWtmNktycHYrSm1wNjlmTUFxY2JUU001RzhjeXJVSkw2Sm9IVHlGbEVDMW1NOFhLZ3JSNjk1Wmo3MUZvWkZQL0JIUGFDbHFWY2loS3JhTWJFZHhDQT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.67_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkVobHdTRHlmVW0xNFdFd0svTnRqTDF3U3ExK00yYmY0aXc0NFBPUlkvTTNKUk5DTjVmNGNmdS9kR1UxUEd4QkZWRjVOajJoUWJnVEpHUmVJL3pSY0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDczNTUxCWZpbGU6SHViXzAuMTEwLjY4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC42OApLMFFYMUkrajVjZ1ZQZFJCb3puWC9GTDNTamVVc3NDZzB3ejRtdFREczBGQWgyZTNVZmtSRzNwR0NpWXRDQ05WY1c2SnNKd0hFUWduaUhENFgxSUtEZz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.68_x64-setup.exe"
                                          }
                   }
 }

@@ -1,5 +1,5 @@
 {
- "version": "0.110.67",
- "built": "2026-12-23T18:57:30.664Z",
- "notes": "New: Chat Room phone: it now works straight to your PC, with no Hub. On the PC: Settings > Phone, straight to this PC: pick a username and password, then Turn on private address. On the phone (Tailscale on) the app opens it by itself; the Hub is only a fallback. The PC Chat Room now keeps running in the tray when you close its window (Open / Quit) and starts with Windows, so the phone works whenever the PC is on. Needs the new PC Chat Room and the new Android app."
+ "version": "0.110.68",
+ "built": "2026-12-24T00:52:32.792Z",
+ "notes": "Full Race HD: Singularity trail redesign (black hole behind the tail, tapered dark crescents, space dust, purple speed lines); Simulator: Finance finish on every page, even spacing, bottom-bar fix; Full Race HD: cheaper scenery modelling (Water under 33 ms on average, same pictures); handover with real playback times; Full Race HD handover: trails on the card, freezes gone, what is left; Full Race HD: ground and scenery are made a little at a time before the camera gets there, so new places no longer freeze (every map compared, same look); Full Race HD: trails, powers, orbs and particle light are drawn by the graphics card (every arrow compared, same look); Full Race HD: scenery is modelled about twice as fast the first time it is seen (same pictures), and the trails measurement; Full Race HD: stop copying the old ground into the layer the card never shows (same picture, Circuit 33 to 24 ms)"
 }
