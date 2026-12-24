@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.70",
-    "notes":  "Improved: Converter has the finished look of Finance and the Simulator: each step of Convert (Choose, Working on, Done) has its own colour on a raised number chip, and the video, its choices, the jobs, the finished files and the link bar glow in that colour. Library cards glow in their shelf\u0027s colour (Videos, Audio, Cuts). Settings groups are finished panels with icon chips and no lines.. Fixed: Converter: stopping a download clears its half-made pieces, deleting a file also removes its cover and subtitles, the cover picture is never taken for the video, and Check says Ready when only the optional deno is missing.",
-    "pub_date":  "2026-12-24T05:46:51Z",
-    "url":  "files/Hub-0.110.70.apk"
+    "version":  "0.110.71",
+    "notes":  "Local AI: everyday requests no longer get the I-do-not-know answer, the model stays on the card, the GPU is looked after; plans: note 0.110.70 Converter release",
+    "pub_date":  "2026-12-24T07:04:09Z",
+    "url":  "files/Hub-0.110.71.apk"
 }
