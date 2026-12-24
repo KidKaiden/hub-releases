@@ -1,5 +1,5 @@
 {
- "version": "0.110.71",
- "built": "2026-12-24T07:07:08.507Z",
- "notes": "Local AI: everyday requests no longer get the I-do-not-know answer, the model stays on the card, the GPU is looked after; plans: note 0.110.70 Converter release"
+ "version": "0.110.72",
+ "built": "2026-12-24T07:55:42.712Z",
+ "notes": "Local AI: cooler card guard (74 to 68 C) and a keyless internet search tool; Local AI: Qwen3.5 9B replaces the 14B (fully on the card at 16k), open/search answered without the model"
 }

@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.71",
-    "notes":  "Local AI: everyday requests no longer get the I-do-not-know answer, the model stays on the card, the GPU is looked after; plans: note 0.110.70 Converter release",
-    "pub_date":  "2026-12-24T07:04:09Z",
-    "url":  "files/Hub-0.110.71.apk"
+    "version":  "0.110.72",
+    "notes":  "Local AI: cooler card guard (74 to 68 C) and a keyless internet search tool; Local AI: Qwen3.5 9B replaces the 14B (fully on the card at 16k), open/search answered without the model",
+    "pub_date":  "2026-12-24T07:53:28Z",
+    "url":  "files/Hub-0.110.72.apk"
 }

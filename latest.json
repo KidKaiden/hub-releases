@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.71",
-    "notes":  "Local AI: everyday requests no longer get the I-do-not-know answer, the model stays on the card, the GPU is looked after; plans: note 0.110.70 Converter release",
-    "pub_date":  "2026-12-24T07:04:09Z",
+    "version":  "0.110.72",
+    "notes":  "Local AI: cooler card guard (74 to 68 C) and a keyless internet search tool; Local AI: Qwen3.5 9B replaces the 14B (fully on the card at 16k), open/search answered without the model",
+    "pub_date":  "2026-12-24T07:53:28Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk4xNkdhbEpsVWRJL01LaFZRUSs2Q2FHY1RMNG9QQmg4UDczR2V6UW9OU0NxTEFQSXlURWZiMjFvUk96ZDBrbWFHQ0F4b1MrZFhheXVlNGsvTXErRXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDk2MDI2CWZpbGU6SHViXzAuMTEwLjcxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC43MQpydG5mOWFmYUY0dlhvTDVlTk1iOHRnamZSOFVYWkRzVUd5OTB5WFQzeW5nb3pXbHhtR1NLN0xGK0VKN1VWem9Od08rOXZrVlkrZ3llSzN0d3ZGSUNBUT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.71_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk90ak5pdmYvd1BTcHo3a1RzNGU2MnFjOGlNT05wMFZGWFRmSngydktrOVNINEh2cm1pbVRlNEtoTGNGczRZSWtSTnJ4SEFwOXpXK1dUNGNlaUhKSndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDk4OTQxCWZpbGU6SHViXzAuMTEwLjcyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC43Mgp1VDUwMkJwMEpyVlBhelBOTExUTU5KOGZxNmQvUmwvWHJNRlhOY3JPVWNqOWE1M2l4bGFvYWVaTVhCb1NyRmR0MXVpVFZNS29JWHRUVUpPTzNiMDdEdz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.72_x64-setup.exe"
                                          }
                   }
 }
