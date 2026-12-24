@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.74",
-    "notes":  "Local AI thinks only when the job needs it",
-    "pub_date":  "2026-12-24T08:55:56Z",
+    "version":  "0.110.75",
+    "notes":  "Chat Room: Think button for the Local AI",
+    "pub_date":  "2026-12-24T09:47:38Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WklxbWgvSlZrOTljVUIycXViKzliTWUvMzhhVkxlZmIxemsvZHI0SkZtNDU5cHN6OW5ocnIyMVpXUkFaeG9yVlE1TkYrZGdaV1piUTY1VCt5aGM3bEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTAyNjc4CWZpbGU6SHViXzAuMTEwLjc0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC43NApoV3VKY1ZWWDZYaDhDbGg0RkFUM2VJU3lXZ1BzUjJtaDlMZzFmL0JydlJsN2c4TzZ0NVljUjk3ekthd0NJemVrWFlnbm84Kzd2VituT0g2VkxUZjdDdz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.74_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkVuclpiREk3UEpGTkwwYk9IRTFjM1lxNktCVEFMQm5lWFh0WU45V1FhaG9PZTBKOFR5YXFwamlUL1ByUE04a1VjTStZWmRDWDAwOGJjeUh5L1d0endNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTA1Nzc5CWZpbGU6SHViXzAuMTEwLjc1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC43NQpRT2ZKazBuREFaRTR4cDdxdW5LZml4S2dYMTJBYUM1Z2x2cEZsT0duNVI1QUY0WWg2eS92TVBsRXNGMUF6SWNxOXhNZFdJVHhEdDBsaGNsWmpCd1RDZz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.75_x64-setup.exe"
                                          }
                   }
 }
