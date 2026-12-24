@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.68",
-    "notes":  "Full Race HD: Singularity trail redesign (black hole behind the tail, tapered dark crescents, space dust, purple speed lines); Simulator: Finance finish on every page, even spacing, bottom-bar fix; Full Race HD: cheaper scenery modelling (Water under 33 ms on average, same pictures); handover with real playback times; Full Race HD handover: trails on the card, freezes gone, what is left; Full Race HD: ground and scenery are made a little at a time before the camera gets there, so new places no longer freeze (every map compared, same look); Full Race HD: trails, powers, orbs and particle light are drawn by the graphics card (every arrow compared, same look); Full Race HD: scenery is modelled about twice as fast the first time it is seen (same pictures), and the trails measurement; Full Race HD: stop copying the old ground into the layer the card never shows (same picture, Circuit 33 to 24 ms)",
-    "pub_date":  "2026-12-24T00:50:16Z",
-    "url":  "files/Hub-0.110.68.apk"
+    "version":  "0.110.69",
+    "notes":  "Converter: Finance finish on Convert, Library and Settings; Converter: tidy files on stop and delete, never take the cover for the video, honest Check toast; Accounts: adding an account works away from home; a refused press says why and keeps saying it; Simulator uploads: resume after restart, post-now not held by later-day fights, Make keeps its choices; Publish: a video upload survives a server restart (longer retries, repeated part is not an error, finish is safe to repeat); Publish: the spacing chosen on the simulator page carries over; Daily means a day apart; Steadier connection: short server breaks no longer show as Offline; Converter: a finished download with accents in its title is no longer reported as lost (UTF-8 out of yt-dlp, and the newest finished file is the fallback)",
+    "pub_date":  "2026-12-24T05:17:14Z",
+    "url":  "files/Hub-0.110.69.apk"
 }

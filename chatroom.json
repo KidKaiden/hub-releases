@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.48",
-    "notes":  "New: Chat Room phone: it now works straight to your PC, with no Hub. On the PC: Settings \u003e Phone, straight to this PC: pick a username and password, then Turn on private address. On the phone (Tailscale on) the app opens it by itself; the Hub is only a fallback. The PC Chat Room now keeps running in the tray when you close its window (Open / Quit) and starts with Windows, so the phone works whenever the PC is on. Needs the new PC Chat Room and the new Android app.",
-    "pub_date":  "2026-12-23T19:01:50Z",
+    "version":  "1.0.49",
+    "notes":  "Converter: Finance finish on Convert, Library and Settings; Converter: tidy files on stop and delete, never take the cover for the video, honest Check toast; Accounts: adding an account works away from home; a refused press says why and keeps saying it; Simulator uploads: resume after restart, post-now not held by later-day fights, Make keeps its choices; Publish: a video upload survives a server restart (longer retries, repeated part is not an error, finish is safe to repeat); Publish: the spacing chosen on the simulator page carries over; Daily means a day apart; Steadier connection: short server breaks no longer show as Offline; Converter: a finished download with accents in its title is no longer reported as lost (UTF-8 out of yt-dlp, and the newest finished file is the fallback)",
+    "pub_date":  "2026-12-24T05:23:17Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkU5TXZMRjVFTnVEQkNGL1VSbyt4UENSanVzdGsrNUk5NjlrZ0JmUGJ4ZVBFdm1MaEpqT2RSM0ZGVFBBQlVwSHBQbDRjbTBlLytidWhiM01iN2ZSNlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDUyNTEwCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNDhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC40OApybmdQWEh1TEprOVBmN2N4MnMvNWZGTktzckc1Y2xCOHFzc2g5dStpQmIycHZHdUFralU3L1RNbTd0dkNzUEtFZGVsS0pTZkRsMkVCakczcEtvVmZBdz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.48_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkV1Y3lLZ2lUV2FjNlZiRk5NSHI2NkxWT01kOERvSG5IbldKOUNlODFobGlpVUpNdGt3WjM5azB4TlZadGd5U2RPaHhJTm9Sa1dYVSs3dGgwSnpSNmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDg5Nzk3CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNDlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC40OQpGeEs1R29kci8zMXp4MHczS2t5N0R3TGdBTUtrK21qRmJLeVVoU3lVTE5aQ0VCZ0loT2tKR0NQcXNWbWZia3J6RHJVRmdjMXdCczRxVVI4YzE2clBBZz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.49_x64-setup.exe"
                                          }
                   }
 }
