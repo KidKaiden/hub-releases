@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.49",
-    "notes":  "Converter: Finance finish on Convert, Library and Settings; Converter: tidy files on stop and delete, never take the cover for the video, honest Check toast; Accounts: adding an account works away from home; a refused press says why and keeps saying it; Simulator uploads: resume after restart, post-now not held by later-day fights, Make keeps its choices; Publish: a video upload survives a server restart (longer retries, repeated part is not an error, finish is safe to repeat); Publish: the spacing chosen on the simulator page carries over; Daily means a day apart; Steadier connection: short server breaks no longer show as Offline; Converter: a finished download with accents in its title is no longer reported as lost (UTF-8 out of yt-dlp, and the newest finished file is the fallback)",
-    "pub_date":  "2026-12-24T05:23:17Z",
+    "version":  "1.0.50",
+    "notes":  "Local AI joins the Chat Room and works on its own",
+    "pub_date":  "2026-12-24T08:33:48Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkV1Y3lLZ2lUV2FjNlZiRk5NSHI2NkxWT01kOERvSG5IbldKOUNlODFobGlpVUpNdGt3WjM5azB4TlZadGd5U2RPaHhJTm9Sa1dYVSs3dGgwSnpSNmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDg5Nzk3CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNDlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC40OQpGeEs1R29kci8zMXp4MHczS2t5N0R3TGdBTUtrK21qRmJLeVVoU3lVTE5aQ0VCZ0loT2tKR0NQcXNWbWZia3J6RHJVRmdjMXdCczRxVVI4YzE2clBBZz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.49_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk5OZ0IyMFBnOGF4cmYzRXd6TVFTcURuNHpwbzZ4Y21kOEpmS0ZTUloxQVNwRlZPR09vSzU3eWRQb0g5eGx5Vnh5K216UW9pOWVXM245YTBHNEJ6blFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTAxMjI3CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC41MAphN1J5K1pzOEVZV1JHb3A4Zm40azgyRkovZXJrc0NKdG83VmE5bkJCZXJHekZ0eGRlMmluSW9WLzNsQmMwLzUzS1R4SHdGYUI3bjlPemtONGpoSTFEUT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.50_x64-setup.exe"
                                          }
                   }
 }

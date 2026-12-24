@@ -1,5 +1,5 @@
 {
- "version": "0.110.72",
- "built": "2026-12-24T07:55:42.712Z",
- "notes": "Local AI: cooler card guard (74 to 68 C) and a keyless internet search tool; Local AI: Qwen3.5 9B replaces the 14B (fully on the card at 16k), open/search answered without the model"
+ "version": "0.110.73",
+ "built": "2026-12-24T08:30:42.284Z",
+ "notes": "Local AI joins the Chat Room and works on its own"
 }

@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.72",
-    "notes":  "Local AI: cooler card guard (74 to 68 C) and a keyless internet search tool; Local AI: Qwen3.5 9B replaces the 14B (fully on the card at 16k), open/search answered without the model",
-    "pub_date":  "2026-12-24T07:53:28Z",
-    "url":  "files/Hub-0.110.72.apk"
+    "version":  "0.110.73",
+    "notes":  "Local AI joins the Chat Room and works on its own",
+    "pub_date":  "2026-12-24T08:28:33Z",
+    "url":  "files/Hub-0.110.73.apk"
 }
