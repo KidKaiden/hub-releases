@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.69",
-    "notes":  "Converter: Finance finish on Convert, Library and Settings; Converter: tidy files on stop and delete, never take the cover for the video, honest Check toast; Accounts: adding an account works away from home; a refused press says why and keeps saying it; Simulator uploads: resume after restart, post-now not held by later-day fights, Make keeps its choices; Publish: a video upload survives a server restart (longer retries, repeated part is not an error, finish is safe to repeat); Publish: the spacing chosen on the simulator page carries over; Daily means a day apart; Steadier connection: short server breaks no longer show as Offline; Converter: a finished download with accents in its title is no longer reported as lost (UTF-8 out of yt-dlp, and the newest finished file is the fallback)",
-    "pub_date":  "2026-12-24T05:17:14Z",
+    "version":  "0.110.70",
+    "notes":  "Improved: Converter has the finished look of Finance and the Simulator: each step of Convert (Choose, Working on, Done) has its own colour on a raised number chip, and the video, its choices, the jobs, the finished files and the link bar glow in that colour. Library cards glow in their shelf\u0027s colour (Videos, Audio, Cuts). Settings groups are finished panels with icon chips and no lines.. Fixed: Converter: stopping a download clears its half-made pieces, deleting a file also removes its cover and subtitles, the cover picture is never taken for the video, and Check says Ready when only the optional deno is missing.",
+    "pub_date":  "2026-12-24T05:46:51Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WlB6SUNYM1prK05nbE9UZU1FbFdKR3pLWXZLYUxFUnFZNW5sY3NEZWY2d1BWN1lPTmlpeU1SanM0clRkTTgzbWsxSmd1WlUxUTUxbEYvWU4wQnNLeVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDg5NTc5CWZpbGU6SHViXzAuMTEwLjY5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC42OQpXb1lmZkhLWWthSWFmNE0rQWFEU1JmR3RFTXhBTXlMMnp0MVB2d0UydUF1eFFlOUp3SGZhRmY0OU9mZkF1WS9RcG1zTkQxY1JLdUNXZzRtYlhVY0NCUT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.69_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk9OVHFrOUJ4SXA1MFBKSkNpK0FWOEcxanFMUWc2Zi9DUUdrNk1QUnA4a3NUcTBnVytwYzdha0wwek9tb1dqTWhub0cyVjh5cWlpdWZzaWtYUVoyUXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDkxMzQ2CWZpbGU6SHViXzAuMTEwLjcwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC43MApPTmlySUF2YWM1eWtMTXJaRW4xSDhhWkFuY2NudDVPbGwzUEF1NWp6VVRxTzBnbGx1MWQ1ajFoYXFDY1lUYUNWSmd6NVFRdjRXS04yNEVxcG1uL0dBUT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.70_x64-setup.exe"
                                          }
                   }
 }
