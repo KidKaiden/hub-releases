@@ -1,5 +1,5 @@
 {
- "version": "0.110.77",
- "built": "2026-12-25T00:55:04.218Z",
- "notes": ""
+ "version": "0.110.78",
+ "built": "2026-12-25T04:04:39.696Z",
+ "notes": "Chat Room preview: fixed the preview flickering and shrinking by itself on pages that are wider than the frame."
 }

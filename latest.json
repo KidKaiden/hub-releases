@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.77",
-    "notes":  "",
-    "pub_date":  "2026-12-25T00:53:13Z",
+    "version":  "0.110.78",
+    "notes":  "Chat Room preview: fixed the preview flickering and shrinking by itself on pages that are wider than the frame.",
+    "pub_date":  "2026-12-25T04:00:59Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkdxSVlpMVhQdVdHN2s5U0h6RWxvMjlIalcyMUNtclpnZHpCUVVialpxS3RTdTd4cEZkaDJVNWRqTjgzT0hQbTVsTDlOd0p0SStZK3hIaFIxcXJXNEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTYwMTAyCWZpbGU6SHViXzAuMTEwLjc3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC43Nwp5M0ZnWHNVeUJCWWszSTdLZm1NekJCOE9iZjFueVdjeDE0SnpxU0QyV3cvNDlFa1Z1dmVmV1d6dTIzM1JOeldlY05tRTEyQmNDMDIxTlpCTnNyR0JBZz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.77_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WlA2MjNqWXZwN1cyNzBWNEdQUzJqcXQ5RnlSR0ViZ3JRQzV2bnVGL09BU0dQQ1dnZGtzRHlFMSt3RlhkT0cxajJMcmlFSFV5MEtET0ljT0NhTDM0ZndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTcxNDc1CWZpbGU6SHViXzAuMTEwLjc4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC43OApsc3VDUm5lRDZsdnMrV0gxRVZqTXU5Z1ltNUV6L2ozbm85ZEJXMXo5S1ErM0htd3U2ZHBnVDVWNjVuV0U2R3JUWUF0S2xNTk5LR3R0OUg2QjRGOGtCZz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.78_x64-setup.exe"
                                          }
                   }
 }
