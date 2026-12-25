@@ -1,10 +1,10 @@
 {
     "version":  "0.110.77",
     "notes":  "",
-    "pub_date":  "2026-12-25T00:33:10Z",
+    "pub_date":  "2026-12-25T00:37:10Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkRESzN0VnJ2M1dVN3RvekNkNmNRTTlKSWZzeWRoZmVObFJPWm1kUjJuWWpRWEFSRnZZTXhmNFlwODlZak56Yk9jcXR3R0tSZ3FvTk5zT2tqYXBPK3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTU4OTMzCWZpbGU6SHViXzAuMTEwLjc3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC43NwpNVGRRRlpkQjMwdzdzTVJTSVc0dnlTcWZWeTZOeUVEMjN1WWlicXM0bFZqSy85R0JDU0J2clVOTmdCaXR0WVVxd2grTit1K05zcW15ejVwOEZBQXREdz09Cg==",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkQyUmV4RktYY09UdFRob0dIdjk5cGVlbndOTFZkdFV6WTU4bmhnMWFzZ0REOGNRbjhqMnVQTmVhTkdVeGxpV2VXa0NtZ013SU85ajY5UTd6ekFkZ0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTU5MTQxCWZpbGU6SHViXzAuMTEwLjc3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC43NwpPZ2lGREhMZmhUWnVYcU1POG5nOXN0UHN5SDJtYk5FMDlyL0tsN3RibDl5VENoSVhhYWV5TnhRMWhvaVRoMXVwNllUdm82NWsrQk5yR1l5VHlJVGVDUT09Cg==",
                                              "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.77_x64-setup.exe"
                                          }
                   }
