@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.78",
-    "notes":  "Chat Room preview: fixed the preview flickering and shrinking by itself on pages that are wider than the frame.",
-    "pub_date":  "2026-12-25T04:00:59Z",
+    "version":  "0.110.80",
+    "notes":  "Chat Room Android app carries its own screen: sign-in no longer depends on the PC\u0027s version; Chat Room phone app: open the Hub\u0027s page first, the PC\u0027s direct door only as a fallback",
+    "pub_date":  "2026-12-25T06:48:16Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WlA2MjNqWXZwN1cyNzBWNEdQUzJqcXQ5RnlSR0ViZ3JRQzV2bnVGL09BU0dQQ1dnZGtzRHlFMSt3RlhkT0cxajJMcmlFSFV5MEtET0ljT0NhTDM0ZndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTcxNDc1CWZpbGU6SHViXzAuMTEwLjc4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC43OApsc3VDUm5lRDZsdnMrV0gxRVZqTXU5Z1ltNUV6L2ozbm85ZEJXMXo5S1ErM0htd3U2ZHBnVDVWNjVuV0U2R3JUWUF0S2xNTk5LR3R0OUg2QjRGOGtCZz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.78_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkVLQ1Z0MTNCQ2d4amp3enFLK2I0b0ZnS2prWUJBVWlIRkhPY3gvQWh0eEVjaTZ2RTlabVhNUHN0Rm9Ha2xzWmNqRUdzc0dzOWdEV2pyWUlwblpsdUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTgxNDE1CWZpbGU6SHViXzAuMTEwLjgwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC44MApKUzRNQnNBNkxPeEFHVTgxMmIxdU90UDl4eFVGa01IV04xZllyV0NDU09PTEJYeHlEMU8vbG9nclhzc0VQWFJCZkp6aThETWZrMzljbEQzeStCZVlCQT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.80_x64-setup.exe"
                                          }
                   }
 }
