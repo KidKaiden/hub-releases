@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.85",
-    "notes":  "Jarvis: the local model leaves the card after 15 idle minutes (was 60); Release: check every step of the public-site upload (a failed add was reported as published)",
-    "pub_date":  "2026-12-26T04:38:00Z",
+    "version":  "0.110.86",
+    "notes":  "Hub: the Chat Room phone app can read its update file (CORS header on /chatroom/android.json and the APK; it said \u0027Failed to fetch\u0027 and never updated)",
+    "pub_date":  "2026-12-26T04:42:49Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wkd3aWd4QmxwdldCRHhnbXdVWmlYRFdvalZ0c0ZGVHNzQjVXaGhKNTFydkJkbUhOTmhGdkhxdUkzaDN4bW5WaGZVUnRXSnpaRkl5ZjF4N21xRm5KVGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjU5OTk4CWZpbGU6SHViXzAuMTEwLjg1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC44NQpGYlFGZzBka2VTWDVHb2VDcitNdlZBUVJjRkJPWStDMWQwQmZyR1JOdEp5WVBPQ3FKcmhscG9OZkJiVG1uNnZWU2t5OVBVQnd1MkJiS2poYnMvelZDQT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.85_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkVzQ2hqblhKUTNtcFVuMXJpVVQrbGxaNThzOGs3Z3BWTXR5bDZZWHFwL2NSRjNnb3ZFYlJKdlM1Vzh0ZmdBNGQ4Rnh6eHFDUXp6clFEUmFzVGxSd2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjYwMjg3CWZpbGU6SHViXzAuMTEwLjg2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC44NgowRU13Y0g0OWhYL2wyamdLeXRjVGxwVTRYTU9UQkVQZXBpVEZ5QnB2UEF1TnA0L3J1ZktaZ3Ixc3I3K2EvUHZId0JPR1FjNUExaGJ0RWt4MEpDL1NBdz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.86_x64-setup.exe"
                                          }
                   }
 }

@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.85",
-    "notes":  "Jarvis: the local model leaves the card after 15 idle minutes (was 60); Release: check every step of the public-site upload (a failed add was reported as published)",
-    "pub_date":  "2026-12-26T04:38:00Z",
-    "url":  "files/Hub-0.110.85.apk"
+    "version":  "0.110.86",
+    "notes":  "Hub: the Chat Room phone app can read its update file (CORS header on /chatroom/android.json and the APK; it said \u0027Failed to fetch\u0027 and never updated)",
+    "pub_date":  "2026-12-26T04:42:49Z",
+    "url":  "files/Hub-0.110.86.apk"
 }

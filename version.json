@@ -1,5 +1,5 @@
 {
- "version": "0.110.85",
- "built": "2026-12-26T04:40:00.994Z",
- "notes": "Jarvis: the local model leaves the card after 15 idle minutes (was 60); Release: check every step of the public-site upload (a failed add was reported as published)"
+ "version": "0.110.86",
+ "built": "2026-12-26T04:44:48.942Z",
+ "notes": "Hub: the Chat Room phone app can read its update file (CORS header on /chatroom/android.json and the APK; it said 'Failed to fetch' and never updated)"
 }
