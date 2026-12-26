@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.84",
-    "notes":  "Hub app: the Chat Room\u0027s Update button works (open_link allowed only web and mail links, so claudechatroom://update was refused)",
-    "pub_date":  "2026-12-26T04:12:47Z",
+    "version":  "0.110.85",
+    "notes":  "Jarvis: the local model leaves the card after 15 idle minutes (was 60); Release: check every step of the public-site upload (a failed add was reported as published)",
+    "pub_date":  "2026-12-26T04:38:00Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkhvWWRBaXp5YWc4ZGxYejlYS2FPSXNLMnJmc3lyUlZkZjBUTUNnNEJ4NHJQeTZxOG14Z1VaMFJJRFYzVjVndjZhSUkyaHJZWlBScFkvRkFSNTAvR3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjU4NDg1CWZpbGU6SHViXzAuMTEwLjg0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC44NApFS2xqem9lOURXaDJqZmlGQTRHeW42c1ZxaXB4M3MvcWIxTnRTWkVWNXpHcE15a0Z1bGR2enFzaDFzR0F5Mk1mN0wxNHhZOVNsMjVLcFNBV3p3NEZCZz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.84_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wkd3aWd4QmxwdldCRHhnbXdVWmlYRFdvalZ0c0ZGVHNzQjVXaGhKNTFydkJkbUhOTmhGdkhxdUkzaDN4bW5WaGZVUnRXSnpaRkl5ZjF4N21xRm5KVGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjU5OTk4CWZpbGU6SHViXzAuMTEwLjg1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC44NQpGYlFGZzBka2VTWDVHb2VDcitNdlZBUVJjRkJPWStDMWQwQmZyR1JOdEp5WVBPQ3FKcmhscG9OZkJiVG1uNnZWU2t5OVBVQnd1MkJiS2poYnMvelZDQT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.85_x64-setup.exe"
                                          }
                   }
 }

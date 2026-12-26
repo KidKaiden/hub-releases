@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.84",
-    "notes":  "Hub app: the Chat Room\u0027s Update button works (open_link allowed only web and mail links, so claudechatroom://update was refused)",
-    "pub_date":  "2026-12-26T04:12:47Z",
-    "url":  "files/Hub-0.110.84.apk"
+    "version":  "0.110.85",
+    "notes":  "Jarvis: the local model leaves the card after 15 idle minutes (was 60); Release: check every step of the public-site upload (a failed add was reported as published)",
+    "pub_date":  "2026-12-26T04:38:00Z",
+    "url":  "files/Hub-0.110.85.apk"
 }

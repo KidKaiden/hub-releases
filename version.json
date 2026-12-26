@@ -1,5 +1,5 @@
 {
- "version": "0.110.84",
- "built": "2026-12-26T04:14:47.864Z",
- "notes": "Hub app: the Chat Room's Update button works (open_link allowed only web and mail links, so claudechatroom://update was refused)"
+ "version": "0.110.85",
+ "built": "2026-12-26T04:40:00.994Z",
+ "notes": "Jarvis: the local model leaves the card after 15 idle minutes (was 60); Release: check every step of the public-site upload (a failed add was reported as published)"
 }
