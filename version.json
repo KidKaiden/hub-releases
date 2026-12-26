@@ -1,5 +1,5 @@
 {
- "version": "0.110.87",
- "built": "2026-12-26T04:50:52.044Z",
- "notes": "Hub server: self-update works again (7-letter running code vs git's 8-letter short form never matched, so every update rolled back)"
+ "version": "0.110.88",
+ "built": "2026-12-26T05:13:48.794Z",
+ "notes": "Hub: the 27B and both 35Bs are pickable by plain names; old 9B name tags hidden from the picker"
 }

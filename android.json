@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.87",
-    "notes":  "Hub server: self-update works again (7-letter running code vs git\u0027s 8-letter short form never matched, so every update rolled back)",
-    "pub_date":  "2026-12-26T04:48:49Z",
-    "url":  "files/Hub-0.110.87.apk"
+    "version":  "0.110.88",
+    "notes":  "Hub: the 27B and both 35Bs are pickable by plain names; old 9B name tags hidden from the picker",
+    "pub_date":  "2026-12-26T05:11:47Z",
+    "url":  "files/Hub-0.110.88.apk"
 }

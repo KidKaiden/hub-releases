@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.87",
-    "notes":  "Hub server: self-update works again (7-letter running code vs git\u0027s 8-letter short form never matched, so every update rolled back)",
-    "pub_date":  "2026-12-26T04:48:49Z",
+    "version":  "0.110.88",
+    "notes":  "Hub: the 27B and both 35Bs are pickable by plain names; old 9B name tags hidden from the picker",
+    "pub_date":  "2026-12-26T05:11:47Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkJyNmJES0ZERit3RmN6QS9GamRtUjdRdW9maCtkaFdsa3JQWGFDRndjZUVsRm1PTzJ5ai93UkQ0WDlaL0I4TGUxOUFYSktCWDd6Vld2dHpOamgzbmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjYwNjQ5CWZpbGU6SHViXzAuMTEwLjg3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC44Nwp1K2hhcjVKM1I2QitwVkhua2FraFR6QjdFT2Y5cHJub3BqemFWRGNvOEtLWnRRVlE5QmZJQTl5K3o4Njk1ZHF3UTRFNTZVNEc3K3JDU1pPL29mZEFBdz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.87_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkM4bGs1UjZKb244a0RmYzc3Ym1BU21lUTI3dm9zR3RZM2hpVUFwa1BZRis0dXgrY3BCeCt5NXVFRTFmc25HcHZqOGtnWGREMDVUKy9uS1V2TW84SHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjYyMDI2CWZpbGU6SHViXzAuMTEwLjg4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC44OAozUkhiS1l0ZHhaQUNMZnpSdHB3SGMvR3RKdUtDbGlHa29PNjByQ1RIcFBtYVdVUTBJU0ZiWDJuQSttSGJlN0M2cVF0NGFPdXFSWWROa1pldmJPd1JDZz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.88_x64-setup.exe"
                                          }
                   }
 }
