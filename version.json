@@ -1,5 +1,5 @@
 {
- "version": "0.110.88",
- "built": "2026-12-26T05:13:48.794Z",
- "notes": "Hub: the 27B and both 35Bs are pickable by plain names; old 9B name tags hidden from the picker"
+ "version": "0.110.89",
+ "built": "2026-12-26T05:37:29.623Z",
+ "notes": "Hub AI: five pages (Chat, Models, Access, Automations, Toolbox) with their own addresses and a pill sub-menu"
 }

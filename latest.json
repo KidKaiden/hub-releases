@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.88",
-    "notes":  "Hub: the 27B and both 35Bs are pickable by plain names; old 9B name tags hidden from the picker",
-    "pub_date":  "2026-12-26T05:11:47Z",
+    "version":  "0.110.89",
+    "notes":  "Hub AI: five pages (Chat, Models, Access, Automations, Toolbox) with their own addresses and a pill sub-menu",
+    "pub_date":  "2026-12-26T05:35:26Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkM4bGs1UjZKb244a0RmYzc3Ym1BU21lUTI3dm9zR3RZM2hpVUFwa1BZRis0dXgrY3BCeCt5NXVFRTFmc25HcHZqOGtnWGREMDVUKy9uS1V2TW84SHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjYyMDI2CWZpbGU6SHViXzAuMTEwLjg4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC44OAozUkhiS1l0ZHhaQUNMZnpSdHB3SGMvR3RKdUtDbGlHa29PNjByQ1RIcFBtYVdVUTBJU0ZiWDJuQSttSGJlN0M2cVF0NGFPdXFSWWROa1pldmJPd1JDZz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.88_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk1obDh4WHFVYmhJSFFkWTR3eEFlMGlxcXE5dG5wSHB5dG9EaEo3Wk4xZHV0Z3prTzIvVnN1RVk4UXFWbTFkQSt1Y0JrN0RmS1UrWWl6MDF3YjVYcFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjYzNDQ3CWZpbGU6SHViXzAuMTEwLjg5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC44OQo4K09LV2FqQ3F1RzAxYTFrOXFhQnRuWWoyVnh3d0VzRzBBWFk1T2UwaEdLcVpvMGZlcXhEazdLWENCTFA3SkFtc3N4ZkpPYlExSithaTdSc0REQ0JCUT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.89_x64-setup.exe"
                                          }
                   }
 }
