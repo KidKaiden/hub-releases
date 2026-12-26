@@ -1,5 +1,5 @@
 {
- "version": "0.110.80",
- "built": "2026-12-25T06:50:18.120Z",
- "notes": "Chat Room Android app carries its own screen: sign-in no longer depends on the PC's version; Chat Room phone app: open the Hub's page first, the PC's direct door only as a fallback"
+ "version": "0.110.81",
+ "built": "2026-12-26T00:28:23.583Z",
+ "notes": "Rules: finished and checked work goes into the release queue in the same turn, never held to ship with other work; Chat Room: local AI toolbox, May I? card, E: drive home move; To Do pages rebuilt (U1-U4): Today, Plan, task panel; tools/check-todo.mjs: browser check for the redesigned To Do (Today, rows, task panel, Plan, 4 sizes); Back button label follows every step in all apps: router #depth is state (was frozen after a fresh load); ﻿To Do: Today/top 3 as a tested rule, back-link bug recorded; To Do C1-C3: shared rules, store split, every connection tested"
 }
