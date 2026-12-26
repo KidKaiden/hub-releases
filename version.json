@@ -1,5 +1,5 @@
 {
- "version": "0.110.83",
- "built": "2026-12-26T04:03:56.045Z",
- "notes": "Chat Room: the Hub's Update button really updates (installs as soon as downloaded, pausing running replies) instead of waiting for quiet minutes that never came"
+ "version": "0.110.84",
+ "built": "2026-12-26T04:14:47.864Z",
+ "notes": "Hub app: the Chat Room's Update button works (open_link allowed only web and mail links, so claudechatroom://update was refused)"
 }

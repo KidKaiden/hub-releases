@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.83",
-    "notes":  "Chat Room: the Hub\u0027s Update button really updates (installs as soon as downloaded, pausing running replies) instead of waiting for quiet minutes that never came",
-    "pub_date":  "2026-12-26T04:01:54Z",
+    "version":  "0.110.84",
+    "notes":  "Hub app: the Chat Room\u0027s Update button works (open_link allowed only web and mail links, so claudechatroom://update was refused)",
+    "pub_date":  "2026-12-26T04:12:47Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkhmSVMxUk0zQTlyOC9DMjJPd0RwNXhNMXNYSmdKZFp6akRSNnFTdFhjZVNHalZ6OUx1TXVybC95Qk1YcHFKUG5qaGt2V21rU3ozUUE0SkdTNnZuYkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjU3ODM0CWZpbGU6SHViXzAuMTEwLjgzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC44MwpuTVBKMnNFTXAvd1VaZ28zY3I0YVJHVW1VTlF4eFRpeW1xNUEwYkplRk5oMFE2L24rSmVTTEQ3Tk9xUnBsTXNWZkk4U09WL1owN2M4TGpKT01MYjREQT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.83_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkhvWWRBaXp5YWc4ZGxYejlYS2FPSXNLMnJmc3lyUlZkZjBUTUNnNEJ4NHJQeTZxOG14Z1VaMFJJRFYzVjVndjZhSUkyaHJZWlBScFkvRkFSNTAvR3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjU4NDg1CWZpbGU6SHViXzAuMTEwLjg0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC44NApFS2xqem9lOURXaDJqZmlGQTRHeW42c1ZxaXB4M3MvcWIxTnRTWkVWNXpHcE15a0Z1bGR2enFzaDFzR0F5Mk1mN0wxNHhZOVNsMjVLcFNBV3p3NEZCZz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.84_x64-setup.exe"
                                          }
                   }
 }

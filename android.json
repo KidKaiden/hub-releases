@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.83",
-    "notes":  "Chat Room: the Hub\u0027s Update button really updates (installs as soon as downloaded, pausing running replies) instead of waiting for quiet minutes that never came",
-    "pub_date":  "2026-12-26T04:01:54Z",
-    "url":  "files/Hub-0.110.83.apk"
+    "version":  "0.110.84",
+    "notes":  "Hub app: the Chat Room\u0027s Update button works (open_link allowed only web and mail links, so claudechatroom://update was refused)",
+    "pub_date":  "2026-12-26T04:12:47Z",
+    "url":  "files/Hub-0.110.84.apk"
 }
