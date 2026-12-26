@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.56",
-    "notes":  "Rules: finished and checked work goes into the release queue in the same turn, never held to ship with other work; Chat Room: local AI toolbox, May I? card, E: drive home move; To Do pages rebuilt (U1-U4): Today, Plan, task panel; tools/check-todo.mjs: browser check for the redesigned To Do (Today, rows, task panel, Plan, 4 sizes); Back button label follows every step in all apps: router #depth is state (was frozen after a fresh load); ï»¿To Do: Today/top 3 as a tested rule, back-link bug recorded; To Do C1-C3: shared rules, store split, every connection tested",
-    "pub_date":  "2026-12-26T00:31:59Z",
+    "version":  "1.0.57",
+    "notes":  "Chat Room: the Hub\u0027s Update button really updates (installs as soon as downloaded, pausing running replies) instead of waiting for quiet minutes that never came",
+    "pub_date":  "2026-12-26T04:07:10Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkFhQlZnR0Y2RUVaNVV6ODUvQmdITUF6OU8rS2pIT0dodU43N3UzVEhHVDlhbkFTWEhEOGkxMWlFckUzckhzUnVuVE05eDNGWnVjRHgxZzJCTm5sRlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjQ1MTE5CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC41NgpvOTJUM2pKZllzRXU1VnZFK0VTWUQrUSticlZRUm4zWW9VWUVHT0l2ZXdyRzlsVk90WHVsQVRXbDlzd1FNeUloUVh2ekxVQW8wOGczVkw0U2wreVFDZz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.56_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk5aUWhYUjNNdStpNGhoMGE4V2JmcnI0R0dmUEsxV0gydlY2dlJ4ZjVML0M5cTRtejFPWjgrSjlxOWhMNTNPRDRUTExSZmlLVERPTm8xZ1RFOWJOY2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjU4MDMwCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC41NwpRRUMxSVAxTDJhZTdXc2NxMFphdENvRFBmTWhyMDlyNXNBQU55QXN6R1dENjRPQTBiSWFjb3JRcVRFRDI5cUFFaGdubkNlR3hzamhqSHAwRzlHbU1Cdz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.57_x64-setup.exe"
                                          }
                   }
 }

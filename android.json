@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.82",
-    "notes":  "Jarvis 35B: read from the drive (no preloading), so it holds less RAM; Jarvis runs on the 35B abliterated model (llama.cpp), 9B on Ollama stays the fallback; Changelog: 0.110.81 Chat Room local AI toolbox and E: drive move (shipped in 0.110.81 without a note)",
-    "pub_date":  "2026-12-26T03:41:17Z",
-    "url":  "files/Hub-0.110.82.apk"
+    "version":  "0.110.83",
+    "notes":  "Chat Room: the Hub\u0027s Update button really updates (installs as soon as downloaded, pausing running replies) instead of waiting for quiet minutes that never came",
+    "pub_date":  "2026-12-26T04:01:54Z",
+    "url":  "files/Hub-0.110.83.apk"
 }
