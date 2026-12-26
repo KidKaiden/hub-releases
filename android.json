@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.86",
-    "notes":  "Hub: the Chat Room phone app can read its update file (CORS header on /chatroom/android.json and the APK; it said \u0027Failed to fetch\u0027 and never updated)",
-    "pub_date":  "2026-12-26T04:42:49Z",
-    "url":  "files/Hub-0.110.86.apk"
+    "version":  "0.110.87",
+    "notes":  "Hub server: self-update works again (7-letter running code vs git\u0027s 8-letter short form never matched, so every update rolled back)",
+    "pub_date":  "2026-12-26T04:48:49Z",
+    "url":  "files/Hub-0.110.87.apk"
 }

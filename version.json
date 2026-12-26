@@ -1,5 +1,5 @@
 {
- "version": "0.110.86",
- "built": "2026-12-26T04:44:48.942Z",
- "notes": "Hub: the Chat Room phone app can read its update file (CORS header on /chatroom/android.json and the APK; it said 'Failed to fetch' and never updated)"
+ "version": "0.110.87",
+ "built": "2026-12-26T04:50:52.044Z",
+ "notes": "Hub server: self-update works again (7-letter running code vs git's 8-letter short form never matched, so every update rolled back)"
 }
