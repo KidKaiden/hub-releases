@@ -1,5 +1,5 @@
 {
- "version": "0.110.89",
- "built": "2026-12-26T05:37:29.623Z",
- "notes": "Hub AI: five pages (Chat, Models, Access, Automations, Toolbox) with their own addresses and a pill sub-menu"
+ "version": "0.110.90",
+ "built": "2026-12-26T06:45:23.615Z",
+ "notes": "Hub AI: Chat redone as a real AI chat, Toolbox shown not told"
 }
