@@ -1,5 +1,5 @@
 {
- "version": "0.110.81",
- "built": "2026-12-26T00:28:23.583Z",
- "notes": "Rules: finished and checked work goes into the release queue in the same turn, never held to ship with other work; Chat Room: local AI toolbox, May I? card, E: drive home move; To Do pages rebuilt (U1-U4): Today, Plan, task panel; tools/check-todo.mjs: browser check for the redesigned To Do (Today, rows, task panel, Plan, 4 sizes); Back button label follows every step in all apps: router #depth is state (was frozen after a fresh load); ﻿To Do: Today/top 3 as a tested rule, back-link bug recorded; To Do C1-C3: shared rules, store split, every connection tested"
+ "version": "0.110.82",
+ "built": "2026-12-26T03:43:50.479Z",
+ "notes": "Jarvis 35B: read from the drive (no preloading), so it holds less RAM; Jarvis runs on the 35B abliterated model (llama.cpp), 9B on Ollama stays the fallback; Changelog: 0.110.81 Chat Room local AI toolbox and E: drive move (shipped in 0.110.81 without a note)"
 }

@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.81",
-    "notes":  "Rules: finished and checked work goes into the release queue in the same turn, never held to ship with other work; Chat Room: local AI toolbox, May I? card, E: drive home move; To Do pages rebuilt (U1-U4): Today, Plan, task panel; tools/check-todo.mjs: browser check for the redesigned To Do (Today, rows, task panel, Plan, 4 sizes); Back button label follows every step in all apps: router #depth is state (was frozen after a fresh load); ﻿To Do: Today/top 3 as a tested rule, back-link bug recorded; To Do C1-C3: shared rules, store split, every connection tested",
-    "pub_date":  "2026-12-26T00:25:34Z",
+    "version":  "0.110.82",
+    "notes":  "Jarvis 35B: read from the drive (no preloading), so it holds less RAM; Jarvis runs on the 35B abliterated model (llama.cpp), 9B on Ollama stays the fallback; Changelog: 0.110.81 Chat Room local AI toolbox and E: drive move (shipped in 0.110.81 without a note)",
+    "pub_date":  "2026-12-26T03:41:17Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk5IeTRFT2J1YWsxQ3BybGIzMnovOXZIQUVPWFlUVjY1dFhMcFBwK0crOWNzMFFtSjV0WVR2Mjh3ak9jQWltVlJUVmFhRU9ZYzJra25raGtWVDZxd1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjQ0OTAxCWZpbGU6SHViXzAuMTEwLjgxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC44MQpYYllMVXZiWlh6QnhvQ1BkbXk2cUdzYmQwWis2d1YvUjI2ZWppOGdTTnpvVCtxYllISGdIZVFkMko0VUZCNkJLVzZUQXhNZmcxaFB0Zk5KNmE1TzZBUT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.81_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WlByNFcrejBNSDFlS0t4amUyTURNY3FIQTFDVTlzLzZsN2JMbDJEeFNJYlpiN3FjVzM3aytyWTM3S0kzcXJ0S1diZTZ4eHNUamFmNVRLMm9SMUR2ZkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjU2NjI4CWZpbGU6SHViXzAuMTEwLjgyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC44MgpnZWZ0KytpMEEwMXZ1V05ZUzdiZmJJVkN3UjNBSzE1bS9LSlAxaFpBSFlybGtGOWtrMEdSenV2MGtaSGp5Uk1udVVwdUMrMy9PZ1NKRDYvTHkwZDFDZz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.82_x64-setup.exe"
                                          }
                   }
 }
