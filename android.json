@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.90",
-    "notes":  "Hub AI: Chat redone as a real AI chat, Toolbox shown not told",
-    "pub_date":  "2026-12-26T06:43:22Z",
-    "url":  "files/Hub-0.110.90.apk"
+    "version":  "0.110.91",
+    "notes":  "Models switch: one owner-only red button that frees the graphics card, and proves it; Privacy: temporary email falls back to Guerrilla Mail when mail.tm has no addresses",
+    "pub_date":  "2026-12-27T14:03:56Z",
+    "url":  "files/Hub-0.110.91.apk"
 }
