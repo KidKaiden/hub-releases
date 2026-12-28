@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.94",
-    "notes":  "Fixed: Chat Room: an update that failed to download is tried again after ten minutes, and a downloaded one is no longer forgotten when the engine restarts.; Chat Room: the PC no longer signs you out when the Hub only refuses the address it used, so your phone keeps finding it.",
-    "pub_date":  "2026-12-28T05:02:34Z",
+    "version":  "0.110.95",
+    "notes":  "Models switch on your phone: the machine and terminal in one portrait screen, with a flat fallback for weak phones. The PC panel is unchanged.",
+    "pub_date":  "2026-12-28T05:27:41Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WlBza0tFbkRRa3dsTVZBVjNqbU9YQStWR3RCem5ZRkdWdGsreU14Y202SkwwQytMNzZhR2laOTZzem10UFNvNzZUN2ZGTUQ1ckNnRHd1cStLd0wraXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDM0MjgxCWZpbGU6SHViXzAuMTEwLjk0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC45NApjK2Z4d3NXTlpaS1FGV3hPOG50RHMxc0NOb3F0WTMrSG5NbE5tbUtnQ3hxcDRHa2RBSUVyR0FENGRLUG50U1ZUMWZvRGl1Z3BJeDFvZkRlclpndWZCZz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.94_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk9rNzBoR2Rjc2p2R0QyZjVUTEQ1NEpQOEpLaWV6ZHJYNWNqWVJLRis0NDY2c1hKcEc3eDF5NllVbGNaUDRob1FKZlpjSlR1T04xaVYrQ3BTTW1GMHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDM1ODA2CWZpbGU6SHViXzAuMTEwLjk1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC45NQpubkZhNU1uRDVGbTNENFFKK09TVHBqdENuSVFhQmY5cGFHYTI4aUp3OStjeWUxeENSSXZheFNsbVQ0TW1oVU45SGJ1bGlaOGNrTW16NG5CM09YaElCZz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.95_x64-setup.exe"
                                          }
                   }
 }

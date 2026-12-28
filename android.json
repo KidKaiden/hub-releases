@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.94",
-    "notes":  "Fixed: Chat Room: an update that failed to download is tried again after ten minutes, and a downloaded one is no longer forgotten when the engine restarts.; Chat Room: the PC no longer signs you out when the Hub only refuses the address it used, so your phone keeps finding it.",
-    "pub_date":  "2026-12-28T05:02:34Z",
-    "url":  "files/Hub-0.110.94.apk"
+    "version":  "0.110.95",
+    "notes":  "Models switch on your phone: the machine and terminal in one portrait screen, with a flat fallback for weak phones. The PC panel is unchanged.",
+    "pub_date":  "2026-12-28T05:27:41Z",
+    "url":  "files/Hub-0.110.95.apk"
 }
