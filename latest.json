@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.91",
-    "notes":  "Models switch: one owner-only red button that frees the graphics card, and proves it; Privacy: temporary email falls back to Guerrilla Mail when mail.tm has no addresses",
-    "pub_date":  "2026-12-27T14:03:56Z",
+    "version":  "0.110.92",
+    "notes":  "Fixed: Chat Room: the engine no longer stops for good. The app now restarts a dead or silent engine by itself, shows a clear banner while it does, and cleans up after itself when it closes. Opening Blender or a file from the Chat Room no longer closes with the app.; Chat Room on the phone: it shows when the PC link is lost or the Hub restarted, never opens the sign-in box twice, and a message you send again after a lost answer is not lost. Opening a file from the app now only reveals programs and scripts.",
+    "pub_date":  "2026-12-28T03:06:19Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkxPTVZzMVpUK1ZrMlBYNlhLd3BMa3dhWkZoRnczMHBhazBmc2E4bzA4YXJvb04rNnV2dkdjbFlueGZCb3dnQUh0dWFhbGVKcHZRTVNPcVplWlJmR0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzgwNDAyCWZpbGU6SHViXzAuMTEwLjkxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC45MQpJa0dlVVJ6cTBNS2xaTFhnZHJJS29qMStXVmUwYmZSbnhsZXplV3R5ZzFrZTMwVmdBeHFwY3ROMXBTd00zOVJzZEpMYUFxWFJ3WUhzMjdKSnlNV2VEZz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.91_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkdZbkdkOXRjZktDVkhER3c4SGJBb1JxRmlYck55clo4UkVCSUhwQjZYU1dUdEM1U0EwQktLQmtnT1pkVnNlbEFKOHBJcG14RVRiRTlCbnlhY1VJWGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDI3MzQwCWZpbGU6SHViXzAuMTEwLjkyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC45MgoyQWdSU0hGWUNpbkZoUDJPS00zRi9FdDU4TWRGckdNMUkzMzRmR24wdHcwM0JBZXE1RHRpUGFpOFRNUXVxS0s5OWJPc3YrSmJ1Q0o3NkQ1eUUwc09EQT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.92_x64-setup.exe"
                                          }
                   }
 }
