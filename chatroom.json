@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.64",
-    "notes":  "Agent guard: a hold on a file is lifted after the commit even when the folder comes from a variable",
-    "pub_date":  "2026-12-28T09:57:57Z",
+    "version":  "1.0.65",
+    "notes":  "Models Switch for Android is also on the public release page",
+    "pub_date":  "2026-12-28T11:48:38Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk1wcUZHUmI0NTlMRDNKT1BCb2dlMjFzbGdZQUNsTXhOa01EckJkMkNJQVBGclZWTXU1MDFyRnBVbEpLT0J2bno4U2R5RGR2cUdrZ1F1TWE2SC9PM1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUxODc0CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC42NAphSUltUlhVZWl6eWJpVTRCd3RyZUlDcDFEWXA4UGVmWXRzVjNxRzV1YzZNZHhRQ1psanpaOXl2MDhMeVhoYlBQTEFCTUNHbW0vazR3VEtNQTZqTkVCUT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.64_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkNEaEc5WTlMaWJGN1VXWmowU0s1c3RtMGtJWVFEUWRhV0FUUzBWR1lNdWtHc0JvN0s0L2FjS0JqbC90Wm8rNjBOUm8rR0FGdHU5R2liNWs2UWpBeEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDU4NTE1CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC42NQpHOFFaZnVOYzdyalZLVk01MEowZDlJZnVnQ0RSajFOQXV2SExwa0h5VE9DckYvUTBaSVBVVm8zYStRVytVWHFUSjdmTkdocE8rbGhaanpxSzBLemxCQT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.65_x64-setup.exe"
                                          }
                   }
 }

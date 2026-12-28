@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.98",
-    "notes":  "Agent guard: a hold on a file is lifted after the commit even when the folder comes from a variable",
-    "pub_date":  "2026-12-28T09:52:47Z",
-    "url":  "files/Hub-0.110.98.apk"
+    "version":  "0.110.99",
+    "notes":  "Models Switch for Android is also on the public release page",
+    "pub_date":  "2026-12-28T11:42:03Z",
+    "url":  "files/Hub-0.110.99.apk"
 }

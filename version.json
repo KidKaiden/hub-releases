@@ -1,5 +1,5 @@
 {
- "version": "0.110.98",
- "built": "2026-12-28T09:54:48.846Z",
- "notes": "Agent guard: a hold on a file is lifted after the commit even when the folder comes from a variable"
+ "version": "0.110.99",
+ "built": "2026-12-28T11:44:48.573Z",
+ "notes": "Models Switch for Android is also on the public release page"
 }

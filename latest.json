@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.98",
-    "notes":  "Agent guard: a hold on a file is lifted after the commit even when the folder comes from a variable",
-    "pub_date":  "2026-12-28T09:52:47Z",
+    "version":  "0.110.99",
+    "notes":  "Models Switch for Android is also on the public release page",
+    "pub_date":  "2026-12-28T11:42:03Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wkp2Y2J1VHJTcThsSnM4ZjJZd0NnNjhkZW5qcS8rT1hMVHkrTVd4VHBOVG15bVlVem1VUUEyWkFFR3A0Mi8za2xyWXlYbngwdjNHVkVpVnl4L0FFa2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUxNjg2CWZpbGU6SHViXzAuMTEwLjk4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC45OApVdGlNdlBqcnJhaXZ0Z3EwNTY3dWNnOUpERXZuVCt4enh2bTAybjZzU3NCZnNLWE1PZ25obU1uM3JTM0RMQUg4TTM0UU1sL2J6Vi9MWFBhZHlpUnRBUT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.98_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk95aFJrN3JleVZ3bW1pNU9wRkpuTmtRK0FqOWFHeWZPMkpYWUxLMzRBT1IvenY4MHFjMGdSYlg5cTFYeVJNY2dGSUhmZXdadkgzN3NPRm5YSGtxRmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDU4Mjg2CWZpbGU6SHViXzAuMTEwLjk5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC45OQp1N1I2endSdXFFeUQ1aE5GbnN4MGxCQS9tZ1p1UTRaMkdjeXl2bnhpVkI1U0l3NWZCQ1IrMTVkcjNuZi83bDdRVFlPK2M1eXhKNFVYbnlSZFdGV1NEUT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.99_x64-setup.exe"
                                          }
                   }
 }
