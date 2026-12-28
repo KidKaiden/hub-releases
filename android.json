@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.97",
-    "notes":  "One at a time is now enforced on this PC: file holds, push lock, one shared release queue",
-    "pub_date":  "2026-12-28T09:45:08Z",
-    "url":  "files/Hub-0.110.97.apk"
+    "version":  "0.110.98",
+    "notes":  "Agent guard: a hold on a file is lifted after the commit even when the folder comes from a variable",
+    "pub_date":  "2026-12-28T09:52:47Z",
+    "url":  "files/Hub-0.110.98.apk"
 }

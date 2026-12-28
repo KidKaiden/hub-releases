@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.63",
-    "notes":  "One at a time is now enforced on this PC: file holds, push lock, one shared release queue",
-    "pub_date":  "2026-12-28T09:50:56Z",
+    "version":  "1.0.64",
+    "notes":  "Agent guard: a hold on a file is lifted after the commit even when the folder comes from a variable",
+    "pub_date":  "2026-12-28T09:57:57Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk83TzE3Y3hOY3cvaXZDL2pXTFNJT3RYN1YzNG8wTS9HNnBqQ1NVNmdTRTM0K1d1eld1d1dQVDdZYmRaNEtackhtd0J6NXV6c2NScVlXWGxrT3RGaGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUxNDUzCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC42MwpLUW5iYitqMmJ0ZFZaOW4wb2dreGtjS1J2ZWJ5c2hUS3UraWU3ZzJDeVpqejhITnFyUWJOckxWcmhGYWJ5NGwxQWFLa1E2bHVMdFA3Z3FWekVvMW1BUT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.63_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk1wcUZHUmI0NTlMRDNKT1BCb2dlMjFzbGdZQUNsTXhOa01EckJkMkNJQVBGclZWTXU1MDFyRnBVbEpLT0J2bno4U2R5RGR2cUdrZ1F1TWE2SC9PM1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUxODc0CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC42NAphSUltUlhVZWl6eWJpVTRCd3RyZUlDcDFEWXA4UGVmWXRzVjNxRzV1YzZNZHhRQ1psanpaOXl2MDhMeVhoYlBQTEFCTUNHbW0vazR3VEtNQTZqTkVCUT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.64_x64-setup.exe"
                                          }
                   }
 }
