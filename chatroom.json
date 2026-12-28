@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.66",
-    "notes":  "Revert \"Release 0.110.96\"; Chat Room redesign (Finance look): the chat is the page; ï»¿World Link: laid out for every PC size and the phone, no dead space; ï»¿World Link backend: owner keeps a new password, health for every device, heartbeat and keep-awake, logs that roll; World Link redo: new look, the chain picture, and why the PC doesn\u0027t answer; Chat Room: subagents. Each account can run helpers (Agent tool) and a specialist team, shown in their own cards",
-    "pub_date":  "2026-12-28T14:54:21Z",
+    "version":  "1.0.67",
+    "notes":  "Hub relay: a PC that goes silent mid-file ends the phone\u0027s download with an error instead of hanging (30 s stall timer; a slow phone is not a stall)",
+    "pub_date":  "2026-12-28T15:04:21Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkkvNGRvcndUZWFHLzBhUmpZVU1zRnQ4L3p4NzEzVWloOHJ5eXVYd3BWMkZpZDA4Umc3WXQ1bVAwSVYxNzRzOFZZS0RUa2srSmUzOXk5Tm4yTlVyTlFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY5NjU4CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC42NgpuaEdDaXo5dk1maVRCeDFzcWM4bXZkRWY3OEY2MENsTlhReTZCQXhEbkwzZVhnSDVabkV3d1dCSUE2VHQyalkvK25oUFcyMnFyM1BidEVUdHNrellBUT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.66_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk1HWmc2ZVNBZTk1eTZ3ZS9YSUE1V2JBWXBWYmpGOGpldFR6c3MvK3U1V3I1S3A2dU5jbUUwWEhmNDlGdFNSbE05eUJhbUVuN0VrbTNnZytUWmRhN2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDcwMjU4CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC42NwpsYWxNZzNNaDhQRC8zRHdvTzhxMlA2ZG0zNTZQM1kxY3pacHcwcU9DNjJwR2tiT0Z5K2RXSTV3dE1VTjlDVzYwNWR4VXcwU0h2NFNmekFMNllaRUJDQT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.67_x64-setup.exe"
                                          }
                   }
 }
