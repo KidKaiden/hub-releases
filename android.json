@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.99",
-    "notes":  "Models Switch for Android is also on the public release page",
-    "pub_date":  "2026-12-28T11:42:03Z",
-    "url":  "files/Hub-0.110.99.apk"
+    "version":  "0.110.96",
+    "notes":  "Chat Room redesign (Finance look): the chat is the page; ﻿World Link: laid out for every PC size and the phone, no dead space; ﻿World Link backend: owner keeps a new password, health for every device, heartbeat and keep-awake, logs that roll; World Link redo: new look, the chain picture, and why the PC doesn\u0027t answer; Chat Room: subagents. Each account can run helpers (Agent tool) and a specialist team, shown in their own cards",
+    "pub_date":  "2026-12-28T14:41:07Z",
+    "url":  "files/Hub-0.110.96.apk"
 }
