@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.93",
-    "notes":  "Fixed: Chat Room: the Local AI no longer fails with \"this chat is too long\" when web pages or old messages fill its memory. It trims the oldest parts and tries again, and keeps your request whole.; Chat Room: the Local AI stops after 10 web look-ups and gives you an answer.",
-    "pub_date":  "2026-12-28T03:26:42Z",
-    "url":  "files/Hub-0.110.93.apk"
+    "version":  "0.110.94",
+    "notes":  "Fixed: Chat Room: an update that failed to download is tried again after ten minutes, and a downloaded one is no longer forgotten when the engine restarts.; Chat Room: the PC no longer signs you out when the Hub only refuses the address it used, so your phone keeps finding it.",
+    "pub_date":  "2026-12-28T05:02:34Z",
+    "url":  "files/Hub-0.110.94.apk"
 }

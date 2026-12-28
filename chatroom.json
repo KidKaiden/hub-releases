@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.61",
-    "notes":  "Fixed: Chat Room: the Local AI no longer fails with \"this chat is too long\" when web pages or old messages fill its memory. It trims the oldest parts and tries again, and keeps your request whole.; Chat Room: the Local AI stops after 10 web look-ups and gives you an answer.",
-    "pub_date":  "2026-12-28T03:33:55Z",
+    "version":  "1.0.62",
+    "notes":  "Fixed: Chat Room: an update that failed to download is tried again after ten minutes, and a downloaded one is no longer forgotten when the engine restarts.; Chat Room: the PC no longer signs you out when the Hub only refuses the address it used, so your phone keeps finding it.",
+    "pub_date":  "2026-12-28T05:08:23Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkdPTzF6RTJtWU1USWRyZ0FHZTJwN0JpTHBmTjU4UEFhNEtnTlFUZ0xUOXl4cHlZL3dIOWVqdnZtNXJ1S21vUVZSZ0VDNnlRbG5Ta3B6SmRHSTZ0cndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDI4ODM0CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC42MQpuZTJvZDdxZENJZ0R3MmVRSWgzRkF3YmZBZjM1WFpQRjM4anhCYXViOTZ5cUl0M1UvdkVvRnhOYmF0NFYvRW4ySjlITjNJL1J1MXdrQTU5Znp1c0ZBQT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.61_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkljcS9YMVowdjRZaUl4aEE1VXFNN2o4b1pOTnRkem8rK3Y1cDBrd0wvN2FyR3poTG16N1M5anNOa2R6QkZ2VXdkSk13TEduUlBsUnFicC9SY3NpM1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDM0NDk5CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC42MgpFZWJra3lpanIrVXpnMCtiN2FrVzQrbGdhM0lEYXlEeElpeHVub3N5YkJNYUx2WmYyMU80SXVKSm9BMHppQi8zM3lYRm9MVzhVMnNtT3Y4ZTl6ZC9BZz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.62_x64-setup.exe"
                                          }
                   }
 }
