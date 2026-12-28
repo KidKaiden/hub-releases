@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.96",
-    "notes":  "Models switch is now its own app on Windows and Android, with Get the app and Open buttons on the Hub card",
-    "pub_date":  "2026-12-28T09:31:46Z",
+    "version":  "0.110.97",
+    "notes":  "One at a time is now enforced on this PC: file holds, push lock, one shared release queue",
+    "pub_date":  "2026-12-28T09:45:08Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkdUK2lpRng1b2JKZnJBRG5UU1ZZZ2hJWnlMalhMU1I4N2IxUE9YRlcxQ3V1WERFTUx5MHdMVVlKYzZKcEljUksrU3d5TnpoZ1dQTUhkcU5XS2JZNmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUwNDU0CWZpbGU6SHViXzAuMTEwLjk2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC45NgprOU9SSUVCZ0VXMUZjLzZvUWZNUVJjZURuREltUUVidjFjNE42dURaZzV5L0Q5Y1krQmgxd3picGFheGwwV0JQUlF0VFViekRDMnQ0dllXRGdjc0dEQT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.96_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkVpZmFqbnliSkpKamVSdUZPeFlobUl4NVBVbW16NHJNendSZjMyaE91clVWZXNuRnBKZnpFZDg2UFRzY3QwUWhlNlZNc2FTNGwybUlLYk55a2ZGYndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUxMjI5CWZpbGU6SHViXzAuMTEwLjk3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC45Nwp1WndXaDRCY0psSnA3K3k1K2hXcmd1ZTQ3S1VsRUFDd1Aydm9CWTdDbk1xMHZLRDF0eUYvMXFwckZyeHcyZHRtVlB6RllVVkpmaytHbVRtaEplR2tCdz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.97_x64-setup.exe"
                                          }
                   }
 }

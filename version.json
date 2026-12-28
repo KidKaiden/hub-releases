@@ -1,5 +1,5 @@
 {
- "version": "0.110.96",
- "built": "2026-12-28T09:34:16.560Z",
- "notes": "Models switch is now its own app on Windows and Android, with Get the app and Open buttons on the Hub card"
+ "version": "0.110.97",
+ "built": "2026-12-28T09:47:10.970Z",
+ "notes": "One at a time is now enforced on this PC: file holds, push lock, one shared release queue"
 }

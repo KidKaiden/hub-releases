@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.62",
-    "notes":  "Fixed: Chat Room: an update that failed to download is tried again after ten minutes, and a downloaded one is no longer forgotten when the engine restarts.; Chat Room: the PC no longer signs you out when the Hub only refuses the address it used, so your phone keeps finding it.",
-    "pub_date":  "2026-12-28T05:08:23Z",
+    "version":  "1.0.63",
+    "notes":  "One at a time is now enforced on this PC: file holds, push lock, one shared release queue",
+    "pub_date":  "2026-12-28T09:50:56Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkljcS9YMVowdjRZaUl4aEE1VXFNN2o4b1pOTnRkem8rK3Y1cDBrd0wvN2FyR3poTG16N1M5anNOa2R6QkZ2VXdkSk13TEduUlBsUnFicC9SY3NpM1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDM0NDk5CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC42MgpFZWJra3lpanIrVXpnMCtiN2FrVzQrbGdhM0lEYXlEeElpeHVub3N5YkJNYUx2WmYyMU80SXVKSm9BMHppQi8zM3lYRm9MVzhVMnNtT3Y4ZTl6ZC9BZz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.62_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk83TzE3Y3hOY3cvaXZDL2pXTFNJT3RYN1YzNG8wTS9HNnBqQ1NVNmdTRTM0K1d1eld1d1dQVDdZYmRaNEtackhtd0J6NXV6c2NScVlXWGxrT3RGaGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUxNDUzCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC42MwpLUW5iYitqMmJ0ZFZaOW4wb2dreGtjS1J2ZWJ5c2hUS3UraWU3ZzJDeVpqejhITnFyUWJOckxWcmhGYWJ5NGwxQWFLa1E2bHVMdFA3Z3FWekVvMW1BUT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.63_x64-setup.exe"
                                          }
                   }
 }
