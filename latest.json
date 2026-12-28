@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.96",
-    "notes":  "Chat Room redesign (Finance look): the chat is the page; ﻿World Link: laid out for every PC size and the phone, no dead space; ﻿World Link backend: owner keeps a new password, health for every device, heartbeat and keep-awake, logs that roll; World Link redo: new look, the chain picture, and why the PC doesn\u0027t answer; Chat Room: subagents. Each account can run helpers (Agent tool) and a specialist team, shown in their own cards",
-    "pub_date":  "2026-12-28T14:41:07Z",
+    "version":  "0.110.100",
+    "notes":  "Revert \"Release 0.110.96\"; Chat Room redesign (Finance look): the chat is the page; ﻿World Link: laid out for every PC size and the phone, no dead space; ﻿World Link backend: owner keeps a new password, health for every device, heartbeat and keep-awake, logs that roll; World Link redo: new look, the chain picture, and why the PC doesn\u0027t answer; Chat Room: subagents. Each account can run helpers (Agent tool) and a specialist team, shown in their own cards",
+    "pub_date":  "2026-12-28T14:49:13Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkNQSmVBcGk2S2IwYTBndUZObHlwUEFJYTZEZEZ6MklMLzBsY04rYU1jSzFkc2J6TmRpUUd6N0R3NndmOEhWKzV1K2ZPaTlHMUt4dUFpdjg0alhVVkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY4OTg1CWZpbGU6SHViXzAuMTEwLjk2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExMC45NgpmMlNCaU1ySHlqOUN5em9sYys3TVdTcnNYRStmV0JnKzNyQXpzNGc3S2ZtK0J0UFp2T05PL2QybHAzUXVaczZTMXEzZjhZNG5zMzRvNTdhbVNBT0lDUT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.96_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wkd5dzhhTFhQTTZYQ3FxVGtjb1V1anlsSitiSEtja2tPcUZQdkFuUDJmbHB5Zk1NcUFPRVg1bTg5YkJnMzlSS1czL09SWnFHTVgyckQ1bmtQWncyVUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY5NDcyCWZpbGU6SHViXzAuMTEwLjEwMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMTAuMTAwCjhyb0hJNDA5ckxjQldFbzlOWXQwWUhrbmRsS0Z3cUxGQWJvSno3T3UxOW5zM1B4SmtRckMrcFE3aW9JSEkrNkQraWZSZjUrK2orTEVSM1d5ajNDbUJBPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.100_x64-setup.exe"
                                          }
                   }
 }
