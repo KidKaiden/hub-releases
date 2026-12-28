@@ -1,0 +1,11 @@
+{
+    "version":  "1.0.1",
+    "notes":  "Models switch is now its own app on Windows and Android, with Get the app and Open buttons on the Hub card",
+    "pub_date":  "2026-12-28T09:38:21Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkFPMlMycEhrVnVtSWJLVlZrbnRFKytJUS9PUWxtbjhpMUNYNExJcDF0azNBaGIyMENJTFVGdFBuOFFKblk0dkdPa0NXcEVZQmk4ZStVKzVZekZhendzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUwNjk1CWZpbGU6TW9kZWxzIFN3aXRjaF8xLjAuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjEKKzVYVW1DT0d5YUNndWpyeXo1R1RoS1p4MHlMem1xVkY0UGczVUduRVpOU21peCtjdHlZUlVXL0xGU3U3Q0ZQdVR0aitIVGVkdjVRWVZOQTNiazBJQ0E9PQo=",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Models-App_1.0.1_x64-setup.exe"
+                                         }
+                  }
+}

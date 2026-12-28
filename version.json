@@ -1,5 +1,5 @@
 {
- "version": "0.110.95",
- "built": "2026-12-28T05:30:09.001Z",
- "notes": "Models switch on your phone: the machine and terminal in one portrait screen, with a flat fallback for weak phones. The PC panel is unchanged."
+ "version": "0.110.96",
+ "built": "2026-12-28T09:34:16.560Z",
+ "notes": "Models switch is now its own app on Windows and Android, with Get the app and Open buttons on the Hub card"
 }
