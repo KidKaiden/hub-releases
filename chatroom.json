@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.70",
+    "version":  "1.0.71",
     "notes":  "Chat Room: plain messages no longer start Blender, pictures or computer control; Windows-MCP 0.9.1 start command and tool list fixed; Chat Room model cards: show how many abilities are actually tested next to can do N of 9; Chat Room model cards: when the Models switch is off, a button opens the Hub app on AI \u003e Models (browser if the app is not installed); Chat Room model cards say switched off when the Hub Models switch is off (they said ready); API gives modelsOff and blocked per model",
-    "pub_date":  "2026-12-31T05:50:29Z",
+    "pub_date":  "2026-12-31T05:59:16Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkNMWDY2SG01eU5KdlduRU1ZY2ZTVVYxcXhpTy9pdEF3OENQdForaVRXeHAxZHBrb1RoSU9PVngxUGJWKzVQVUc0Njg0eDYybWRuYXNNQWpsMVhReEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk2MjIzCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNzBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC43MApTQmZ0RnZ4ZWRweHRzeFdFbTZmVGJZZ2liWDhYanR1R0dOTlVlVjExdlF4Y0ZlY2ZhT0FtemVSZi9saklBMWFaeVd5bkFZZGhySXI1OHBFckpFalFBZz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.70_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wkxxd0MzempRa05qZEJBTFpFUHdLRk1YMXhYUG9KdE54bXZYeDliUHpQWUFqS1ZwZFlydTdLeGRNbzRGTzZ5Nk8yRlk3OERuQ2VTdk82cHJldUsrbWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk2NzU0CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNzFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC43MQpYdE55d0JxZlkzbkdTRXhNUGlYQS95WndaMWRrdHpRTUlDK05mQmdYNjNJcks3cndyeVVMU2piZkw3b2tpbGpWNDFBWEM2RUR6cE55TG9WQmRtQk5CUT09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.71_x64-setup.exe"
                                          }
                   }
 }

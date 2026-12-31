@@ -1,5 +1,5 @@
 {
- "version": "0.110.104",
- "built": "2026-12-31T05:42:47.472Z",
+ "version": "0.110.105",
+ "built": "2026-12-31T05:55:57.631Z",
  "notes": "Chat Room: plain messages no longer start Blender, pictures or computer control; Windows-MCP 0.9.1 start command and tool list fixed; Chat Room model cards: show how many abilities are actually tested next to can do N of 9; Chat Room model cards: when the Models switch is off, a button opens the Hub app on AI > Models (browser if the app is not installed); Chat Room model cards say switched off when the Hub Models switch is off (they said ready); API gives modelsOff and blocked per model"
 }

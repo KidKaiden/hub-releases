@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.104",
+    "version":  "0.110.105",
     "notes":  "Chat Room: plain messages no longer start Blender, pictures or computer control; Windows-MCP 0.9.1 start command and tool list fixed; Chat Room model cards: show how many abilities are actually tested next to can do N of 9; Chat Room model cards: when the Models switch is off, a button opens the Hub app on AI \u003e Models (browser if the app is not installed); Chat Room model cards say switched off when the Hub Models switch is off (they said ready); API gives modelsOff and blocked per model",
-    "pub_date":  "2026-12-31T05:38:21Z",
+    "pub_date":  "2026-12-31T05:53:52Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk1FQmtkaU9LSVJBSGRXMUxFREdBSUIvZ2RVWXBXbFlXNnVGMTlTclR1Zk5lanpVL3hTSHI4UG1KdG03NEZaaUx6VWlQd01hc1MwUXlHOUVhOHYxQUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk1NzYzCWZpbGU6SHViXzAuMTEwLjEwNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMTAuMTA0ClVPbUQvUEs0bXFBV0l0WC80elpDVWk3aHdDSWtLR3FRUVlKY2FDbG5qNGdLdk9YREFoR1FJeGo4UlV0bzRPYjVLWnFWZDNZU1FXem1VQWk3a0wvNkFRPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.104_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wkh0V0tqWjhMUEYxVlIwVXNFSjBnNWhOWld1Rkg0Vk9HWjhIelVUWHpQcjNONmFCQUJxUytLR1Z1Z0xIaHBIR2ZKRGZHM2lWZk5aa2c4QkR6Z0hINEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk2NTU2CWZpbGU6SHViXzAuMTEwLjEwNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMTAuMTA1CmZFRjdqbWNaM3BxZFlTMEg1OHcvL1UyMk1ieFJKdnphbW43TXptUkRndVQ3d1E3ZDFhL1phaEM0aElUdGdwYWdjdy8yejJ2OG9pTUQ3V0ZMcVdDS0N3PT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.105_x64-setup.exe"
                                          }
                   }
 }
