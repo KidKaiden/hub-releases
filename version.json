@@ -1,5 +1,5 @@
 {
- "version": "0.110.105",
- "built": "2026-12-31T05:55:57.631Z",
- "notes": "Chat Room: plain messages no longer start Blender, pictures or computer control; Windows-MCP 0.9.1 start command and tool list fixed; Chat Room model cards: show how many abilities are actually tested next to can do N of 9; Chat Room model cards: when the Models switch is off, a button opens the Hub app on AI > Models (browser if the app is not installed); Chat Room model cards say switched off when the Hub Models switch is off (they said ready); API gives modelsOff and blocked per model"
+ "version": "0.110.106",
+ "built": "2026-12-31T06:36:10.428Z",
+ "notes": "Improved: Chat Room on the phone: Settings, menus, the message box, waiting messages and the preview are laid out for a phone.; Chat Room: a link can no longer switch the app to another Hub without asking.. Fixed: Chat Room on the phone: send photos, videos and files, and save them to your phone.; Chat Room on the phone: the preview opens and closes properly, buttons no longer sit on top of each other, and Back works.; Chat Room phone app: it has the same version number as the PC, and tells you when an update is ready.; Chat Room: messages are not lost or sent twice on a weak connection.; Hub on the phone: the AI button no longer covers buttons, Back closes only the photo editor, and light mode words are easier to read."
 }

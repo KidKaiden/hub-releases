@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.105",
-    "notes":  "Chat Room: plain messages no longer start Blender, pictures or computer control; Windows-MCP 0.9.1 start command and tool list fixed; Chat Room model cards: show how many abilities are actually tested next to can do N of 9; Chat Room model cards: when the Models switch is off, a button opens the Hub app on AI \u003e Models (browser if the app is not installed); Chat Room model cards say switched off when the Hub Models switch is off (they said ready); API gives modelsOff and blocked per model",
-    "pub_date":  "2026-12-31T05:53:52Z",
+    "version":  "0.110.106",
+    "notes":  "Improved: Chat Room on the phone: Settings, menus, the message box, waiting messages and the preview are laid out for a phone.; Chat Room: a link can no longer switch the app to another Hub without asking.. Fixed: Chat Room on the phone: send photos, videos and files, and save them to your phone.; Chat Room on the phone: the preview opens and closes properly, buttons no longer sit on top of each other, and Back works.; Chat Room phone app: it has the same version number as the PC, and tells you when an update is ready.; Chat Room: messages are not lost or sent twice on a weak connection.; Hub on the phone: the AI button no longer covers buttons, Back closes only the photo editor, and light mode words are easier to read.",
+    "pub_date":  "2026-12-31T06:32:25Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wkh0V0tqWjhMUEYxVlIwVXNFSjBnNWhOWld1Rkg0Vk9HWjhIelVUWHpQcjNONmFCQUJxUytLR1Z1Z0xIaHBIR2ZKRGZHM2lWZk5aa2c4QkR6Z0hINEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk2NTU2CWZpbGU6SHViXzAuMTEwLjEwNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMTAuMTA1CmZFRjdqbWNaM3BxZFlTMEg1OHcvL1UyMk1ieFJKdnphbW43TXptUkRndVQ3d1E3ZDFhL1phaEM0aElUdGdwYWdjdy8yejJ2OG9pTUQ3V0ZMcVdDS0N3PT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.105_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wkw1SnZ6dkJtSnY5dkJFM2lRQTF2dFRFeUkrYUNpSjg4NFF5cy9iTVBZR1JXZ1ZpU3FodzdSRUxiTHJacm1iN2JNK293V0VzYlI4dzZjcENHY2R2VndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk4OTY4CWZpbGU6SHViXzAuMTEwLjEwNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMTAuMTA2CnNrdTRacTladiswYnR2WS9WQ1BzakJZZHBKZWMvVGozTW95emdnRjhMaU9jOHMyTzA3NXdtdEpwUUczQitLL2s0NGN2WUhhVDQwT0g5MGpjeTUzVkF3PT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.106_x64-setup.exe"
                                          }
                   }
 }
