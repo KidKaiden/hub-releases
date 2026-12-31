@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.69",
-    "notes":  "Agent rules in numbered parts, all read with no size limit; the Chat Room app no longer drops the rules when they pass 6000 characters",
-    "pub_date":  "2026-12-31T02:19:59Z",
+    "version":  "1.0.70",
+    "notes":  "New: Models Switch opens as a pop-up over the Hub, on the AI \u003e Models and Toolbox pages.; The Hub Android app downloads and installs Models Switch by itself, without the browser.; The Models Switch download page has a QR code for your phone, the right steps and a note for iPhone.. Improved: Models Switch fills in your Hub\u0027s address, fits small laptops, and shows its version and updates in a strip under the machine.. Fixed: Get the Android app no longer ends on the Hub website.; Models Switch updates no longer close the window while you use it, and no longer stay on \"tap to allow\".; Chat Room: hover, click or tap a name to see its usage without stopping it. Only a double click on a PC stops someone.",
+    "pub_date":  "2026-12-31T02:29:13Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk9kd1VERG1sR3c1MnlGcDNtT3FwUEdSWi9FZERGU1NTSFlDazc1RnZPMk0wTVhZUGtHdFpIQW1RV21VcVZZOFZUU3d4czU4OFpwQTRIaDhlam5IY3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjgzNTk3CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC42OQpGNWRSbEMrdk5zT2drZ0toRjdnWmt2OHhFbEUzZmtvblVGOVYyblZyRG0wOFlNcUxyRXJNeEExdk5kcnFlelNRbWw2eVF1aVgzQXVScDJUek9KZUFDZz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.69_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WktIYjF1eEl5MmRqRXdtNVdvc0VyMWdObFRoSEhHLzNmbUlBaWEyV1ZVdzI4SEE2SlJibm9XK1Q4UGZmZUhVaDRSNU9kQ3FpY0crbnBWbnlCYUVma2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njg0MTUxCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNzBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC43MAp1aGlRWndMaERWaE9wcW9wWnc2Z0N2bzl4Q1BqZFREckQ5YjhpQzFQT1RBZWgyUWtqZm5raTFpOUpSQXdzUDhTZm1Td0c2aVIvcWQwV3JvZUR1alpCZz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.70_x64-setup.exe"
                                          }
                   }
 }

@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.103",
-    "notes":  "Agent rules in numbered parts, all read with no size limit; the Chat Room app no longer drops the rules when they pass 6000 characters",
-    "pub_date":  "2026-12-31T02:13:00Z",
-    "url":  "files/Hub-0.110.103.apk"
+    "version":  "0.110.104",
+    "notes":  "New: Models Switch opens as a pop-up over the Hub, on the AI \u003e Models and Toolbox pages.; The Hub Android app downloads and installs Models Switch by itself, without the browser.; The Models Switch download page has a QR code for your phone, the right steps and a note for iPhone.. Improved: Models Switch fills in your Hub\u0027s address, fits small laptops, and shows its version and updates in a strip under the machine.. Fixed: Get the Android app no longer ends on the Hub website.; Models Switch updates no longer close the window while you use it, and no longer stay on \"tap to allow\".; Chat Room: hover, click or tap a name to see its usage without stopping it. Only a double click on a PC stops someone.",
+    "pub_date":  "2026-12-31T02:21:11Z",
+    "url":  "files/Hub-0.110.104.apk"
 }
