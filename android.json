@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.101",
-    "notes":  "Hub relay: a PC that goes silent mid-file ends the phone\u0027s download with an error instead of hanging (30 s stall timer; a slow phone is not a stall)",
-    "pub_date":  "2026-12-28T14:59:11Z",
-    "url":  "files/Hub-0.110.101.apk"
+    "version":  "0.110.102",
+    "notes":  "Hub moved to E:\\HUB: old folder paths replaced in code defaults, scripts and docs; agent rules: own working folder per agent, the upload room, the Bin",
+    "pub_date":  "2026-12-31T01:33:02Z",
+    "url":  "files/Hub-0.110.102.apk"
 }

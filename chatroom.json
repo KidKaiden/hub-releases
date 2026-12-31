@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.67",
-    "notes":  "Hub relay: a PC that goes silent mid-file ends the phone\u0027s download with an error instead of hanging (30 s stall timer; a slow phone is not a stall)",
-    "pub_date":  "2026-12-28T15:04:21Z",
+    "version":  "1.0.68",
+    "notes":  "Hub moved to E:\\HUB: old folder paths replaced in code defaults, scripts and docs; agent rules: own working folder per agent, the upload room, the Bin",
+    "pub_date":  "2026-12-31T01:39:33Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk1HWmc2ZVNBZTk1eTZ3ZS9YSUE1V2JBWXBWYmpGOGpldFR6c3MvK3U1V3I1S3A2dU5jbUUwWEhmNDlGdFNSbE05eUJhbUVuN0VrbTNnZytUWmRhN2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDcwMjU4CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC42NwpsYWxNZzNNaDhQRC8zRHdvTzhxMlA2ZG0zNTZQM1kxY3pacHcwcU9DNjJwR2tiT0Z5K2RXSTV3dE1VTjlDVzYwNWR4VXcwU0h2NFNmekFMNllaRUJDQT09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.67_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk5tQkVZY3BoR3M4aXRYQkluZHpiaHhOcmtjUGtLNVB4T0Q1dkIzdWl1cDNDSEJBcXJYVjlQNGtndmtsekFGcDRRN2gwQytyWDN0OGN3OEYxK2laYmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjgxMTcxCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC42OApsMVpURm9QRWc4N2djbDNwTGl0QVd2N1FZRzJKOW9ZVUkwbTRhRG5GeHRKbFZaeDExZ3ZxYjNCUnFTVkJ5VWNaS1pFdVFUL3BDeWF4T2JwNkNjS1BCdz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.68_x64-setup.exe"
                                          }
                   }
 }

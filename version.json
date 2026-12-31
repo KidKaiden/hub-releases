@@ -1,5 +1,5 @@
 {
- "version": "0.110.101",
- "built": "2026-12-28T15:01:12.347Z",
- "notes": "Hub relay: a PC that goes silent mid-file ends the phone's download with an error instead of hanging (30 s stall timer; a slow phone is not a stall)"
+ "version": "0.110.102",
+ "built": "2026-12-31T01:35:24.145Z",
+ "notes": "Hub moved to E:\\HUB: old folder paths replaced in code defaults, scripts and docs; agent rules: own working folder per agent, the upload room, the Bin"
 }

@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.101",
-    "notes":  "Hub relay: a PC that goes silent mid-file ends the phone\u0027s download with an error instead of hanging (30 s stall timer; a slow phone is not a stall)",
-    "pub_date":  "2026-12-28T14:59:11Z",
+    "version":  "0.110.102",
+    "notes":  "Hub moved to E:\\HUB: old folder paths replaced in code defaults, scripts and docs; agent rules: own working folder per agent, the upload room, the Bin",
+    "pub_date":  "2026-12-31T01:33:02Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WktiVkNib3JGWHE2eWdjQ3FpTUpmdmxXblJ0SGx0WmttMkFIMlJpdFR1TEVqd2pIVmVUR25Uc2tMaWwxRy9FeVlKdEUrKzQ2NkM0MVd1dVpES0RkSFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDcwMDcwCWZpbGU6SHViXzAuMTEwLjEwMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMTAuMTAxClkyZUhlZXJJZG5QdU8wRmhIZHlFZm9NeFBocmV0OGlVZENTVVh5bjVtZ24zMy9TWUZjOHlHQ2lUbmpyajY5ZXhUaWlhbWNCd0h6eG5LVWZ5OVNhWUNBPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.101_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkZtdXJHZFN3MDNMakVBR05Dd2lUNWVuVGdzZmVFOWdCb2xGNU5tSTJ4RzNYdHJ1MW1TRGhIaUZkU1dibUhYeE8razI1dkJPNWdOV2Mxc0hxNE9KQVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjgwOTIyCWZpbGU6SHViXzAuMTEwLjEwMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMTAuMTAyCkcrV2x1ZzNjT1RtRWt3bEYzUCtPMVE0eExzdU9oamVmUEg4S3d2cU0rMG9JaFRWM09CbnB2MGNQVUFPOTBhUUNtQkFjQnByeHhmUVlZWUI5em1Vd0RBPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.102_x64-setup.exe"
                                          }
                   }
 }
