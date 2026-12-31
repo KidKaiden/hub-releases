@@ -1,5 +1,5 @@
 {
  "version": "0.110.104",
- "built": "2026-12-31T02:24:31.166Z",
- "notes": "New: Models Switch opens as a pop-up over the Hub, on the AI > Models and Toolbox pages.; The Hub Android app downloads and installs Models Switch by itself, without the browser.; The Models Switch download page has a QR code for your phone, the right steps and a note for iPhone.. Improved: Models Switch fills in your Hub's address, fits small laptops, and shows its version and updates in a strip under the machine.. Fixed: Get the Android app no longer ends on the Hub website.; Models Switch updates no longer close the window while you use it, and no longer stay on \"tap to allow\".; Chat Room: hover, click or tap a name to see its usage without stopping it. Only a double click on a PC stops someone."
+ "built": "2026-12-31T05:42:47.472Z",
+ "notes": "Chat Room: plain messages no longer start Blender, pictures or computer control; Windows-MCP 0.9.1 start command and tool list fixed; Chat Room model cards: show how many abilities are actually tested next to can do N of 9; Chat Room model cards: when the Models switch is off, a button opens the Hub app on AI > Models (browser if the app is not installed); Chat Room model cards say switched off when the Hub Models switch is off (they said ready); API gives modelsOff and blocked per model"
 }

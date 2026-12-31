@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.2",
-    "notes":  "New: Models Switch opens as a pop-up over the Hub, on the AI \u003e Models and Toolbox pages.; The Hub Android app downloads and installs Models Switch by itself, without the browser.; The Models Switch download page has a QR code for your phone, the right steps and a note for iPhone.. Improved: Models Switch fills in your Hub\u0027s address, fits small laptops, and shows its version and updates in a strip under the machine.. Fixed: Get the Android app no longer ends on the Hub website.; Models Switch updates no longer close the window while you use it, and no longer stay on \"tap to allow\".; Chat Room: hover, click or tap a name to see its usage without stopping it. Only a double click on a PC stops someone.",
-    "pub_date":  "2026-12-31T02:33:03Z",
+    "version":  "1.0.1",
+    "notes":  "Models switch is now its own app on Windows and Android, with Get the app and Open buttons on the Hub card",
+    "pub_date":  "2026-12-28T09:38:21Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkhLcTFaU3pJR3RqelorS1lKaUR1Y2FqL1BQMHBCNHJsbGhlZ0tyVk54V1BvOUNGZncwUkZJV1BaYWZvSXorQTRJcWhsSTJJak5iL0VtdkM2UEErcndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njg0Mzc3CWZpbGU6TW9kZWxzIFN3aXRjaF8xLjAuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjIKdGYxdWlLdmNQbmE0ZURyWXFnNE9ldmVOVlpjdW1tTHhQVzFtR2I4S295Sk5zWXlKOVRoeE5NZi9wNFZlQVkySnk5SlRYY2FsK2ViNVhWem1nemQzQUE9PQo=",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Models-App_1.0.2_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkFPMlMycEhrVnVtSWJLVlZrbnRFKytJUS9PUWxtbjhpMUNYNExJcDF0azNBaGIyMENJTFVGdFBuOFFKblk0dkdPa0NXcEVZQmk4ZStVKzVZekZhendzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUwNjk1CWZpbGU6TW9kZWxzIFN3aXRjaF8xLjAuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjEKKzVYVW1DT0d5YUNndWpyeXo1R1RoS1p4MHlMem1xVkY0UGczVUduRVpOU21peCtjdHlZUlVXL0xGU3U3Q0ZQdVR0aitIVGVkdjVRWVZOQTNiazBJQ0E9PQo=",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Models-App_1.0.1_x64-setup.exe"
                                          }
                   }
 }

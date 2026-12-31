@@ -1,10 +1,10 @@
 {
     "version":  "0.110.104",
-    "notes":  "New: Models Switch opens as a pop-up over the Hub, on the AI \u003e Models and Toolbox pages.; The Hub Android app downloads and installs Models Switch by itself, without the browser.; The Models Switch download page has a QR code for your phone, the right steps and a note for iPhone.. Improved: Models Switch fills in your Hub\u0027s address, fits small laptops, and shows its version and updates in a strip under the machine.. Fixed: Get the Android app no longer ends on the Hub website.; Models Switch updates no longer close the window while you use it, and no longer stay on \"tap to allow\".; Chat Room: hover, click or tap a name to see its usage without stopping it. Only a double click on a PC stops someone.",
-    "pub_date":  "2026-12-31T02:21:11Z",
+    "notes":  "Chat Room: plain messages no longer start Blender, pictures or computer control; Windows-MCP 0.9.1 start command and tool list fixed; Chat Room model cards: show how many abilities are actually tested next to can do N of 9; Chat Room model cards: when the Models switch is off, a button opens the Hub app on AI \u003e Models (browser if the app is not installed); Chat Room model cards say switched off when the Hub Models switch is off (they said ready); API gives modelsOff and blocked per model",
+    "pub_date":  "2026-12-31T05:38:21Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkR2R0FKemJiNll0UG9CU3IxYmhEVVVxK291L1UrWUlRMWxWMnU2SENCanYrY2xSS1pGT1JjeE0yS3BPZnl1UmsvRGJFNzdiSFgrYVBDc2t1YytZTHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjgzODY5CWZpbGU6SHViXzAuMTEwLjEwNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMTAuMTA0CjlySVQ5aTZPMXhDV0pMSTE3WHVvNUE0NEJTUzdFbW82UFNDbk5XSFBvbWxya0xMdHdmQVF6a0F0SGl1L01PRlhoaWJzM3NHSy9vaGRxUCt3T3NlZkFRPT0K",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk1FQmtkaU9LSVJBSGRXMUxFREdBSUIvZ2RVWXBXbFlXNnVGMTlTclR1Zk5lanpVL3hTSHI4UG1KdG03NEZaaUx6VWlQd01hc1MwUXlHOUVhOHYxQUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk1NzYzCWZpbGU6SHViXzAuMTEwLjEwNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMTAuMTA0ClVPbUQvUEs0bXFBV0l0WC80elpDVWk3aHdDSWtLR3FRUVlKY2FDbG5qNGdLdk9YREFoR1FJeGo4UlV0bzRPYjVLWnFWZDNZU1FXem1VQWk3a0wvNkFRPT0K",
                                              "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.104_x64-setup.exe"
                                          }
                   }
