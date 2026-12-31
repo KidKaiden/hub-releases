@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.68",
-    "notes":  "Hub moved to E:\\HUB: old folder paths replaced in code defaults, scripts and docs; agent rules: own working folder per agent, the upload room, the Bin",
-    "pub_date":  "2026-12-31T01:39:33Z",
+    "version":  "1.0.69",
+    "notes":  "Agent rules in numbered parts, all read with no size limit; the Chat Room app no longer drops the rules when they pass 6000 characters",
+    "pub_date":  "2026-12-31T02:19:59Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk5tQkVZY3BoR3M4aXRYQkluZHpiaHhOcmtjUGtLNVB4T0Q1dkIzdWl1cDNDSEJBcXJYVjlQNGtndmtsekFGcDRRN2gwQytyWDN0OGN3OEYxK2laYmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjgxMTcxCWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC42OApsMVpURm9QRWc4N2djbDNwTGl0QVd2N1FZRzJKOW9ZVUkwbTRhRG5GeHRKbFZaeDExZ3ZxYjNCUnFTVkJ5VWNaS1pFdVFUL3BDeWF4T2JwNkNjS1BCdz09Cg==",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.68_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk9kd1VERG1sR3c1MnlGcDNtT3FwUEdSWi9FZERGU1NTSFlDazc1RnZPMk0wTVhZUGtHdFpIQW1RV21VcVZZOFZUU3d4czU4OFpwQTRIaDhlam5IY3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjgzNTk3CWZpbGU6Q2xhdWRlIENoYXQgUm9vbV8xLjAuNjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC42OQpGNWRSbEMrdk5zT2drZ0toRjdnWmt2OHhFbEUzZmtvblVGOVYyblZyRG0wOFlNcUxyRXJNeEExdk5kcnFlelNRbWw2eVF1aVgzQXVScDJUek9KZUFDZz09Cg==",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Claude-Chat-Room_1.0.69_x64-setup.exe"
                                          }
                   }
 }

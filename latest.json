@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.102",
-    "notes":  "Hub moved to E:\\HUB: old folder paths replaced in code defaults, scripts and docs; agent rules: own working folder per agent, the upload room, the Bin",
-    "pub_date":  "2026-12-31T01:33:02Z",
+    "version":  "0.110.103",
+    "notes":  "Agent rules in numbered parts, all read with no size limit; the Chat Room app no longer drops the rules when they pass 6000 characters",
+    "pub_date":  "2026-12-31T02:13:00Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkZtdXJHZFN3MDNMakVBR05Dd2lUNWVuVGdzZmVFOWdCb2xGNU5tSTJ4RzNYdHJ1MW1TRGhIaUZkU1dibUhYeE8razI1dkJPNWdOV2Mxc0hxNE9KQVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjgwOTIyCWZpbGU6SHViXzAuMTEwLjEwMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMTAuMTAyCkcrV2x1ZzNjT1RtRWt3bEYzUCtPMVE0eExzdU9oamVmUEg4S3d2cU0rMG9JaFRWM09CbnB2MGNQVUFPOTBhUUNtQkFjQnByeHhmUVlZWUI5em1Vd0RBPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.102_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4Wk5HTHRzL3JaQk1oSEdIcFR6RHBCaUJOUjR2cHRWZUJsUDh1NldSaVpEVzBnY3laMndEREtBTzdjS2J5V0RPazNHUjVDUHBTUWFXaHRDUDdBZ2l2QmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjgzMzkwCWZpbGU6SHViXzAuMTEwLjEwM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMTAuMTAzCjVmWG5xallmY0p3alVIME9Ub0wyQ2loVU1oZUhDNlBWNXVKcEszM29NUERzOEdWYWJSbUVZbVR0SmlBVDEwMHZrMG9Md0kwVDZFYkpnMUU0LzBaK0JnPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.103_x64-setup.exe"
                                          }
                   }
 }

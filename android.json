@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.102",
-    "notes":  "Hub moved to E:\\HUB: old folder paths replaced in code defaults, scripts and docs; agent rules: own working folder per agent, the upload room, the Bin",
-    "pub_date":  "2026-12-31T01:33:02Z",
-    "url":  "files/Hub-0.110.102.apk"
+    "version":  "0.110.103",
+    "notes":  "Agent rules in numbered parts, all read with no size limit; the Chat Room app no longer drops the rules when they pass 6000 characters",
+    "pub_date":  "2026-12-31T02:13:00Z",
+    "url":  "files/Hub-0.110.103.apk"
 }

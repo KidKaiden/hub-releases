@@ -1,5 +1,5 @@
 {
- "version": "0.110.102",
- "built": "2026-12-31T01:35:24.145Z",
- "notes": "Hub moved to E:\\HUB: old folder paths replaced in code defaults, scripts and docs; agent rules: own working folder per agent, the upload room, the Bin"
+ "version": "0.110.103",
+ "built": "2026-12-31T02:16:36.416Z",
+ "notes": "Agent rules in numbered parts, all read with no size limit; the Chat Room app no longer drops the rules when they pass 6000 characters"
 }
