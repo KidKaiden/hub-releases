@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.107",
-    "notes":  "Browser extension 2.0: delete cookies you do not need (with Undo), better cookie pop-up refusal, sign-up filling that works on more sites, and the email code or link shows on the page. Privacy is now one place: Accounts (edit, export, change password), Browsers and Apps. Download the extension again from Hub \u003e Privacy and press Reload on it.",
-    "pub_date":  "2027-01-01T01:37:22Z",
-    "url":  "files/Hub-0.110.107.apk"
+    "version":  "0.110.108",
+    "notes":  "Saved accounts now keep the web address of the site, with a button to open its sign-in page. The extension fills username boxes and password-only steps, and offers Unlock to fill when locked. Download the extension again from Hub \u003e Privacy.",
+    "pub_date":  "2027-01-01T02:23:45Z",
+    "url":  "files/Hub-0.110.108.apk"
 }
