@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.110",
-    "notes":  "Phone: Hub fills and saves passwords on Android (autofill with fingerprint), and the extension 2.3.0 runs on Firefox for Android",
-    "pub_date":  "2027-01-01T04:09:12Z",
+    "version":  "0.110.111",
+    "notes":  "New: Chat Room: send a message while an account is working and it answers straight away. The job carries on unless your message changes it.; Chat Room: both accounts work at the same time. Handing over with @Name starts the other one while the first carries on.. Improved: Chat Room: typing stop (or stop and a name) stops at once. The Local AI reads new messages between its steps.. Fixed: Chat Room: the context meter showed the memory as five times fuller than it was.",
+    "pub_date":  "2027-01-01T04:29:17Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkNkRHRZL29DMDl0c201a1lxZ0puVktWRk5oZTBFWkYvY2Z3ZEQxbG54MnNOWFEwNHV1UTV1R0lNcVViWVdsT0RHb2Nqb1FnNURWMGcyaTFvem1IZFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzc2Njc2CWZpbGU6SHViXzAuMTEwLjExMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMTAuMTEwCjVlZjRFTGdWb1JvdEVCZjcrczZVSDlRRUZTcGFzSGcvV2M0cmFuMGtlYVJLeWNDZi9IWXdmeEVMRHhRa3NwZ3BKTGhjNyt6RWc0eTVVUmpiTUdzTENBPT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.110_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkNPWC9zNkRNUmZiNDU4RXZZQTZmM2M0SlVLclF1YkRjR3hpZGJ1Rmh0eGk4TG9ONFptSW9ZWWV3V1pkR09ORnAyRTBOenV6NVVBN2kwVFJPRDRna2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzc3OTQ5CWZpbGU6SHViXzAuMTEwLjExMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMTAuMTExCnZmdkw2UTlueUsybFNaMFFQSzFsTDJ3bDRBQXRRV3lHQ3J6N0kxUjBYcXQ3ZFJOQVJmQ2xJZ2JabUM2MThVUlhyeDFmMWtnUFVoalRsM1dYS1dLeEJ3PT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.111_x64-setup.exe"
                                          }
                   }
 }

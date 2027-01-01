@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.110",
-    "notes":  "Phone: Hub fills and saves passwords on Android (autofill with fingerprint), and the extension 2.3.0 runs on Firefox for Android",
-    "pub_date":  "2027-01-01T04:09:12Z",
-    "url":  "files/Hub-0.110.110.apk"
+    "version":  "0.110.111",
+    "notes":  "New: Chat Room: send a message while an account is working and it answers straight away. The job carries on unless your message changes it.; Chat Room: both accounts work at the same time. Handing over with @Name starts the other one while the first carries on.. Improved: Chat Room: typing stop (or stop and a name) stops at once. The Local AI reads new messages between its steps.. Fixed: Chat Room: the context meter showed the memory as five times fuller than it was.",
+    "pub_date":  "2027-01-01T04:29:17Z",
+    "url":  "files/Hub-0.110.111.apk"
 }
