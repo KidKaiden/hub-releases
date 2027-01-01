@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.108",
-    "notes":  "Saved accounts now keep the web address of the site, with a button to open its sign-in page. The extension fills username boxes and password-only steps, and offers Unlock to fill when locked. Download the extension again from Hub \u003e Privacy.",
-    "pub_date":  "2027-01-01T02:23:45Z",
-    "url":  "files/Hub-0.110.108.apk"
+    "version":  "0.110.109",
+    "notes":  "Privacy fixes from the audit: a page can\u0027t use the identity button to get a password; a browser\u0027s save never writes over a saved account; cookie refusal in six more languages and never a paid one; password change, sign-out, mail fallback and price reading fixed (extension 2.2.0)",
+    "pub_date":  "2027-01-01T03:09:46Z",
+    "url":  "files/Hub-0.110.109.apk"
 }

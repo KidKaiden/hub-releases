@@ -1,5 +1,5 @@
 {
- "version": "0.110.108",
- "built": "2027-01-01T02:25:49.578Z",
- "notes": "Saved accounts now keep the web address of the site, with a button to open its sign-in page. The extension fills username boxes and password-only steps, and offers Unlock to fill when locked. Download the extension again from Hub > Privacy."
+ "version": "0.110.109",
+ "built": "2027-01-01T03:11:47.732Z",
+ "notes": "Privacy fixes from the audit: a page can't use the identity button to get a password; a browser's save never writes over a saved account; cookie refusal in six more languages and never a paid one; password change, sign-out, mail fallback and price reading fixed (extension 2.2.0)"
 }
