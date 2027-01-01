@@ -1,6 +1,6 @@
 {
-    "version":  "0.110.109",
-    "notes":  "Privacy fixes from the audit: a page can\u0027t use the identity button to get a password; a browser\u0027s save never writes over a saved account; cookie refusal in six more languages and never a paid one; password change, sign-out, mail fallback and price reading fixed (extension 2.2.0)",
-    "pub_date":  "2027-01-01T03:09:46Z",
-    "url":  "files/Hub-0.110.109.apk"
+    "version":  "0.110.110",
+    "notes":  "Phone: Hub fills and saves passwords on Android (autofill with fingerprint), and the extension 2.3.0 runs on Firefox for Android",
+    "pub_date":  "2027-01-01T04:09:12Z",
+    "url":  "files/Hub-0.110.110.apk"
 }

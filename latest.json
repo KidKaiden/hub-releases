@@ -1,11 +1,11 @@
 {
-    "version":  "0.110.109",
-    "notes":  "Privacy fixes from the audit: a page can\u0027t use the identity button to get a password; a browser\u0027s save never writes over a saved account; cookie refusal in six more languages and never a paid one; password change, sign-out, mail fallback and price reading fixed (extension 2.2.0)",
-    "pub_date":  "2027-01-01T03:09:46Z",
+    "version":  "0.110.110",
+    "notes":  "Phone: Hub fills and saves passwords on Android (autofill with fingerprint), and the extension 2.3.0 runs on Firefox for Android",
+    "pub_date":  "2027-01-01T04:09:12Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkI3NDBxdW43cEJELzFLVXlsT0RLR01QbnpDU1B6ZHdJZDYwRkFCWU5CS2xyS01XVnFtOForRGR2M2JjcDNlTjgrcVJKY2dQRFl6NWlVaysxNlNDM1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzczMTA2CWZpbGU6SHViXzAuMTEwLjEwOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMTAuMTA5Cjk4YWxQazNEa0w5clZyTmEzWmdqMHh2K1Z4bUdyUjJka2hKV1RudGlVbGptbXFqbEw1b215cXFHeldVcEFyaEFEbmNIV0tJdWNoaS9Zc2s1d2RDZUJ3PT0K",
-                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.109_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVktPRXdNVnd4WkNkRHRZL29DMDl0c201a1lxZ0puVktWRk5oZTBFWkYvY2Z3ZEQxbG54MnNOWFEwNHV1UTV1R0lNcVViWVdsT0RHb2Nqb1FnNURWMGcyaTFvem1IZFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzc2Njc2CWZpbGU6SHViXzAuMTEwLjExMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMTAuMTEwCjVlZjRFTGdWb1JvdEVCZjcrczZVSDlRRUZTcGFzSGcvV2M0cmFuMGtlYVJLeWNDZi9IWXdmeEVMRHhRa3NwZ3BKTGhjNyt6RWc0eTVVUmpiTUdzTENBPT0K",
+                                             "url":  "https://kidkaiden.github.io/hub-releases/files/Hub_0.110.110_x64-setup.exe"
                                          }
                   }
 }
